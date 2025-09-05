@@ -1,0 +1,71 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>WebAuthn – Authentication</title>
+<body style="font: 14px/1.4 -apple-system, system-ui">
+  <h2>WebAuthn – Authentication</h2>
+  <label>accountId (optional for non-discoverable)</label><br/>
+  <input id="accountId" style="width: 520px" /><br/><br/>
+
+  <label>userVerification</label><br/>
+  <select id="uv">
+    <option value="preferred" selected>preferred</option>
+    <option value="required">required</option>
+    <option value="discouraged">discouraged</option>
+  </select><br/><br/>
+
+  <button id="btn">Login with Passkey</button>
+
+  <h3>Response</h3>
+  <pre id="out"></pre>
+
+<script>
+const out = (v)=> document.getElementById('out').textContent =
+  typeof v==='string' ? v : JSON.stringify(v,null,2);
+
+const b64u = {
+  enc: b => btoa(String.fromCharCode(...new Uint8Array(b)))
+            .replaceAll('+','-').replaceAll('/','_').replaceAll('=',''),
+  dec: s => Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/')),
+                            c=>c.charCodeAt(0))
+};
+
+document.getElementById('btn').onclick = async () => {
+  out('starting...');
+  const accountId = document.getElementById('accountId').value.trim() || null;
+  const uv = document.getElementById('uv').value;
+
+  const begin = await fetch('/api/v1/webauthn/authentication/begin', {
+    method: 'POST', headers: {'content-type':'application/json'},
+    body: JSON.stringify({ accountId, uv })
+  }).then(r => r.ok ? r.json() : r.json().then(e=>Promise.reject(e)));
+
+  const pub = {
+    challenge: b64u.dec(begin.challenge),
+    rpId: begin.rpId,
+    allowCredentials: begin.allowCredentials?.map(c => ({
+      type: c.type, id: b64u.dec(c.id), transports: c.transports || undefined
+    })) ?? [],
+    userVerification: begin.userVerification,
+    timeout: begin.timeout
+  };
+
+  const cred = await navigator.credentials.get({ publicKey: pub });
+
+  const finish = await fetch('/api/v1/webauthn/authentication/finish', {
+    method: 'POST', headers: {'content-type':'application/json'},
+    body: JSON.stringify({
+      challengeId: begin.challengeId,
+      id: b64u.enc(cred.rawId),
+      rawId: b64u.enc(cred.rawId),
+      type: cred.type,
+      clientDataJSON: b64u.enc(cred.response.clientDataJSON),
+      authenticatorData: b64u.enc(cred.response.authenticatorData),
+      signature: b64u.enc(cred.response.signature),
+      userHandle: cred.response.userHandle ? b64u.enc(cred.response.userHandle) : null
+    })
+  }).then(r => r.ok ? r.json() : r.json().then(e=>Promise.reject(e)));
+
+  out(finish);
+};
+</script>
+</body>

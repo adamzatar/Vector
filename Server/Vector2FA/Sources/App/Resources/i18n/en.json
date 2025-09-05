@@ -1,0 +1,73 @@
+{
+  "app": {
+    "name": "Vector2FA",
+    "tagline": "Next-generation authentication, simplified."
+  },
+  "emails": {
+    "otp": {
+      "subject": "Your One-Time Passcode",
+      "body": "Use the following code to complete your login: {{ code }}. This code will expire in {{ minutes }} minutes."
+    },
+    "magicLink": {
+      "subject": "Login with Magic Link",
+      "body": "Click below to log in instantly. This link will expire in {{ minutes }} minutes."
+    },
+    "deviceAdded": {
+      "subject": "New Device Added",
+      "body": "A new device ({{ deviceModel }}) was added to your account."
+    },
+    "deviceRemoved": {
+      "subject": "Device Removed",
+      "body": "The device {{ deviceModel }} has been removed from your account."
+    },
+    "recoveryCodes": {
+      "subject": "Your Recovery Codes",
+      "body": "Keep these codes in a safe place. Each code can be used once to access your account."
+    },
+    "suspiciousLogin": {
+      "subject": "Suspicious Login Attempt",
+      "body": "We blocked a login attempt from {{ geoLocation }} using {{ deviceModel }}."
+    }
+  },
+  "push": {
+    "challenge": {
+      "title": "Authentication Challenge",
+      "body": "Approve this sign-in on {{ deviceModel }}?"
+    },
+    "suspiciousLogin": {
+      "title": "Suspicious Login Attempt",
+      "body": "Login attempt blocked from {{ geoLocation }}."
+    },
+    "deviceAdded": {
+      "title": "New Device Added",
+      "body": "A new device was registered: {{ deviceModel }}."
+    }
+  },
+  "errors": {
+    "404": "The page you’re looking for can’t be found.",
+    "500": "Something went wrong. Please try again later."
+  },
+  "auth": {
+    "begin": {
+      "title": "Start Authentication",
+      "success": "Challenge started successfully."
+    },
+    "verify": {
+      "title": "Verify Challenge",
+      "success": "Authentication successful."
+    }
+  },
+  "ui": {
+    "buttons": {
+      "approve": "Approve",
+      "deny": "Deny",
+      "continue": "Continue",
+      "cancel": "Cancel"
+    },
+    "labels": {
+      "email": "Email Address",
+      "password": "Password",
+      "otp": "One-Time Code"
+    }
+  }
+}

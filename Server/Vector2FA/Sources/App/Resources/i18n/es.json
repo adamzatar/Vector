@@ -1,0 +1,77 @@
+{
+  "app": {
+    "name": "Vector2FA",
+    "tagline": "Autenticación de dos factores de próxima generación: simple y confiable."
+  },
+  "emails": {
+    "otp": {
+      "subject": "Código de un solo uso para iniciar sesión",
+      "body": "Use el siguiente código para iniciar sesión: {{ code }}. Expira en {{ minutes }} minutos."
+    },
+    "magicLink": {
+      "subject": "Iniciar sesión con Magic Link",
+      "body": "Haga clic a continuación para iniciar sesión de inmediato. Este enlace caduca en {{ minutes }} minutos."
+    },
+    "deviceAdded": {
+      "subject": "Nuevo dispositivo agregado",
+      "body": "Se agregó un nuevo dispositivo ({{ deviceModel }}) a su cuenta."
+    },
+    "deviceRemoved": {
+      "subject": "Dispositivo eliminado",
+      "body": "El dispositivo {{ deviceModel }} fue eliminado de su cuenta."
+    },
+    "recoveryCodes": {
+      "subject": "Sus códigos de recuperación",
+      "body": "Guarde estos códigos en un lugar seguro. Cada código puede usarse una sola vez para acceder a su cuenta."
+    },
+    "suspiciousLogin": {
+      "subject": "Intento de inicio de sesión sospechoso",
+      "body": "Hemos bloqueado un intento de inicio de sesión desde {{ geoLocation }} con {{ deviceModel }}."
+    }
+  },
+  "push": {
+    "challenge": {
+      "title": "Solicitud de autenticación",
+      "body": "¿Desea aprobar el inicio de sesión desde {{ deviceModel }}?"
+    },
+    "suspiciousLogin": {
+      "title": "Inicio de sesión sospechoso",
+      "body": "Se bloqueó un intento de inicio de sesión desde {{ geoLocation }}."
+    },
+    "deviceAdded": {
+      "title": "Nuevo dispositivo",
+      "body": "Se registró un nuevo dispositivo: {{ deviceModel }}."
+    }
+  },
+  "errors": {
+    "404": "La página que busca no se pudo encontrar.",
+    "500": "Ocurrió un error inesperado. Inténtelo de nuevo más tarde."
+  },
+  "auth": {
+    "begin": {
+      "title": "Iniciar autenticación",
+      "success": "Desafío iniciado con éxito."
+    },
+    "verify": {
+      "title": "Verificar desafío",
+      "success": "Autenticación completada con éxito."
+    }
+  },
+  "ui": {
+    "buttons": {
+      "approve": "Aprobar",
+      "deny": "Denegar",
+      "continue": "Continuar",
+      "cancel": "Cancelar"
+    },
+    "labels": {
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "otp": "Código de un solo uso"
+    }
+  },
+  "_meta": {
+    "direction": "ltr",
+    "locale": "es"
+  }
+}

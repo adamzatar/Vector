@@ -1,0 +1,269 @@
+// Tests/AppTests/Fixtures.swift
+import XCTest
+@testable import App
+
+import Vapor
+import Fluent
+import FluentSQLiteDriver
+
+// MARK: - TestApp (lifecycle + DB)
+
+/// Spins up a Vapor Application for tests with:
+/// - SQLite in-memory database
+/// - Your real migrations
+/// - Your real routes (HealthRoutes, DeviceRoutes, AuthRoutes, TOTPRoutes, AccountRoutes, AdminRoutes)
+/// - No APNs wiring / no external services
+enum TestApp {
+    /// Create a brand-new Application, migrated & ready.
+    static func make(logLevel: Logger.Level = .warning) throws -> Application {
+        var env = Environment(name: "testing", arguments: ["Vector2FA"])
+        try LoggingSystem.bootstrap(from: &env)
+        let app = Application(env)
+        app.logger.logLevel = logLevel
+
+        // DB: in-memory SQLite
+        app.databases.use(.sqlite(.memory), as: .sqlite)
+
+        // Migrations (mirror your configure.swift registration order)
+        app.migrations.add(CreateUser())
+        app.migrations.add(CreateDevice())
+        app.migrations.add(CreateChallenge())
+        app.migrations.add(CreateTOTPSecret())
+        app.migrations.add(CreateAccount())
+        app.migrations.add(CreateSession())
+        app.migrations.add(CreateEmailOTP())
+        app.migrations.add(AddChallengeIdempotency())
+        app.migrations.add(CreatePushAttempt())
+        app.migrations.add(CreateAuditEvent())
+        app.migrations.add(IndexesAndFKs())
+
+        // Run migrations fresh each time
+        try app.autoRevert().wait()
+        try app.autoMigrate().wait()
+
+        // Minimal global middleware used in prod too
+        app.middleware.use(ErrorPayloadMiddleware())
+        app.middleware.use(RequestIDMiddleware())
+
+        // Routes (real collections)
+        try routes(app)
+
+        return app
+    }
+
+    /// Convenience to spin, run a test block, then shutdown.
+    static func withApp<T>(
+        logLevel: Logger.Level = .warning,
+        _ body: (Application) throws -> T
+    ) throws -> T {
+        let app = try make(logLevel: logLevel)
+        defer { app.shutdown() }
+        return try body(app)
+    }
+
+    /// Async variant
+    static func withApp<T>(
+        logLevel: Logger.Level = .warning,
+        _ body: (Application) async throws -> T
+    ) async throws -> T {
+        let app = try make(logLevel: logLevel)
+        defer { app.shutdown() }
+        return try await body(app)
+    }
+}
+
+// MARK: - Model Factories
+
+enum Fixtures {
+    // MARK: Users
+
+    @discardableResult
+    static func user(
+        email: String? = nil,
+        username: String? = nil,
+        status: String = "active",
+        on db: Database
+    ) async throws -> User {
+        let u = User(
+            id: nil,
+            appleUserID: nil,
+            username: username ?? "user-\(Int.random(in: 1000...9999))",
+            status: status
+        )
+        try await u.save(on: db)
+        return u
+    }
+
+    // MARK: Accounts
+
+    @discardableResult
+    static func account(
+        email: String = "test+\(Int.random(in: 1000...9999))@example.com",
+        passwordHash: String? = nil,
+        on db: Database
+    ) async throws -> Account {
+        let acc = Account(email: email, passwordHash: passwordHash)
+        try await acc.save(on: db)
+        return acc
+    }
+
+    // MARK: Sessions
+
+    @discardableResult
+    static func session(
+        for account: Account,
+        ttl: TimeInterval = 3600,
+        on db: Database
+    ) async throws -> Session {
+        let token = UUID().uuidString.replacingOccurrences(of: "-", with: "")
+        let s = Session(
+            accountID: try account.requireID(),
+            token: token,
+            expiresAt: Date().addingTimeInterval(ttl),
+            revoked: false
+        )
+        try await s.save(on: db)
+        return s
+    }
+
+    // MARK: Email OTPs
+
+    @discardableResult
+    static func emailOTP(
+        for account: Account,
+        code: String = String(format: "%06d", Int.random(in: 0...999_999)),
+        ttlMinutes: Int = 10,
+        on db: Database
+    ) async throws -> EmailOTP {
+        let e = EmailOTP(
+            accountID: try account.requireID(),
+            code: code,
+            expiresAt: Date().addingTimeInterval(TimeInterval(ttlMinutes * 60)),
+            used: false
+        )
+        try await e.save(on: db)
+        return e
+    }
+
+    // MARK: Devices
+
+    @discardableResult
+    static func device(
+        for user: User,
+        apnsToken: String = "dev.apns.token.\(Int.random(in: 1000...9999))",
+        pubKeyDER: Data = Data([0x30, 0x59, 0x30, 0x13]), // tiny DER prefix-ish just for shape
+        modelHash: String = "model-\(Int.random(in: 100...999))",
+        osHash: String = "os-\(Int.random(in: 100...999))",
+        trustLevel: Int = 1,
+        dcScore: Int = 80,
+        on db: Database
+    ) async throws -> Device {
+        let d = Device(
+            userID: try user.requireID(),
+            pubKeyDER: pubKeyDER,
+            apnsToken: apnsToken,
+            modelHash: modelHash,
+            osHash: osHash,
+            trustLevel: trustLevel,
+            dcScore: dcScore
+        )
+        d.lastSeenAt = Date()
+        try await d.save(on: db)
+        return d
+    }
+
+    // MARK: Challenges
+
+    @discardableResult
+    static func challenge(
+        for user: User,
+        device: Device? = nil,
+        ttl: TimeInterval = 60,
+        idempotencyKey: String? = nil,
+        on db: Database
+    ) async throws -> Challenge {
+        let nonce = Data(CryptoBox.randomNonce())
+        let ch = Challenge(
+            userID: try user.requireID(),
+            deviceID: try device?.requireID(),
+            nonce: nonce,
+            ttl: ttl,
+            idempotencyKey: idempotencyKey
+        )
+        try await ch.save(on: db)
+        return ch
+    }
+}
+
+// MARK: - HTTP Helpers
+
+extension XCTUnwrap where Wrapped == Response {}
+
+extension Response {
+    /// Decode JSON payload to a Decodable type (throws if no body/invalid).
+    func decodeJSON<T: Decodable>(_ type: T.Type = T.self, file: StaticString = #filePath, line: UInt = #line) throws -> T {
+        guard let body = self.body else {
+            XCTFail("Response had no body", file: file, line: line)
+            throw Abort(.internalServerError)
+        }
+        let data = Data(buffer: body)
+        return try JSONDecoder().decode(T.self, from: data)
+    }
+}
+
+// MARK: - Syntactic sugar for making requests in tests
+
+extension Application {
+    /// Perform a JSON request against the running app and decode the response to `T`.
+    func testJSON<T: Decodable>(
+        _ method: HTTPMethod,
+        _ path: String,
+        headers: HTTPHeaders = .init(),
+        body: some Encodable? = Optional<Data>.none,
+        expecting status: HTTPResponseStatus = .ok,
+        as type: T.Type = T.self,
+        file: StaticString = #filePath,
+        line: UInt = #line
+    ) async throws -> T {
+        var h = headers
+        h.replaceOrAdd(name: .contentType, value: "application/json")
+
+        let reqBody: ByteBuffer?
+        if let body {
+            let data = try JSONEncoder().encode(AnyEncodable(body))
+            var buf = ByteBufferAllocator().buffer(capacity: data.count)
+            buf.writeBytes(data)
+            reqBody = buf
+        } else {
+            reqBody = nil
+        }
+
+        let res = try await self.sendRequest(method, path, headers: h, body: reqBody)
+        XCTAssertEqual(res.status, status, "Expected \(status), got \(res.status)", file: file, line: line)
+        return try res.decodeJSON(T.self, file: file, line: line)
+    }
+
+    /// Low-level sender (no decode).
+    func sendRequest(
+        _ method: HTTPMethod,
+        _ path: String,
+        headers: HTTPHeaders = .init(),
+        body: ByteBuffer? = nil
+    ) async throws -> Response {
+        let request = Request(application: self, on: self.eventLoopGroup.next())
+        request.method = method
+        request.url = URI(path: path)
+        request.headers = headers
+        if let body { request.body = .init(buffer: body) }
+        return try await self.responder.respond(to: request)
+    }
+}
+
+// MARK: - Tiny helpers
+
+/// Type-erased Encodable to let us accept `some Encodable`.
+private struct AnyEncodable: Encodable {
+    private let encodeImpl: (Encoder) throws -> Void
+    init<T: Encodable>(_ value: T) { self.encodeImpl = value.encode }
+    func encode(to encoder: Encoder) throws { try encodeImpl(encoder) }
+}

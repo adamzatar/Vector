@@ -1,0 +1,218 @@
+//  Tests/AppTests/AuthV1RoutesTests.swift
+//  Vector2FA
+//
+//  Scope
+//  -----
+//  Integration-style tests for the v1 email OTP flow backed by an in-memory SQLite DB.
+//  We exercise the real route handlers (`/api/v1/begin-auth`, `/api/v1/verify-challenge`),
+//  but stub the EmailSender so we can capture the OTP without scraping logs.
+//
+//  Why this shape?
+//  ---------------
+//  - Uses Vapor’s in-process test server (`XCTVapor`) for realistic request/response assertions.
+//  - Uses SQLite(.memory) so each test is hermetic, fast, and doesn’t touch your dev DB.
+//  - Registers the *minimal set* of migrations needed for this flow (Account, EmailOTP, Session).
+//    (Even if the app registers migrations elsewhere, tests remain self-sufficient.)
+//  - Keeps assertions crisp and pragmatic: validate contract + one or two critical DB invariants.
+//
+//  Future:
+//  -------
+//  - Add rate-limit tests once you wire Redis-backed limiter.
+//  - Add JWT issuance path when you introduce tokens besides opaque sessions.
+//  - Add audit trail checks once audit events are written in the flow.
+//
+
+import XCTest
+import XCTVapor
+import Fluent
+import FluentSQLiteDriver
+
+@testable import App // gives us access to internal models/migrations/protocols
+
+final class AuthV1RoutesTests: XCTestCase {
+
+    // MARK: - Test Email Sender (captures the last OTP sent)
+
+    /// Simple test double for `EmailSender` that captures the last (email, code) pair.
+    private final class CapturingEmailSender: EmailSender {
+        struct Sent: Sendable { let email: String; let code: String }
+        private(set) var last: Sent?
+
+        func sendOTP(to email: String, code: String, on req: Request) async throws {
+            last = .init(email: email, code: code)
+            req.logger.notice("[TEST] Email OTP captured: email=\(email) code=\(code)")
+        }
+    }
+
+    // MARK: - App factory
+
+    /// Creates a fresh Application configured for testing, with:
+    /// - SQLite in-memory DB
+    /// - Minimal migrations for the email OTP flow
+    /// - Logging email sender replaced with a capturing test double
+    private func makeTestApp() async throws -> (Application, CapturingEmailSender) {
+        let app = Application(.testing)
+        // Ensure non-leaky shutdown even if assertions throw
+        app.lifecycle.use(ShutdownHook { _ in })
+
+        // DB: force in-memory SQLite regardless of env
+        app.databases.use(.sqlite(.memory), as: .sqlite)
+        app.logger.logLevel = .debug
+
+        // Bind email sender to our test double BEFORE route registration (not strictly required)
+        let stub = CapturingEmailSender()
+        app.emailSender = stub
+
+        // Bind repos explicitly (matches production configure)
+        app.useFluentChallengeRepository()
+        app.useFluentDeviceRepository()
+        app.useFluentSessionRepository()
+
+        // Register *minimal* migrations we need for this test suite.
+        // Using internal migration types via @testable import App.
+        app.migrations.add(CreateAccount())
+        app.migrations.add(CreateEmailOTP())
+        app.migrations.add(CreateSession())
+
+        // Register routes (use the same aggregator the app uses)
+        try routes(app)
+
+        // Fresh schema
+        try await app.autoRevert()
+        try await app.autoMigrate()
+
+        return (app, stub)
+    }
+
+    // MARK: - Tests
+
+    func test_beginAuth_then_verifyChallenge_success() async throws {
+        let (app, stub) = try await makeTestApp()
+        defer { app.shutdown() }
+
+        // 1) begin-auth
+        let email = "tester@example.com"
+        var challengeId: UUID?
+        var expiresAt: Date?
+
+        try app.test(.POST, "/api/v1/begin-auth", beforeRequest: { req in
+            try req.content.encode([
+                "type": "email_otp",
+                "email": email
+            ])
+            req.headers.replaceOrAdd(name: .contentType, value: "application/json")
+        }, afterResponse: { res in
+            XCTAssertEqual(res.status, .ok)
+            let payload = try res.content.decode(BeginAuthResponse.self)
+            challengeId = payload.challengeId
+            expiresAt = payload.expiresAt
+            XCTAssertEqual(payload.method, "email_otp")
+            // TTL sanity: should be in the future
+            XCTAssertNotNil(expiresAt)
+            XCTAssertGreaterThan(expiresAt!.timeIntervalSinceNow, 0)
+        })
+
+        // Ensure the test sender captured the OTP
+        guard let sent = stub.last else {
+            XCTFail("No OTP email captured by test sender")
+            return
+        }
+        XCTAssertEqual(sent.email, email)
+        XCTAssertEqual(sent.code.count, 6)
+
+        // 2) verify-challenge with captured code
+        try app.test(.POST, "/api/v1/verify-challenge", beforeRequest: { req in
+            try req.content.encode([
+                "challengeId": challengeId!.uuidString,
+                "code": sent.code
+            ])
+            req.headers.replaceOrAdd(name: .contentType, value: "application/json")
+        }, afterResponse: { res in
+            XCTAssertEqual(res.status, .ok)
+            let payload = try res.content.decode(VerifyChallengeResponse.self)
+            XCTAssertEqual(payload.status, "approved")
+            XCTAssertFalse(payload.token.isEmpty)
+            // Session sanity checks
+            XCTAssertGreaterThan(payload.expiresAt.timeIntervalSinceNow, 0)
+        })
+    }
+
+    func test_verifyChallenge_wrongCode_unauthorized() async throws {
+        let (app, stub) = try await makeTestApp()
+        defer { app.shutdown() }
+
+        // begin-auth
+        let email = "wrongcode@example.com"
+        var challengeId: UUID?
+
+        try app.test(.POST, "/api/v1/begin-auth", beforeRequest: { req in
+            try req.content.encode(["type": "email_otp", "email": email])
+            req.headers.replaceOrAdd(name: .contentType, value: "application/json")
+        }, afterResponse: { res in
+            XCTAssertEqual(res.status, .ok)
+            challengeId = try res.content.decode(BeginAuthResponse.self).challengeId
+        })
+
+        // Sanity: sender captured a real code (we won't use it)
+        XCTAssertNotNil(stub.last?.code)
+
+        // verify with wrong code
+        try app.test(.POST, "/api/v1/verify-challenge", beforeRequest: { req in
+            try req.content.encode([
+                "challengeId": challengeId!.uuidString,
+                "code": "000000" // wrong on purpose
+            ])
+            req.headers.replaceOrAdd(name: .contentType, value: "application/json")
+        }, afterResponse: { res in
+            XCTAssertEqual(res.status, .unauthorized)
+            // Optional: assert error payload shape if ErrorPayloadMiddleware is active
+            struct ErrorPayload: Decodable { let status: Int; let error: String }
+            let payload = try res.content.decode(ErrorPayload.self)
+            XCTAssertEqual(payload.status, 401)
+        })
+    }
+
+    func test_verifyChallenge_expired_returns_gone() async throws {
+        let (app, _) = try await makeTestApp()
+        defer { app.shutdown() }
+
+        // begin-auth
+        let email = "expired@example.com"
+        var challengeId: UUID?
+
+        try app.test(.POST, "/api/v1/begin-auth", beforeRequest: { req in
+            try req.content.encode(["type": "email_otp", "email": email])
+            req.headers.replaceOrAdd(name: .contentType, value: "application/json")
+        }, afterResponse: { res in
+            XCTAssertEqual(res.status, .ok)
+            challengeId = try res.content.decode(BeginAuthResponse.self).challengeId
+        })
+
+        // Force-expire the OTP (set expiresAt to the past)
+        guard let id = challengeId,
+              let otp = try await EmailOTP.find(id, on: app.db) else {
+            return XCTFail("OTP not found")
+        }
+        otp.expiresAt = Date().addingTimeInterval(-1)
+        try await otp.update(on: app.db)
+
+        // verify should now return 410 Gone
+        try app.test(.POST, "/api/v1/verify-challenge", beforeRequest: { req in
+            try req.content.encode([
+                "challengeId": id.uuidString,
+                "code": otp.code
+            ])
+            req.headers.replaceOrAdd(name: .contentType, value: "application/json")
+        }, afterResponse: { res in
+            XCTAssertEqual(res.status, .gone)
+        })
+    }
+}
+
+// MARK: - Tiny shutdown hook (silences "leaked Application" warnings on test failures)
+
+private struct ShutdownHook: LifecycleHandler {
+    let onShutdown: (Application) -> Void
+    init(_ block: @escaping (Application) -> Void) { self.onShutdown = block }
+    func shutdown(_ application: Application) { onShutdown(application) }
+}

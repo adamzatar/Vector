@@ -1,0 +1,179 @@
+1787-[2253/2256] Compiling Fluent PageLimit.swift
+1788:error: emit-module command failed with exit code 1 (use -v to see invocation)
+1789-[2254/2309] Compiling App CreateSession.swift
+--
+1812-[2277/2309] Emitting module App
+1813:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+1814-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+1816-171 |     func base32DecodedData() -> Data? {
+1817:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+1818-172 |         let alphabet: [Character: UInt8] = {
+--
+1820-[2278/2316] Compiling App DeviceRepository.swift
+1821:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+1822-38 |             .filter(\Session.$token == token)
+--
+1824-40 |             .filter(\.$revokedAt == (nil as Date?))
+1825:   |              `- error: no exact matches in call to instance method 'filter'
+1826-41 |             .filter(\.$expiresAt > now)
+--
+1844-
+1845:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+1846-38 |             .filter(\Session.$token == token)
+--
+1848-40 |             .filter(\.$revokedAt == (nil as Date?))
+1849:   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+1850-41 |             .filter(\.$expiresAt > now)
+--
+1852-[2279/2316] Compiling App EmailOTPRepository.swift
+1853:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+1854-38 |             .filter(\Session.$token == token)
+--
+1856-40 |             .filter(\.$revokedAt == (nil as Date?))
+1857:   |              `- error: no exact matches in call to instance method 'filter'
+1858-41 |             .filter(\.$expiresAt > now)
+--
+1876-
+1877:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+1878-38 |             .filter(\Session.$token == token)
+--
+1880-40 |             .filter(\.$revokedAt == (nil as Date?))
+1881:   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+1882-41 |             .filter(\.$expiresAt > now)
+--
+1884-[2280/2316] Compiling App FluentChallengeRepository.swift
+1885:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+1886-38 |             .filter(\Session.$token == token)
+--
+1888-40 |             .filter(\.$revokedAt == (nil as Date?))
+1889:   |              `- error: no exact matches in call to instance method 'filter'
+1890-41 |             .filter(\.$expiresAt > now)
+--
+1908-
+1909:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+1910-38 |             .filter(\Session.$token == token)
+--
+1912-40 |             .filter(\.$revokedAt == (nil as Date?))
+1913:   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+1914-41 |             .filter(\.$expiresAt > now)
+--
+1916-[2281/2316] Compiling App FluentDeviceRepository.swift
+1917:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+1918-38 |             .filter(\Session.$token == token)
+--
+1920-40 |             .filter(\.$revokedAt == (nil as Date?))
+1921:   |              `- error: no exact matches in call to instance method 'filter'
+1922-41 |             .filter(\.$expiresAt > now)
+--
+1940-
+1941:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+1942-38 |             .filter(\Session.$token == token)
+--
+1944-40 |             .filter(\.$revokedAt == (nil as Date?))
+1945:   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+1946-41 |             .filter(\.$expiresAt > now)
+--
+1948-[2282/2316] Compiling App Repositories.swift
+1949:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+1950-38 |             .filter(\Session.$token == token)
+--
+1952-40 |             .filter(\.$revokedAt == (nil as Date?))
+1953:   |              `- error: no exact matches in call to instance method 'filter'
+1954-41 |             .filter(\.$expiresAt > now)
+--
+1972-
+1973:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+1974-38 |             .filter(\Session.$token == token)
+--
+1976-40 |             .filter(\.$revokedAt == (nil as Date?))
+1977:   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+1978-41 |             .filter(\.$expiresAt > now)
+--
+1980-[2283/2316] Compiling App SessionRepository.swift
+1981:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+1982-38 |             .filter(\Session.$token == token)
+--
+1984-40 |             .filter(\.$revokedAt == (nil as Date?))
+1985:   |              `- error: no exact matches in call to instance method 'filter'
+1986-41 |             .filter(\.$expiresAt > now)
+--
+2004-
+2005:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+2006-38 |             .filter(\Session.$token == token)
+--
+2008-40 |             .filter(\.$revokedAt == (nil as Date?))
+2009:   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+2010-41 |             .filter(\.$expiresAt > now)
+--
+2012-[2284/2316] Compiling App Transactions.swift
+2013:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+2014-38 |             .filter(\Session.$token == token)
+--
+2016-40 |             .filter(\.$revokedAt == (nil as Date?))
+2017:   |              `- error: no exact matches in call to instance method 'filter'
+2018-41 |             .filter(\.$expiresAt > now)
+--
+2036-
+2037:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+2038-38 |             .filter(\Session.$token == token)
+--
+2040-40 |             .filter(\.$revokedAt == (nil as Date?))
+2041:   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+2042-41 |             .filter(\.$expiresAt > now)
+--
+2067-
+2068:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+2069-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+2071-171 |     func base32DecodedData() -> Data? {
+2072:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+2073-172 |         let alphabet: [Character: UInt8] = {
+--
+2083-
+2084:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+2085-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+2087-171 |     func base32DecodedData() -> Data? {
+2088:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+2089-172 |         let alphabet: [Character: UInt8] = {
+--
+2099-
+2100:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+2101-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+2103-171 |     func base32DecodedData() -> Data? {
+2104:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+2105-172 |         let alphabet: [Character: UInt8] = {
+--
+2115-
+2116:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+2117-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+2119-171 |     func base32DecodedData() -> Data? {
+2120:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+2121-172 |         let alphabet: [Character: UInt8] = {
+--
+2131-
+2132:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+2133-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+2135-171 |     func base32DecodedData() -> Data? {
+2136:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+2137-172 |         let alphabet: [Character: UInt8] = {
+--
+2147-
+2148:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+2149-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+2151-171 |     func base32DecodedData() -> Data? {
+2152:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+2153-172 |         let alphabet: [Character: UInt8] = {
+--
+2163-
+2164:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+2165-169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+--
+2167-171 |     func base32DecodedData() -> Data? {
+2168:    |          `- error: invalid redeclaration of 'base32DecodedData()'
+2169-172 |         let alphabet: [Character: UInt8] = {

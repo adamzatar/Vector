@@ -1,0 +1,16 @@
+{
+  "template": "magic-link.html",
+  "locale": "en",
+  "to": "demo.user@example.com",
+  "from": "no-reply@vector2fa.com",
+  "subject": "✨ One-Click Login to Vector",
+  "variables": {
+    "username": "demo_user",
+    "magicLinkUrl": "https://vector2fa.com/magic-login?token=demo-token-123",
+    "expiresMinutes": 15,
+    "ipAddress": "192.0.2.42",
+    "device": "Safari on macOS",
+    "supportUrl": "https://vector2fa.com/support"
+  },
+  "notes": "Preview payload for magic link email. Used in dev/staging to verify template rendering."
+}

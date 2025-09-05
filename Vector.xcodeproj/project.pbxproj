@@ -93,7 +93,6 @@
 		564430FC2E5701920051140F = {
 			isa = PBXGroup;
 			children = (
-				56EB57A32E5BBAF800EAE4FA /* Support */,
 				56EBBC3E2E5AA68B00EAE4FA /* Server */,
 				564431072E5701920051140F /* Vector */,
 				564431152E5701960051140F /* VectorTests */,
@@ -110,13 +109,6 @@
 				5644311C2E5701960051140F /* VectorUITests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		56EB57A32E5BBAF800EAE4FA /* Support */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Support;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */

@@ -1,0 +1,2986 @@
+warning: 'vector2fa': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Resources/Config/apns-auth-key.p8
+Building for debugging...
+[0/505] Write sources
+[3/505] Copying Info.plist
+[6/505] Copying otp.txt
+[7/505] Write sources
+[8/505] Copying PrivacyInfo.xcprivacy
+[10/505] Write sources
+[11/505] Copying PrivacyInfo.xcprivacy
+[12/505] Write sources
+[26/505] Write Run-entitlement.plist
+[27/505] Write sources
+[67/505] Write swift-version--58304C5D6DBC2206.txt
+[68/505] Compiling CSystem shims.c
+[69/505] Compiling _NumericsShims _NumericsShims.c
+[70/511] Compiling CSotoExpat xmltok_impl.c
+[71/511] Compiling CSotoExpat xmltok_ns.c
+[73/549] Emitting module _NIOBase64
+[74/549] Compiling _NIOBase64 Base64.swift
+[74/552] Compiling _AtomicsShims.c
+[76/562] Compiling RealModule Real.swift
+[77/563] Compiling RealModule Float80+Real.swift
+[78/563] Compiling RealModule ElementaryFunctions.swift
+[79/563] Compiling RealModule Float16+Real.swift
+[80/563] Emitting module RealModule
+[81/563] Compiling RealModule Float+Real.swift
+[82/563] Compiling RealModule AlgebraicField.swift
+[83/563] Compiling RealModule ApproximateEquality.swift
+[84/563] Compiling RealModule AugmentedArithmetic.swift
+[85/563] Compiling RealModule Double+Real.swift
+[86/563] Compiling RealModule RealFunctions.swift
+[87/563] Compiling ServiceContextModule ServiceContext.swift
+[88/563] Emitting module ServiceContextModule
+[89/563] Compiling ServiceContextModule ServiceContextKey.swift
+[89/563] Compiling CVaporBcrypt blf.c
+[90/593] Compiling CSotoExpat xmltok.c
+[92/599] Compiling InternalCollectionsUtilities UnsafeBufferPointer+Extras.swift
+[93/600] Compiling InternalCollectionsUtilities FixedWidthInteger+roundUpToPowerOfTwo.swift
+[94/600] Compiling InternalCollectionsUtilities Integer rank.swift
+[95/600] Compiling InternalCollectionsUtilities Descriptions.swift
+[96/600] Compiling InternalCollectionsUtilities RandomAccessCollection+Offsets.swift
+[97/600] Compiling InternalCollectionsUtilities UnsafeMutableBufferPointer+Extras.swift
+[98/600] Compiling InternalCollectionsUtilities _UniqueCollection.swift
+[99/600] Compiling InternalCollectionsUtilities Debugging.swift
+[100/600] Compiling InternalCollectionsUtilities _UnsafeBitSet.swift
+[101/600] Compiling InternalCollectionsUtilities _SortedCollection.swift
+[102/600] Compiling InternalCollectionsUtilities UInt+first and last set bit.swift
+[103/600] Compiling InternalCollectionsUtilities UInt+reversed.swift
+[104/600] Compiling InternalCollectionsUtilities _UnsafeBitSet+Index.swift
+[105/600] Compiling InternalCollectionsUtilities _UnsafeBitSet+_Word.swift
+[106/600] Emitting module InternalCollectionsUtilities
+[106/600] Compiling CVaporBcrypt bcrypt.c
+[108/670] Compiling INIParser INIParser.swift
+[109/670] Emitting module INIParser
+[110/725] Emitting module _RopeModule
+[111/734] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isDisjoint.swift
+[112/734] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isEqualSet.swift
+[113/734] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isStrictSubset.swift
+[114/734] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isStrictSuperset.swift
+[115/734] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isSubset.swift
+[116/734] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isSuperset.swift
+[117/734] Compiling _RopeModule Rope+Find.swift
+[118/734] Compiling _RopeModule Rope+ForEachWhile.swift
+[119/734] Compiling _RopeModule Rope+Insert.swift
+[120/734] Emitting module OrderedCollections
+[121/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra formSymmetricDifference.swift
+[122/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra formUnion.swift
+[123/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra subtract.swift
+[124/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra subtracting.swift
+[125/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra symmetricDifference.swift
+[126/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra union.swift
+[127/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra+Basics.swift
+[128/741] Compiling OrderedCollections OrderedSet+RandomAccessCollection.swift
+[129/741] Compiling OrderedCollections OrderedSet+ReserveCapacity.swift
+[130/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra intersection.swift
+[131/741] Compiling OrderedCollections OrderedDictionary+Sendable.swift
+[132/741] Compiling OrderedCollections OrderedDictionary+Sequence.swift
+[133/741] Compiling OrderedCollections OrderedDictionary+Values.swift
+[134/741] Compiling OrderedCollections OrderedSet+Initializers.swift
+[135/741] Compiling OrderedCollections OrderedSet+Insertions.swift
+[136/741] Compiling OrderedCollections OrderedSet+Invariants.swift
+[137/741] Compiling OrderedCollections OrderedSet+Partial MutableCollection.swift
+[138/741] Compiling OrderedCollections OrderedSet+Partial RangeReplaceableCollection.swift
+[139/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra formIntersection.swift
+[140/741] Compiling OrderedCollections OrderedDictionary+CustomReflectable.swift
+[141/741] Compiling OrderedCollections OrderedDictionary+Deprecations.swift
+[142/741] Compiling OrderedCollections OrderedDictionary+Descriptions.swift
+[143/741] Compiling OrderedCollections OrderedDictionary+Elements.SubSequence.swift
+[144/741] Compiling OrderedCollections OrderedDictionary+Elements.swift
+[145/741] Compiling OrderedCollections OrderedDictionary+Equatable.swift
+[146/741] Compiling OrderedCollections OrderedDictionary+ExpressibleByDictionaryLiteral.swift
+[147/741] Compiling OrderedCollections OrderedDictionary.swift
+[148/741] Compiling OrderedCollections OrderedSet+Codable.swift
+[149/741] Compiling OrderedCollections OrderedSet+CustomReflectable.swift
+[150/741] Compiling OrderedCollections OrderedSet+Descriptions.swift
+[151/741] Compiling OrderedCollections OrderedSet+Diffing.swift
+[152/741] Compiling OrderedCollections OrderedSet+Equatable.swift
+[153/741] Compiling OrderedCollections OrderedSet+ExpressibleByArrayLiteral.swift
+[154/741] Compiling OrderedCollections OrderedSet+Hashable.swift
+[155/741] Compiling OrderedCollections OrderedDictionary+Hashable.swift
+[156/741] Compiling OrderedCollections OrderedDictionary+Initializers.swift
+[157/741] Compiling OrderedCollections OrderedDictionary+Invariants.swift
+[158/741] Compiling OrderedCollections OrderedDictionary+Partial MutableCollection.swift
+[159/741] Compiling OrderedCollections OrderedDictionary+Partial RangeReplaceableCollection.swift
+[160/741] Compiling OrderedCollections OrderedSet+UnorderedView.swift
+[161/741] Compiling OrderedCollections OrderedSet+UnstableInternals.swift
+[162/741] Compiling OrderedCollections OrderedSet.swift
+[163/741] Compiling OrderedCollections _UnsafeBitset.swift
+[164/741] Compiling _RopeModule BigString+ExpressibleByStringLiteral.swift
+[165/741] Compiling _RopeModule BigString+Hashing.swift
+[166/741] Compiling _RopeModule BigString+LosslessStringConvertible.swift
+[167/741] Compiling _RopeModule BigString+RangeReplaceableCollection.swift
+[168/741] Compiling _RopeModule BigString+Sequence.swift
+[169/741] Compiling _RopeModule BigString+TextOutputStream.swift
+[170/741] Compiling OrderedCollections _HashTable+Bucket.swift
+[171/741] Compiling OrderedCollections _HashTable+BucketIterator.swift
+[172/741] Compiling OrderedCollections _HashTable+Constants.swift
+[173/741] Compiling OrderedCollections _HashTable+CustomStringConvertible.swift
+[174/741] Compiling OrderedCollections _HashTable+Testing.swift
+[175/741] Compiling OrderedCollections _HashTable+UnsafeHandle.swift
+[176/741] Compiling OrderedCollections _HashTable.swift
+[177/741] Compiling OrderedCollections _Hashtable+Header.swift
+[178/741] Compiling OrderedCollections OrderedDictionary+Codable.swift
+[225/741] Compiling _RopeModule Rope+Join.swift
+[226/741] Compiling _RopeModule Rope+MutatingForEach.swift
+[227/741] Compiling _RopeModule Rope+Remove.swift
+[228/741] Compiling _RopeModule Rope+RemoveSubrange.swift
+[229/741] Compiling _RopeModule Rope+Split.swift
+[230/741] Compiling _RopeModule Optional Utilities.swift
+[231/741] Compiling _RopeModule String Utilities.swift
+[232/741] Compiling _RopeModule String.Index+ABI.swift
+[233/741] Compiling _RopeModule _CharacterRecognizer.swift
+[242/741] Compiling OrderedCollections OrderedSet+Sendable.swift
+[243/741] Compiling OrderedCollections OrderedSet+SubSequence.swift
+[244/741] Compiling OrderedCollections OrderedSet+Testing.swift
+[249/749] Compiling HeapModule _HeapNode.swift
+[250/749] Compiling HeapModule Heap.swift
+[251/749] Compiling HeapModule Heap+ExpressibleByArrayLiteral.swift
+[252/749] Compiling HeapModule Heap+Invariants.swift
+[253/749] Compiling HeapModule Heap+UnsafeHandle.swift
+[254/749] Compiling HeapModule Heap+Descriptions.swift
+[255/824] Emitting module HeapModule
+[256/839] Compiling DequeModule Deque._UnsafeHandle.swift
+[257/839] Compiling DequeModule Deque.swift
+[258/841] Compiling DequeModule _DequeBuffer.swift
+[259/841] Compiling DequeModule _DequeBufferHeader.swift
+[260/841] Compiling DequeModule Deque+Testing.swift
+[261/841] Compiling DequeModule Deque._Storage.swift
+[262/841] Compiling DequeModule Deque+CustomReflectable.swift
+[263/841] Compiling DequeModule Deque+Descriptions.swift
+[264/841] Compiling DequeModule Deque+Extras.swift
+[265/841] Compiling DequeModule Deque+Hashable.swift
+[266/841] Compiling DequeModule Deque+Equatable.swift
+[267/841] Compiling DequeModule Deque+ExpressibleByArrayLiteral.swift
+[268/841] Compiling DequeModule Deque+Codable.swift
+[269/841] Compiling DequeModule Deque+Collection.swift
+[270/841] Emitting module DequeModule
+[271/841] Emitting module HashTreeCollections
+[272/851] Compiling DequeModule _DequeSlot.swift
+[273/851] Compiling DequeModule _UnsafeWrappedBuffer.swift
+[274/851] Compiling HashTreeCollections TreeSet+Hashable.swift
+[275/851] Compiling HashTreeCollections TreeSet+Sendable.swift
+[276/851] Compiling HashTreeCollections TreeSet+Sequence.swift
+[277/851] Compiling HashTreeCollections TreeSet+SetAlgebra Initializers.swift
+[278/851] Compiling HashTreeCollections TreeSet+SetAlgebra basics.swift
+[279/851] Compiling HashTreeCollections TreeSet+SetAlgebra formIntersection.swift
+[280/851] Compiling HashTreeCollections TreeSet+SetAlgebra formSymmetricDifference.swift
+[281/851] Compiling HashTreeCollections TreeSet+SetAlgebra formUnion.swift
+[282/851] Compiling HashTreeCollections TreeSet+SetAlgebra intersection.swift
+[283/851] Compiling HashTreeCollections TreeSet+SetAlgebra isDisjoint.swift
+[284/923] Compiling Crypto SubjectPublicKeyInfo.swift
+[285/923] Compiling Crypto CryptoError_boring.swift
+[286/923] Compiling Crypto CryptoKitErrors.swift
+[287/923] Compiling Crypto Digest_boring.swift
+[288/923] Compiling Crypto Digest.swift
+[289/923] Compiling Crypto Digests.swift
+[290/923] Compiling Crypto HashFunctions.swift
+[291/923] Compiling Crypto HashFunctions_SHA2.swift
+[292/923] Compiling Crypto HPKE-AEAD.swift
+[293/923] Compiling Crypto HPKE.swift
+[294/923] Compiling Crypto HPKE-Context.swift
+[295/923] Compiling Crypto SymmetricKeys.swift
+[296/923] Compiling Crypto HMAC.swift
+[297/923] Compiling Crypto MACFunctions.swift
+[298/923] Compiling Crypto MessageAuthenticationCode.swift
+[299/923] Compiling Crypto AES.swift
+[300/923] Compiling Crypto ECDSASignature_boring.swift
+[301/923] Compiling Crypto ECDSA_boring.swift
+[302/923] Compiling Crypto EdDSA_boring.swift
+[303/923] Compiling Crypto ECDSA.swift
+[304/923] Compiling Crypto Ed25519.swift
+[305/923] Compiling Crypto SEC1PrivateKey.swift
+[306/923] Compiling Crypto Ed25519_boring.swift
+[307/923] Compiling Crypto NISTCurvesKeys_boring.swift
+[308/923] Compiling Crypto X25519Keys_boring.swift
+[309/923] Compiling Crypto Curve25519.swift
+[310/923] Compiling Crypto Ed25519Keys.swift
+[311/923] Compiling Crypto NISTCurvesKeys.swift
+[312/923] Compiling Crypto X25519Keys.swift
+[313/923] Compiling HashTreeCollections _HashNode+Structural isEqualSet.swift
+[314/923] Compiling HashTreeCollections _HashNode+Structural isSubset.swift
+[315/923] Compiling HashTreeCollections _HashNode+Structural mapValues.swift
+[316/923] Compiling HashTreeCollections _HashNode+Structural merge.swift
+[317/923] Compiling Crypto Cipher.swift
+[318/923] Compiling Crypto Nonces.swift
+[319/923] Compiling Crypto ASN1.swift
+[320/923] Compiling Crypto ASN1Any.swift
+[321/923] Compiling Crypto ASN1BitString.swift
+[322/923] Compiling Crypto ASN1Boolean.swift
+[323/923] Compiling Crypto ASN1Identifier.swift
+[324/923] Compiling Crypto HKDF.swift
+[325/923] Compiling Crypto AESWrap.swift
+[326/923] Compiling Crypto AESWrap_boring.swift
+[327/923] Compiling Crypto HPKE-LabeledExtract.swift
+[328/923] Compiling Crypto HPKE-Utils.swift
+[329/923] Compiling Crypto DHKEM.swift
+[330/923] Compiling Crypto HPKE-KEM-Curve25519.swift
+[331/923] Compiling Crypto HPKE-NIST-EC-KEMs.swift
+[332/923] Compiling Crypto HPKE-KEM.swift
+[333/923] Compiling Crypto HPKE-Errors.swift
+[334/923] Compiling Crypto AES-GCM.swift
+[335/923] Compiling Crypto AES-GCM_boring.swift
+[336/923] Compiling Crypto ChaChaPoly_boring.swift
+[337/923] Compiling Crypto ChaChaPoly.swift
+[338/923] Compiling Crypto ASN1OctetString.swift
+[339/923] Compiling Crypto ASN1Strings.swift
+[340/923] Compiling Crypto ArraySliceBigint.swift
+[341/923] Compiling Crypto GeneralizedTime.swift
+[342/923] Compiling Crypto ObjectIdentifier.swift
+[343/923] Compiling Crypto ECDSASignature.swift
+[344/923] Compiling Crypto PEMDocument.swift
+[345/923] Compiling Crypto PKCS8PrivateKey.swift
+[346/923] Compiling Crypto HPKE-Ciphersuite.swift
+[347/923] Compiling Crypto HPKE-KDF.swift
+[348/923] Compiling Crypto HPKE-KexKeyDerivation.swift
+[349/923] Compiling HashTreeCollections TreeSet+SetAlgebra isEqualSet.swift
+[350/923] Compiling HashTreeCollections TreeSet+SetAlgebra isStrictSubset.swift
+[351/923] Compiling HashTreeCollections TreeSet+SetAlgebra isStrictSuperset.swift
+[352/923] Compiling HashTreeCollections TreeSet+SetAlgebra isSubset.swift
+[353/923] Compiling HashTreeCollections TreeSet+SetAlgebra isSuperset.swift
+[354/923] Compiling HashTreeCollections TreeSet+SetAlgebra subtract.swift
+[355/923] Compiling HashTreeCollections TreeSet+SetAlgebra subtracting.swift
+[356/923] Compiling HashTreeCollections TreeSet+SetAlgebra symmetricDifference.swift
+[357/923] Compiling HashTreeCollections TreeSet+SetAlgebra union.swift
+[358/923] Compiling HashTreeCollections TreeSet.swift
+[359/926] Compiling _NIODataStructures PriorityQueue.swift
+[360/926] Emitting module SystemPackage
+[361/929] Compiling Instrumentation NoOpInstrument.swift
+[362/929] Compiling _NIODataStructures _TinyArray.swift
+[371/929] Compiling SystemPackage Util+StringArray.swift
+[372/929] Compiling SystemPackage Util.swift
+[373/929] Compiling SystemPackage UtilConsumers.swift
+[374/929] Emitting module CoreMetrics
+[375/929] Compiling CoreMetrics Locks.swift
+[376/929] Compiling CoreMetrics Metrics.swift
+[377/929] Emitting module _NIODataStructures
+[378/929] Compiling _NIODataStructures Heap.swift
+[379/929] Compiling Instrumentation InstrumentationSystem.swift
+[380/929] Compiling Instrumentation Instrument.swift
+[381/929] Compiling Instrumentation MultiplexInstrument.swift
+[382/929] Compiling Instrumentation Locks.swift
+[383/929] Emitting module Instrumentation
+[384/929] Compiling Logging MetadataProvider.swift
+[385/929] Compiling Logging LogHandler.swift
+[386/929] Compiling Logging Logging.swift
+[387/929] Emitting module Logging
+[388/929] Compiling Logging Locks.swift
+[389/929] Compiling Crypto HPKE-Modes.swift
+[390/929] Compiling Crypto Insecure.swift
+[391/929] Compiling Crypto Insecure_HashFunctions.swift
+[392/929] Compiling Crypto KEM.swift
+[407/929] Compiling Crypto HPKE-KeySchedule.swift
+[407/929] Compiling CSotoExpat xmlrole.c
+[409/945] Compiling Tracing TracingTime.swift
+[410/945] Compiling JMESPath Parser.swift
+[411/945] Compiling JMESPath Token.swift
+[412/945] Compiling JMESPath Runtime.swift
+[413/945] Compiling JMESPath Sendable.swift
+[414/946] Compiling Tracing TracerProtocol.swift
+[415/946] Compiling Tracing InstrumentationSystem+Tracing.swift
+[416/946] Compiling Tracing SpanProtocol.swift
+[417/946] Compiling Tracing TracerProtocol+Legacy.swift
+[418/946] Compiling Tracing Tracer.swift
+[419/946] Emitting module Tracing
+[420/946] Compiling Tracing NoOpTracer.swift
+[420/946] Compiling CNIOWindows shim.c
+[421/946] Compiling CNIOWindows WSAStartup.c
+[422/946] Compiling CNIOWASI CNIOWASI.c
+[423/946] Compiling CNIOSHA1 c_nio_sha1.c
+[424/946] Compiling CNIOPosix event_loop_id.c
+[425/946] Compiling CNIOLinux shim.c
+[426/946] Compiling CNIOLinux liburing_shims.c
+[427/946] Compiling CSotoExpat xmlparse.c
+[428/946] Compiling CNIOLLHTTP c_nio_http.c
+[429/951] Compiling CNIOLLHTTP c_nio_llhttp.c
+[430/951] Compiling CNIOLLHTTP c_nio_api.c
+[431/951] Compiling CSQLite sqlite_nio_sqlite3.c
+[432/951] Compiling CNIOExtrasZlib empty.c
+[434/951] Compiling SotoXML Expat.swift
+[435/951] Compiling JMESPath Variable.swift
+[436/951] Compiling Metrics Metrics.swift
+[437/951] Emitting module Metrics
+[442/951] Emitting module JMESPath
+[445/951] Compiling SotoCrypto Insecure.swift
+[446/951] Compiling SotoCrypto SHA2.swift
+[447/951] Compiling SotoCrypto SHA1.swift
+[448/951] Compiling SotoCrypto SymmetricKey.swift
+[449/952] Compiling SotoCrypto MD5.swift
+[454/952] Emitting module SotoCrypto
+[455/952] Compiling SotoXML XMLEncoder.swift
+[456/952] Emitting module SotoXML
+[457/952] Compiling SotoXML XMLDecoder.swift
+[458/952] Compiling SotoXML XML.swift
+[458/952] Compiling fiat_p256_adx_mul.S
+[458/952] Compiling fiat_p256_adx_sqr.S
+[460/952] Compiling fiat_curve25519_adx_square.S
+[461/952] Compiling fiat_curve25519_adx_mul.S
+[473/962] Emitting module Crypto
+[504/962] Compiling Crypto ASN1Integer.swift
+[505/962] Compiling Crypto ASN1Null.swift
+[535/962] Compiling SotoCrypto exports.swift
+[535/962] Compiling CNIODarwin shim.c
+[537/962] Compiling RoutingKit PathComponent.swift
+[537/962] Compiling CNIOBoringSSLShims shims.c
+[539/962] Compiling RoutingKit TrieRouter.swift
+[540/962] Compiling RoutingKit AnyRouter.swift
+[541/962] Compiling RoutingKit Router.swift
+[542/962] Emitting module RoutingKit
+[543/962] Compiling RoutingKit Parameters.swift
+[544/962] Compiling Crypto Signature.swift
+[545/962] Compiling Crypto CryptoKitErrors_boring.swift
+[546/962] Compiling Crypto RNG_boring.swift
+[547/962] Compiling Crypto SafeCompare_boring.swift
+[548/962] Compiling Crypto Zeroization_boring.swift
+[549/962] Compiling Crypto PrettyBytes.swift
+[550/962] Compiling Crypto SafeCompare.swift
+[551/962] Compiling Crypto SecureBytes.swift
+[552/962] Compiling Crypto Zeroization.swift
+[553/962] Compiling Crypto resource_bundle_accessor.swift
+[553/962] Compiling t1_enc.cc
+[554/962] Compiling tls13_both.cc
+[554/962] Compiling tls13_enc.cc
+[554/962] Compiling tls_record.cc
+[554/962] Compiling ssl_x509.cc
+[558/962] Compiling tls13_client.cc
+[558/962] Compiling tls13_server.cc
+[560/962] Compiling tls_method.cc
+[561/962] Compiling ssl_stat.cc
+[562/962] Compiling ssl_transcript.cc
+[563/962] Compiling ssl_versions.cc
+[564/962] Compiling ssl_file.cc
+[565/962] Compiling ssl_privkey.cc
+[566/962] Compiling ssl_key_share.cc
+[567/962] Compiling ssl_session.cc
+[568/962] Compiling ssl_lib.cc
+[569/962] Compiling ssl_buffer.cc
+[570/962] Compiling s3_pkt.cc
+[571/962] Compiling ssl_aead_ctx.cc
+[572/962] Compiling ssl_cert.cc
+[572/962] Compiling ssl_credential.cc
+[574/962] Compiling ssl_cipher.cc
+[575/962] Compiling ssl_asn1.cc
+[576/962] Compiling s3_both.cc
+[577/962] Compiling handshake.cc
+[578/962] Compiling s3_lib.cc
+[579/962] Compiling handoff.cc
+[580/962] Compiling encrypted_client_hello.cc
+[581/962] Compiling handshake_server.cc
+[582/962] Compiling handshake_client.cc
+[583/962] Compiling extensions.cc
+[584/962] Compiling md5-x86_64-linux.S
+[585/962] Compiling md5-x86_64-apple.S
+[586/962] Compiling md5-586-linux.S
+[587/962] Compiling md5-586-apple.S
+[588/962] Compiling err_data.cc
+[589/962] Compiling chacha20_poly1305_x86_64-linux.S
+[590/962] Compiling chacha20_poly1305_x86_64-apple.S
+[591/962] Compiling bio_ssl.cc
+[592/962] Compiling chacha20_poly1305_armv8-win.S
+[593/962] Compiling d1_pkt.cc
+[594/962] Compiling d1_srtp.cc
+[595/962] Compiling d1_lib.cc
+[596/962] Compiling dtls_method.cc
+[597/962] Compiling dtls_record.cc
+[598/962] Compiling chacha20_poly1305_armv8-linux.S
+[599/962] Compiling d1_both.cc
+[600/962] Compiling chacha20_poly1305_armv8-apple.S
+[601/962] Compiling chacha-x86_64-linux.S
+[602/962] Compiling chacha-x86_64-apple.S
+[603/962] Compiling chacha-x86-linux.S
+[604/962] Compiling chacha-armv8-win.S
+[605/962] Compiling chacha-x86-apple.S
+[606/962] Compiling chacha-armv8-linux.S
+[607/962] Compiling aes128gcmsiv-x86_64-linux.S
+[608/962] Compiling x86_64-mont5-apple.S
+[609/962] Compiling x86_64-mont5-linux.S
+[610/962] Compiling x86_64-mont-apple.S
+[611/962] Compiling x86_64-mont-linux.S
+[612/962] Compiling x86-mont-apple.S
+[613/962] Compiling x86-mont-linux.S
+[614/962] Compiling vpaes-x86_64-linux.S
+[615/962] Compiling chacha-armv4-linux.S
+[616/962] Compiling vpaes-x86_64-apple.S
+[617/962] Compiling chacha-armv8-apple.S
+[618/962] Compiling vpaes-x86-linux.S
+[619/962] Compiling vpaes-x86-apple.S
+[620/962] Compiling vpaes-armv8-win.S
+[621/962] Compiling aes128gcmsiv-x86_64-apple.S
+[622/962] Compiling vpaes-armv8-linux.S
+[623/962] Compiling vpaes-armv8-apple.S
+[624/962] Compiling vpaes-armv7-linux.S
+[625/962] Compiling sha512-x86_64-apple.S
+[626/962] Compiling sha512-x86_64-linux.S
+[627/962] Compiling sha512-armv8-win.S
+[628/962] Compiling sha512-armv8-linux.S
+[629/962] Compiling sha512-armv8-apple.S
+[630/962] Compiling sha512-armv4-linux.S
+[631/962] Compiling sha512-586-apple.S
+[632/962] Compiling sha512-586-linux.S
+[633/962] Compiling sha256-x86_64-linux.S
+[634/962] Compiling sha256-x86_64-apple.S
+[635/962] Compiling sha256-armv8-win.S
+[636/962] Compiling sha256-armv8-linux.S
+[637/962] Compiling sha256-armv4-linux.S
+[638/962] Compiling sha256-armv8-apple.S
+[639/962] Compiling sha256-586-linux.S
+[640/962] Compiling sha256-586-apple.S
+[641/962] Compiling sha1-x86_64-linux.S
+[642/962] Compiling sha1-armv8-win.S
+[643/962] Compiling sha1-x86_64-apple.S
+[644/962] Compiling sha1-armv8-linux.S
+[645/962] Compiling sha1-armv8-apple.S
+[646/962] Compiling sha1-armv4-large-linux.S
+[647/962] Compiling sha1-586-linux.S
+[648/962] Compiling rsaz-avx2-linux.S
+[649/962] Compiling rdrand-x86_64-linux.S
+[650/962] Compiling rsaz-avx2-apple.S
+[651/962] Compiling p256_beeu-x86_64-asm-linux.S
+[652/962] Compiling p256_beeu-x86_64-asm-apple.S
+[653/962] Compiling rdrand-x86_64-apple.S
+[654/962] Compiling sha1-586-apple.S
+[655/962] Compiling p256_beeu-armv8-asm-win.S
+[656/962] Compiling p256_beeu-armv8-asm-linux.S
+[657/962] Compiling p256-x86_64-asm-linux.S
+[658/962] Compiling p256_beeu-armv8-asm-apple.S
+[659/962] Compiling p256-armv8-asm-linux.S
+[660/962] Compiling ghashv8-armv8-win.S
+[661/962] Compiling p256-armv8-asm-win.S
+[662/962] Compiling ghashv8-armv8-apple.S
+[663/962] Compiling p256-x86_64-asm-apple.S
+[664/962] Compiling ghashv8-armv8-linux.S
+[665/962] Compiling ghashv8-armv7-linux.S
+[666/962] Compiling p256-armv8-asm-apple.S
+[667/962] Compiling ghash-x86_64-apple.S
+[668/962] Compiling ghash-x86-apple.S
+[669/962] Compiling ghash-ssse3-x86_64-linux.S
+[670/962] Compiling ghash-x86_64-linux.S
+[671/962] Compiling ghash-ssse3-x86-apple.S
+[672/962] Compiling ghash-ssse3-x86-linux.S
+[673/962] Compiling ghash-ssse3-x86_64-apple.S
+[674/962] Compiling ghash-neon-armv8-win.S
+[675/962] Compiling ghash-x86-linux.S
+[676/962] Compiling ghash-neon-armv8-apple.S
+[677/962] Compiling ghash-armv4-linux.S
+[678/962] Compiling ghash-neon-armv8-linux.S
+[679/962] Compiling co-586-apple.S
+[680/962] Compiling bsaes-armv7-linux.S
+[681/962] Compiling bn-armv8-linux.S
+[682/962] Compiling bn-armv8-win.S
+[683/962] Compiling co-586-linux.S
+[684/962] Compiling bn-armv8-apple.S
+[685/962] Compiling armv8-mont-linux.S
+[686/962] Compiling bn-586-apple.S
+[687/962] Compiling bn-586-linux.S
+[688/962] Compiling armv8-mont-apple.S
+[689/962] Compiling armv8-mont-win.S
+[690/962] Compiling armv4-mont-linux.S
+[691/962] Compiling aesv8-gcm-armv8-linux.S
+[692/962] Compiling aesv8-gcm-armv8-win.S
+[693/962] Compiling aesv8-gcm-armv8-apple.S
+[694/962] Compiling aesv8-armv8-linux.S
+[695/962] Compiling aesv8-armv8-win.S
+[696/962] Compiling aesv8-armv8-apple.S
+[697/962] Compiling aesv8-armv7-linux.S
+[698/962] Compiling aesni-x86_64-linux.S
+[699/962] Compiling aesni-x86_64-apple.S
+[700/962] Compiling aesni-x86-linux.S
+[701/962] Compiling aesni-x86-apple.S
+[702/962] Compiling aesni-gcm-x86_64-linux.S
+[703/962] Compiling aes-gcm-avx2-x86_64-linux.S
+[704/962] Compiling aesni-gcm-x86_64-apple.S
+[705/962] Compiling aes-gcm-avx2-x86_64-apple.S
+[706/962] Compiling aes-gcm-avx10-x86_64-linux.S
+[707/962] Compiling aes-gcm-avx10-x86_64-apple.S
+[708/962] Compiling x_sig.cc
+[709/962] Compiling x_pubkey.cc
+[710/962] Compiling x_name.cc
+[711/962] Compiling x_spki.cc
+[712/962] Compiling x_val.cc
+[713/962] Compiling x_req.cc
+[714/962] Compiling x_x509.cc
+[715/962] Compiling x_x509a.cc
+[716/962] Compiling x509spki.cc
+[717/962] Compiling x_exten.cc
+[718/962] Compiling x_attrib.cc
+[719/962] Compiling x_algor.cc
+[720/962] Compiling x509rset.cc
+[721/962] Compiling x509name.cc
+[722/962] Compiling x_all.cc
+[723/962] Compiling x_crl.cc
+[724/962] Compiling x509_txt.cc
+[725/962] Compiling x509_set.cc
+[726/962] Compiling x509_v3.cc
+[727/962] Compiling x509cset.cc
+[728/962] Compiling x509_trs.cc
+[729/962] Compiling x509_req.cc
+[730/962] Compiling x509_vpm.cc
+[731/962] Compiling x509_vfy.cc
+[732/962] Compiling x509_d2.cc
+[733/962] Compiling x509_def.cc
+[734/962] Compiling x509.cc
+[735/962] Compiling x509_att.cc
+[736/962] Compiling x509_ext.cc
+[737/962] Compiling x509_lu.cc
+[738/962] Compiling x509_cmp.cc
+[739/962] Compiling x509_obj.cc
+[740/962] Compiling v3_prn.cc
+[741/962] Compiling v3_ocsp.cc
+[742/962] Compiling v3_pmaps.cc
+[743/962] Compiling v3_purp.cc
+[744/962] Compiling v3_pcons.cc
+[745/962] Compiling v3_skey.cc
+[746/962] Compiling v3_ncons.cc
+[747/962] Compiling v3_utl.cc
+[748/962] Compiling v3_int.cc
+[749/962] Compiling v3_genn.cc
+[750/962] Compiling v3_ia5.cc
+[751/962] Compiling v3_info.cc
+[752/962] Compiling v3_enum.cc
+[753/962] Compiling v3_lib.cc
+[754/962] Compiling v3_extku.cc
+[755/962] Compiling v3_crld.cc
+[756/962] Compiling t_x509a.cc
+[757/962] Compiling v3_akey.cc
+[758/962] Compiling v3_cpols.cc
+[758/962] Compiling v3_akeya.cc
+[759/962] Compiling v3_bcons.cc
+[761/962] Compiling v3_bitst.cc
+[762/962] Compiling v3_alt.cc
+[763/962] Compiling v3_conf.cc
+[764/962] Compiling i2d_pr.cc
+[765/962] Compiling t_crl.cc
+[766/962] Compiling by_file.cc
+[767/962] Compiling name_print.cc
+[767/962] Compiling t_x509.cc
+[768/962] Compiling t_req.cc
+[770/962] Compiling rsa_pss.cc
+[771/962] Compiling policy.cc
+[772/962] Compiling a_digest.cc
+[773/962] Compiling a_sign.cc
+[774/962] Compiling algorithm.cc
+[775/962] Compiling a_verify.cc
+[776/962] Compiling by_dir.cc
+[777/962] Compiling asn1_gen.cc
+[778/962] Compiling trust_token.cc
+[779/962] Compiling voprf.cc
+[780/962] Compiling thread.cc
+[781/962] Compiling thread_none.cc
+[782/962] Compiling thread_win.cc
+[783/962] Compiling thread_pthread.cc
+[784/962] Compiling stack.cc
+[785/962] Compiling slhdsa.cc
+[786/962] Compiling pmbtoken.cc
+[787/962] Compiling spake2plus.cc
+[788/962] Compiling rsa_extra.cc
+[788/962] Compiling sha256.cc
+[789/962] Compiling sha512.cc
+[791/962] Compiling sha1.cc
+[792/962] Compiling siphash.cc
+[793/962] Compiling rsa_print.cc
+[794/962] Compiling rsa_crypt.cc
+[795/962] Compiling rsa_asn1.cc
+[796/962] Compiling rc4.cc
+[797/962] Compiling ios.cc
+[798/962] Compiling urandom.cc
+[799/962] Compiling rand.cc
+[800/962] Compiling windows.cc
+[801/962] Compiling refcount.cc
+[801/962] Compiling trusty.cc
+[803/962] Compiling passive.cc
+[804/962] Compiling poly1305_arm_asm.S
+[805/962] Compiling deterministic.cc
+[806/962] Compiling poly1305_vec.cc
+[807/962] Compiling poly1305_arm.cc
+[808/962] Compiling forkunsafe.cc
+[809/962] Compiling poly1305.cc
+[810/962] Compiling fork_detect.cc
+[811/962] Compiling getentropy.cc
+[812/962] Compiling pool.cc
+[813/962] Compiling pem_x509.cc
+[814/962] Compiling pem_xaux.cc
+[815/962] Compiling pkcs7.cc
+[816/962] Compiling pkcs7_x509.cc
+[817/962] Compiling p5_pbev2.cc
+[818/962] Compiling pkcs8_x509.cc
+[819/962] Compiling pkcs8.cc
+[820/962] Compiling pem_all.cc
+[821/962] Compiling pem_pkey.cc
+[822/962] Compiling pem_oth.cc
+[823/962] Compiling obj_xref.cc
+[824/962] Compiling pem_pk8.cc
+[825/962] Compiling pem_info.cc
+[826/962] Compiling obj.cc
+[827/962] Compiling pem_lib.cc
+[828/962] Compiling mlkem.cc
+[829/962] Compiling mldsa.cc
+[830/962] Compiling mem.cc
+[831/962] Compiling lhash.cc
+[832/962] Compiling md4.cc
+[833/962] Compiling md5.cc
+[834/962] Compiling poly_rq_mul.S
+[835/962] Compiling fips_shared_support.cc
+[836/962] Compiling hrss.cc
+[837/962] Compiling kyber.cc
+[838/962] Compiling pbkdf.cc
+[839/962] Compiling ex_data.cc
+[840/962] Compiling scrypt.cc
+[841/962] Compiling sign.cc
+[842/962] Compiling print.cc
+[843/962] Compiling hpke.cc
+[844/962] Compiling p_x25519.cc
+[845/962] Compiling p_ed25519_asn1.cc
+[846/962] Compiling p_rsa_asn1.cc
+[847/962] Compiling p_x25519_asn1.cc
+[848/962] Compiling p_hkdf.cc
+[849/962] Compiling p_rsa.cc
+[850/962] Compiling p_dh.cc
+[851/962] Compiling p_dh_asn1.cc
+[852/962] Compiling p_ed25519.cc
+[853/962] Compiling evp_ctx.cc
+[854/962] Compiling p_ec.cc
+[855/962] Compiling p_ec_asn1.cc
+[856/962] Compiling p_dsa_asn1.cc
+[857/962] Compiling ecdh.cc
+[858/962] Compiling engine.cc
+[859/962] Compiling evp.cc
+[860/962] Compiling hash_to_curve.cc
+[861/962] Compiling err.cc
+[862/962] Compiling ecdsa_asn1.cc
+[863/962] Compiling evp_asn1.cc
+[864/962] Compiling bcm.cc
+[865/962] Compiling ec_derive.cc
+[866/962] Compiling params.cc
+[867/962] Compiling dsa.cc
+[868/962] Compiling des.cc
+[869/962] Compiling x25519-asm-arm.S
+[870/962] Compiling dsa_asn1.cc
+[871/962] Compiling dh_asn1.cc
+[872/962] Compiling ec_asn1.cc
+[873/962] Compiling digest_extra.cc
+[874/962] Compiling cpu_intel.cc
+[875/962] Compiling cpu_arm_linux.cc
+[875/962] Compiling cpu_arm_freebsd.cc
+[877/962] Compiling cpu_aarch64_win.cc
+[878/962] Compiling curve25519_64_adx.cc
+[879/962] Compiling crypto.cc
+[880/962] Compiling curve25519.cc
+[881/962] Compiling spake25519.cc
+[882/962] Compiling cpu_aarch64_fuchsia.cc
+[883/962] Compiling cpu_aarch64_openbsd.cc
+[884/962] Compiling cpu_aarch64_linux.cc
+[885/962] Compiling cpu_aarch64_sysreg.cc
+[886/962] Compiling get_cipher.cc
+[887/962] Compiling tls_cbc.cc
+[888/962] Compiling conf.cc
+[889/962] Compiling cpu_aarch64_apple.cc
+[890/962] Compiling e_des.cc
+[891/962] Compiling e_null.cc
+[892/962] Compiling e_rc4.cc
+[893/962] Compiling e_aesgcmsiv.cc
+[894/962] Compiling e_aesctrhmac.cc
+[895/962] Compiling e_tls.cc
+[896/962] Compiling e_rc2.cc
+[897/962] Compiling e_chacha20poly1305.cc
+[898/962] Compiling derive_key.cc
+[899/962] Compiling chacha.cc
+[900/962] Compiling buf.cc
+[901/962] Compiling unicode.cc
+[902/962] Compiling ber.cc
+[903/962] Compiling asn1_compat.cc
+[904/962] Compiling cbb.cc
+[905/962] Compiling cbs.cc
+[906/962] Compiling blake2.cc
+[907/962] Compiling printf.cc
+[908/962] Compiling pair.cc
+[909/962] Compiling hexdump.cc
+[910/962] Compiling socket.cc
+[911/962] Compiling socket_helper.cc
+[912/962] Compiling bn_asn1.cc
+[913/962] Compiling convert.cc
+[914/962] Compiling file.cc
+[915/962] Compiling errno.cc
+[916/962] Compiling fd.cc
+[917/962] Compiling bio_mem.cc
+[917/962] Compiling base64.cc
+[919/962] Compiling bio.cc
+[920/962] Compiling connect.cc
+[921/962] Compiling tasn_utl.cc
+[922/962] Compiling f_string.cc
+[923/962] Compiling posix_time.cc
+[924/962] Compiling tasn_typ.cc
+[925/962] Compiling tasn_fre.cc
+[926/962] Compiling tasn_enc.cc
+[927/962] Compiling tasn_new.cc
+[928/962] Compiling tasn_dec.cc
+[929/962] Compiling asn1_par.cc
+[930/962] Compiling f_int.cc
+[931/962] Compiling asn_pack.cc
+[932/962] Compiling a_utctm.cc
+[933/962] Compiling a_type.cc
+[934/962] Compiling asn1_lib.cc
+[935/962] Compiling a_octet.cc
+[936/962] Compiling a_time.cc
+[937/962] Compiling a_object.cc
+[938/962] Compiling a_strnid.cc
+[939/962] Compiling a_strex.cc
+[940/962] Compiling a_i2d_fp.cc
+[941/962] Compiling a_mbstr.cc
+[942/962] Compiling a_int.cc
+[943/962] Compiling a_d2i_fp.cc
+[944/962] Compiling a_dup.cc
+[945/962] Write sources
+[949/962] Compiling a_bitstr.cc
+[950/962] Write sources
+[953/962] Compiling a_bool.cc
+[954/962] Compiling a_gentm.cc
+[955/962] Write sources
+[956/1093] Compiling CAsyncHTTPClient CAsyncHTTPClient.c
+[958/1093] Compiling APNSCore APNSStartLiveActivityNotificationAPSStorage.swift
+[959/1093] Compiling APNSCore APNSClient+Location.swift
+[960/1093] Compiling APNSCore APNSLocationNotification.swift
+[961/1096] Compiling APNSCore APNSClient+FileProvider.swift
+[962/1096] Compiling APNSCore APNSFileProviderNotification.swift
+[963/1096] Compiling APNSCore APNSClient+LiveActivity.swift
+[964/1096] Compiling APNSCore APNSLiveActivityDismissalDate.swift
+[965/1096] Compiling APNSCore APNSLiveActivityNotification.swift
+[966/1096] Compiling APNSCore APNSLiveActivityNotificationAPSStorage.swift
+[967/1096] Compiling APNSCore APNSClient+Background.swift
+[968/1096] Compiling APNSCore Base64.swift
+[969/1096] Compiling APNSCore APNSStartLiveActivityNotification.swift
+[969/1096] Compiling c-nioatomics.c
+[971/1096] Compiling APNSCore APNSLiveActivityNotificationEvent.swift
+[972/1096] Compiling APNSCore APNSAlertNotificationSound.swift
+[973/1096] Compiling APNSCore APNSClient+Alert.swift
+[974/1096] Compiling APNSCore APNSBackgroundNotification.swift
+[974/1096] Compiling c-atomics.c
+[978/1098] Compiling APNSCore APNSErrorResponse.swift
+[979/1098] Compiling APNSCore APNSClient+Complication.swift
+[980/1098] Compiling APNSCore APNSComplicationNotification.swift
+[981/1098] Compiling APNSCore EmptyPayload.swift
+[982/1098] Emitting module Algorithms
+[983/1098] Compiling APNSCore APNSAuthenticationTokenManager.swift
+[984/1098] Compiling APNSCore APNSClient.swift
+[985/1098] Compiling APNSCore APNSEnvironment.swift
+[986/1098] Compiling APNSCore APNSError.swift
+[999/1104] Emitting module Atomics
+[1003/1104] Emitting module BitCollections
+[1004/1104] Compiling Atomics IntegerOperations.swift
+[1005/1104] Compiling Atomics Unmanaged extensions.swift
+[1006/1111] Compiling Algorithms Trim.swift
+[1007/1111] Compiling Algorithms Unique.swift
+[1008/1111] Compiling Algorithms Windows.swift
+[1016/1111] Compiling BitCollections BitSet+SetAlgebra isSuperset.swift
+[1017/1111] Compiling BitCollections BitSet+SetAlgebra subtract.swift
+[1018/1111] Compiling BitCollections BitSet+SetAlgebra subtracting.swift
+[1019/1111] Compiling BitCollections BitSet+SetAlgebra symmetricDifference.swift
+[1020/1111] Compiling BitCollections BitSet+SetAlgebra union.swift
+[1021/1111] Compiling BitCollections BitSet+Sorted Collection APIs.swift
+[1022/1111] Compiling BitCollections BitSet.Counted.swift
+[1023/1111] Compiling APNSCore APNSAlertNotificationAPSStorage.swift
+[1024/1111] Compiling APNSCore APNSAlertNotificationContent.swift
+[1025/1111] Compiling APNSCore APNSAlertNotificationInterruptionLevel.swift
+[1026/1111] Compiling BitCollections BitSet+SetAlgebra isEqualSet.swift
+[1027/1111] Compiling BitCollections BitSet+SetAlgebra isStrictSubset.swift
+[1028/1111] Compiling BitCollections BitSet+SetAlgebra isStrictSuperset.swift
+[1029/1111] Compiling BitCollections BitSet+SetAlgebra isSubset.swift
+[1030/1111] Compiling BitCollections BitSet+CustomDebugStringConvertible.swift
+[1031/1111] Compiling BitCollections BitSet+CustomReflectable.swift
+[1032/1111] Compiling BitCollections BitSet+CustomStringConvertible.swift
+[1033/1111] Compiling BitCollections BitSet+Equatable.swift
+[1034/1111] Compiling BitCollections BitSet+ExpressibleByArrayLiteral.swift
+[1035/1111] Compiling BitCollections BitSet+Extras.swift
+[1036/1111] Compiling BitCollections BitSet+Hashable.swift
+[1057/1111] Compiling APNSCore APNSPushType.swift
+[1058/1111] Compiling APNSCore APNSRequest.swift
+[1059/1111] Compiling APNSCore APNSResponse.swift
+[1060/1111] Compiling APNSCore APNSAlertNotification.swift
+[1061/1111] Compiling BitCollections BitSet.Index.swift
+[1062/1111] Compiling BitCollections BitSet._UnsafeHandle.swift
+[1063/1111] Compiling BitCollections BitSet.swift
+[1064/1111] Compiling BitCollections Range+Utilities.swift
+[1065/1111] Compiling BitCollections Slice+Utilities.swift
+[1066/1111] Compiling BitCollections UInt+Tricks.swift
+[1067/1111] Compiling BitCollections _Word.swift
+[1068/1113] Compiling NIOConcurrencyHelpers lock.swift
+[1069/1113] Emitting module NIOConcurrencyHelpers
+[1070/1113] Compiling NIOConcurrencyHelpers NIOLockedValueBox.swift
+[1071/1113] Compiling NIOConcurrencyHelpers atomics.swift
+[1072/1113] Compiling NIOConcurrencyHelpers NIOAtomic.swift
+[1073/1113] Compiling NIOConcurrencyHelpers NIOLock.swift
+[1074/1113] Emitting module Collections
+[1075/1113] Compiling Collections Collections.swift
+[1076/1200] Compiling NIOCore IPProtocol.swift
+[1077/1200] Compiling NIOCore IntegerBitPacking.swift
+[1078/1200] Compiling NIOCore IntegerTypes.swift
+[1079/1200] Compiling NIOCore Interfaces.swift
+[1080/1200] Compiling NIOCore NIOScheduledCallback.swift
+[1081/1200] Compiling NIOCore NIOSendable.swift
+[1082/1200] Compiling NIOCore RecvByteBufferAllocator.swift
+[1083/1203] Compiling NIOCore Linux.swift
+[1084/1203] Compiling NIOCore MarkedCircularBuffer.swift
+[1085/1203] Compiling NIOCore MulticastChannel.swift
+[1086/1203] Compiling NIOCore NIOAny.swift
+[1087/1203] Compiling NIOCore NIOCloseOnErrorHandler.swift
+[1088/1203] Compiling NIOCore NIOCoreSendableMetatype.swift
+[1089/1203] Compiling NIOCore NIOLoopBound.swift
+[1090/1203] Compiling NIOCore NIOPooledRecvBufferAllocator.swift
+[1091/1203] Compiling ConsoleKitTerminal Console+Wait.swift
+[1092/1203] Compiling ConsoleKitTerminal ConsoleColor.swift
+[1093/1203] Compiling ConsoleKitTerminal ConsoleStyle.swift
+[1094/1203] Compiling ConsoleKitTerminal Console.swift
+[1095/1203] Compiling ConsoleKitTerminal Terminal.swift
+[1096/1203] Compiling NIOCore IOData.swift
+[1097/1203] Emitting module ConsoleKitTerminal
+[1098/1203] Compiling ConsoleKitTerminal ActivityBar.swift
+[1099/1203] Compiling ConsoleKitTerminal ActivityIndicator.swift
+[1100/1203] Compiling ConsoleKitTerminal ActivityIndicatorRenderer.swift
+[1101/1203] Compiling ConsoleKitTerminal ActivityIndicatorState.swift
+[1110/1211] Compiling NIOCore EventLoopFuture+Deprecated.swift
+[1111/1211] Compiling NIOCore EventLoopFuture+WithEventLoop.swift
+[1112/1211] Compiling NIOCore EventLoopFuture.swift
+[1113/1211] Compiling NIOCore FileDescriptor.swift
+[1114/1211] Compiling NIOCore FileHandle.swift
+[1115/1211] Compiling NIOCore FileRegion.swift
+[1116/1211] Compiling NIOCore GlobalSingletons.swift
+[1117/1211] Compiling NIOCore IO.swift
+[1118/1211] Compiling NIOCore NIOThrowingAsyncSequenceProducer.swift
+[1119/1211] Compiling NIOCore BSDSocketAPI.swift
+[1120/1211] Compiling NIOCore ByteBuffer-aux.swift
+[1121/1211] Compiling NIOCore ByteBuffer-binaryEncodedLengthPrefix.swift
+[1122/1211] Compiling NIOCore ByteBuffer-conversions.swift
+[1123/1211] Compiling NIOCore ByteBuffer-core.swift
+[1124/1211] Compiling NIOCore ByteBuffer-hex.swift
+[1125/1211] Compiling NIOCore ByteBuffer-int.swift
+[1126/1211] Compiling NIOCore ByteBuffer-lengthPrefix.swift
+[1127/1211] Compiling ConsoleKitTerminal AnySendableHashable.swift
+[1128/1211] Compiling ConsoleKitTerminal ConsoleLogger.swift
+[1129/1211] Compiling ConsoleKitTerminal LoggerFragment.swift
+[1130/1211] Compiling NIOCore AsyncChannelHandler.swift
+[1131/1211] Compiling NIOCore AsyncChannelInboundStream.swift
+[1132/1211] Compiling NIOCore AsyncChannelOutboundWriter.swift
+[1133/1211] Compiling NIOCore NIOAsyncSequenceProducer.swift
+[1134/1211] Compiling NIOCore NIOAsyncSequenceProducerStrategies.swift
+[1135/1211] Compiling NIOCore NIOAsyncWriter.swift
+[1136/1211] Emitting module NIOCore
+[1137/1211] Compiling NIOCore CircularBuffer.swift
+[1138/1211] Compiling NIOCore Codec.swift
+[1139/1211] Compiling NIOCore ConvenienceOptionSupport.swift
+[1140/1211] Compiling NIOCore DeadChannel.swift
+[1141/1211] Compiling NIOCore DispatchQueue+WithFuture.swift
+[1142/1211] Compiling NIOCore EventLoop+Deprecated.swift
+[1143/1211] Compiling NIOCore EventLoop+SerialExecutor.swift
+[1144/1211] Compiling NIOCore EventLoop.swift
+[1145/1211] Compiling NIOCore EventLoopFuture+AssumeIsolated.swift
+[1166/1233] Compiling NIOCore SingleStepByteToMessageDecoder.swift
+[1167/1233] Compiling NIOCore SocketAddresses.swift
+[1168/1233] Compiling NIOCore SocketOptionProvider.swift
+[1169/1233] Compiling NIOCore SystemCallHelpers.swift
+[1170/1233] Compiling NIOCore TimeAmount+Duration.swift
+[1171/1233] Compiling NIOCore TypeAssistedChannelHandler.swift
+[1172/1233] Compiling NIOCore UniversalBootstrapSupport.swift
+[1173/1233] Compiling NIOCore Utilities.swift
+[1174/1378] Compiling SQLKit SQLPredicateBuilder.swift
+[1175/1378] Compiling SQLKit SQLQueryBuilder.swift
+[1176/1378] Compiling SQLKit SQLQueryFetcher.swift
+[1177/1378] Compiling SQLKit SQLUnionBuilder.swift
+[1178/1378] Compiling SQLKit SQLUpdateBuilder.swift
+[1179/1378] Compiling SQLKit SQLAliasedColumnListBuilder.swift
+[1180/1380] Compiling SQLKit SQLSecondaryPredicateGroupBuilder.swift
+[1181/1380] Compiling SQLKit SQLSelectBuilder.swift
+[1182/1380] Compiling SQLKit SQLSubqueryBuilder.swift
+[1183/1380] Compiling SQLKit SQLExpressions+Deprecated.swift
+[1184/1380] Compiling SQLKit SQLPredicateGroupBuilder.swift
+[1185/1380] Compiling SQLKit SQLRawBuilder.swift
+[1186/1380] Compiling SQLKit SQLDialect.swift
+[1187/1380] Compiling SQLKit SQLDatabase+Deprecated.swift
+[1188/1380] Compiling SQLKit SQLError.swift
+[1189/1380] Emitting module ConsoleKitCommands
+[1190/1380] Compiling SQLKit SQLReturningBuilder.swift
+[1191/1380] Compiling SQLKit SQLSecondaryPredicateBuilder.swift
+[1192/1380] Compiling SQLKit SQLSubqueryClauseBuilder.swift
+[1193/1380] Compiling SQLKit SQLUnqualifiedColumnListBuilder.swift
+[1194/1380] Compiling SQLKit SQLDatabase.swift
+[1195/1380] Compiling SQLKit SQLDatabaseReportedVersion.swift
+[1196/1380] Compiling NIOEmbedded Embedded.swift
+[1197/1380] Emitting module NIOEmbedded
+[1198/1380] Compiling NIOEmbedded AsyncTestingChannel.swift
+[1199/1380] Compiling NIOEmbedded AsyncTestingEventLoop.swift
+[1200/1380] Compiling ConsoleKitCommands String+LevenshteinDistance.swift
+[1201/1380] Compiling ConsoleKitCommands Utilities.swift
+[1202/1382] Compiling ConsoleKit Exports.swift
+[1203/1382] Emitting module ConsoleKit
+[1211/1382] Emitting module NIOPosix
+[1212/1382] Compiling SQLKit SQLReturning.swift
+[1213/1382] Compiling SQLKit SQLSubquery.swift
+[1214/1382] Compiling SQLKit SQLTableConstraintAlgorithm.swift
+[1215/1382] Compiling SQLKit SQLAlterEnum.swift
+[1216/1382] Compiling SQLKit SQLAlterTable.swift
+[1217/1382] Compiling SQLKit SQLCreateEnum.swift
+[1220/1382] Compiling SQLKit SQLCommonUnionBuilder.swift
+[1221/1382] Compiling SQLKit SQLJoinBuilder.swift
+[1222/1382] Compiling SQLKit SQLPartialResultBuilder.swift
+[1223/1382] Compiling SQLKit SQLLockingClause.swift
+[1224/1382] Compiling SQLKit SQLOrderBy.swift
+[1225/1388] Compiling SQLKit SQLAlias.swift
+[1226/1388] Compiling SQLKit SQLBetween.swift
+[1227/1388] Compiling SQLKit SQLColumn.swift
+[1228/1388] Compiling SQLKit SQLConstraint.swift
+[1229/1388] Compiling SQLKit SQLDataType.swift
+[1230/1388] Compiling SQLKit SQLDirection.swift
+[1231/1388] Compiling SQLKit SQLDistinct.swift
+[1232/1388] Compiling SQLKit SQLCreateIndex.swift
+[1233/1388] Compiling SQLKit SQLCreateTable.swift
+[1234/1388] Compiling SQLKit SQLCreateTrigger.swift
+[1235/1388] Compiling SQLKit SQLDelete.swift
+[1236/1388] Compiling SQLKit SQLDropEnum.swift
+[1237/1388] Compiling SQLKit SQLQueryBuilders+Deprecated.swift
+[1238/1388] Compiling SQLKit Exports.swift
+[1239/1388] Emitting module SQLKit
+[1254/1400] Compiling SQLKit SQLAlterColumnDefinitionType.swift
+[1255/1400] Compiling SQLKit SQLColumnAssignment.swift
+[1256/1400] Compiling SQLKit SQLColumnConstraintAlgorithm.swift
+[1257/1400] Compiling SQLKit SQLColumnDefinition.swift
+[1258/1400] Compiling SQLKit SQLCommonTableExpression.swift
+[1259/1400] Compiling SQLKit SQLConflictAction.swift
+[1260/1400] Compiling SQLKit SQLConflictResolutionStrategy.swift
+[1261/1400] Compiling SQLKit SQLDropBehaviour.swift
+[1262/1400] Compiling SQLKit SQLEnumDataType.swift
+[1263/1400] Compiling SQLKit SQLExcludedColumn.swift
+[1264/1400] Compiling SQLKit SQLForeignKey.swift
+[1265/1400] Compiling SQLKit SQLJoin.swift
+[1266/1400] Compiling SQLKit SQLJoinMethod.swift
+[1267/1400] Compiling SQLKit SQLDropIndex.swift
+[1268/1400] Compiling SQLKit SQLDropTable.swift
+[1269/1400] Compiling SQLKit SQLDropTrigger.swift
+[1270/1400] Compiling SQLKit SQLInsert.swift
+[1271/1400] Compiling SQLKit SQLSelect.swift
+[1272/1400] Compiling SQLKit SQLUnion.swift
+[1273/1400] Compiling SQLKit SQLUpdate.swift
+[1274/1400] Compiling SQLKit SQLExpression.swift
+[1275/1400] Compiling SQLKit SQLSerializer.swift
+[1276/1400] Compiling SQLKit SQLStatement.swift
+[1277/1400] Compiling SQLKit SQLBinaryExpression.swift
+[1278/1400] Compiling SQLKit SQLBinaryOperator.swift
+[1279/1400] Compiling SQLKit SQLBind.swift
+[1293/1400] Compiling NIOPosix VsockChannelEvents.swift
+[1294/1400] Compiling NIOPosix resource_bundle_accessor.swift
+[1295/1400] Compiling SQLKit SQLConflictUpdateBuilder.swift
+[1296/1400] Compiling SQLKit SQLCreateEnumBuilder.swift
+[1297/1400] Compiling SQLKit SQLCreateIndexBuilder.swift
+[1298/1400] Compiling SQLKit SQLCreateTableBuilder.swift
+[1299/1400] Compiling SQLKit SQLCreateTriggerBuilder.swift
+[1300/1400] Compiling SQLKit SQLDeleteBuilder.swift
+[1301/1400] Compiling SQLKit SQLDropEnumBuilder.swift
+[1302/1400] Compiling SQLKit SQLDropIndexBuilder.swift
+[1303/1400] Compiling SQLKit SQLDropTableBuilder.swift
+[1304/1400] Compiling SQLKit SQLDropTriggerBuilder.swift
+[1305/1400] Compiling SQLKit SQLInsertBuilder.swift
+[1315/1400] Compiling NIOPosix ThreadWindows.swift
+[1316/1400] Compiling NIOPosix UnsafeTransfer.swift
+[1317/1400] Compiling NIOPosix Utilities.swift
+[1318/1400] Compiling NIOPosix VsockAddress.swift
+[1351/1461] Compiling SQLKit SQLFunction.swift
+[1352/1461] Compiling SQLKit SQLGroupExpression.swift
+[1353/1461] Compiling SQLKit SQLIdentifier.swift
+[1354/1461] Compiling SQLKit SQLList.swift
+[1355/1461] Compiling SQLKit SQLLiteral.swift
+[1356/1461] Compiling SQLKit SQLRaw.swift
+[1357/1461] Compiling SQLKit SQLCodingUtilities.swift
+[1358/1461] Compiling SQLKit SQLQueryEncoder.swift
+[1359/1461] Compiling SQLKit SQLRow.swift
+[1360/1461] Compiling SQLKit SQLRowDecoder.swift
+[1361/1461] Compiling SQLKit SomeCodingKey.swift
+[1362/1461] Compiling SQLKit StringHandling.swift
+[1363/1461] Emitting module NIO
+[1364/1461] Compiling NIO Exports.swift
+[1365/1587] Compiling FluentKit OptionalChild.swift
+[1366/1587] Compiling FluentKit OptionalField.swift
+[1367/1587] Compiling FluentKit OptionalParent.swift
+[1368/1589] Compiling FluentKit Siblings.swift
+[1369/1589] Compiling FluentKit Timestamp.swift
+[1370/1589] Compiling FluentKit TimestampFormat.swift
+[1371/1589] Compiling FluentKit Parent.swift
+[1372/1589] Compiling FluentKit Property.swift
+[1373/1589] Compiling FluentKit Relation.swift
+[1374/1589] Compiling FluentKit DatabaseQuery+Aggregate.swift
+[1375/1589] Compiling FluentKit DatabaseQuery+Field.swift
+[1376/1589] Compiling FluentKit DatabaseQuery+Filter.swift
+[1377/1589] Compiling FluentKit QueryBuilder+Paginate.swift
+[1378/1589] Compiling FluentKit QueryBuilder+Range.swift
+[1379/1589] Compiling FluentKit QueryBuilder+Set.swift
+[1380/1589] Compiling FluentKit QueryBuilder+Sort.swift
+[1381/1589] Compiling FluentKit QueryBuilder.swift
+[1382/1589] Compiling FluentKit DatabaseQuery+Action.swift
+[1383/1589] Emitting module _NIOFileSystem
+[1385/1594] Compiling AsyncKit Optional+StrictMap.swift
+[1386/1594] Compiling AsyncKit Exports.swift
+[1387/1594] Compiling FluentKit QueryBuilder+Filter.swift
+[1388/1594] Compiling FluentKit Fields.swift
+[1389/1594] Compiling FluentKit MirrorBypass.swift
+[1390/1594] Compiling FluentKit Operators.swift
+[1391/1594] Compiling FluentKit ValueOperators+Array.swift
+[1392/1594] Compiling FluentKit ValueOperators+String.swift
+[1393/1594] Compiling FluentKit ValueOperators.swift
+[1394/1594] Compiling FluentKit Boolean.swift
+[1395/1594] Compiling FluentKit QueryBuilder+Group.swift
+[1396/1594] Compiling FluentKit QueryBuilder+Join+DirectRelations.swift
+[1397/1594] Compiling FluentKit QueryBuilder+Join.swift
+[1398/1594] Emitting module AsyncKit
+[1399/1594] Compiling FluentKit Model+CRUD.swift
+[1400/1594] Compiling FluentKit Model.swift
+[1401/1594] Compiling FluentKit ModelAlias.swift
+[1402/1594] Compiling FluentKit Schema.swift
+[1403/1594] Compiling FluentKit FieldOperators.swift
+[1424/1594] Compiling NIOSOCKS ClientStateMachine.swift
+[1425/1595] Emitting module NIOHTTP1
+[1426/1597] Compiling NIOTLS TLSEvents.swift
+[1427/1597] Compiling NIOTLS SNIHandler.swift
+[1432/1597] Compiling NIOSOCKS SOCKSResponse.swift
+[1433/1597] Emitting module NIOSOCKS
+[1438/1597] Compiling NIOSOCKS SelectedAuthenticationMethod.swift
+[1445/1597] Compiling NIOFoundationCompat Codable+ByteBuffer.swift
+[1446/1597] Compiling NIOFoundationCompat JSONSerialization+ByteBuffer.swift
+[1447/1597] Compiling NIOTLS NIOTypedApplicationProtocolNegotiationHandler.swift
+[1448/1597] Compiling NIOTLS ProtocolNegotiationHandlerStateMachine.swift
+[1449/1597] Compiling NIOTLS ApplicationProtocolNegotiationHandler.swift
+[1450/1597] Emitting module NIOTLS
+[1462/1627] Emitting module FluentKit
+[1463/1639] Compiling NIOFoundationCompat WaitSpinningRunLoop.swift
+[1464/1639] Compiling NIOFoundationCompat ByteBuffer-foundation.swift
+[1465/1639] Emitting module NIOFoundationCompat
+[1466/1671] Compiling _NIOFileSystem NIOFilePath.swift
+[1467/1671] Compiling _NIOFileSystem NIOFileSystemSendableMetatype.swift
+[1468/1671] Compiling _NIOFileSystem OpenOptions.swift
+[1469/1671] Compiling _NIOFileSystem String+FileSystem.swift
+[1470/1671] Compiling _NIOFileSystem resource_bundle_accessor.swift
+[1471/1671] Compiling NIOSOCKS ServerStateMachine.swift
+[1472/1674] Compiling NIOTransportServices NIOTSNetworkEvents.swift
+[1473/1674] Compiling NIOTransportServices NIOTSSingletons.swift
+[1479/1676] Compiling FluentKit Model+Concurrency.swift
+[1480/1676] Compiling FluentKit ModelResponder+Concurrency.swift
+[1481/1676] Compiling FluentKit OptionalChild+Concurrency.swift
+[1482/1676] Compiling FluentKit OptionalParent+Concurrency.swift
+[1483/1676] Compiling FluentKit Parent+Concurrency.swift
+[1484/1676] Compiling FluentKit QueryBuilder+Concurrency.swift
+[1485/1676] Compiling FluentKit Relation+Concurrency.swift
+[1486/1676] Compiling FluentKit SchemaBuilder+Concurrency.swift
+[1487/1676] Compiling SQLiteNIO SQLiteCustomFunction.swift
+[1488/1676] Compiling SQLiteNIO SQLiteData.swift
+[1489/1676] Compiling SQLiteNIO Exports.swift
+[1490/1676] Compiling NIOTransportServices AcceptHandler.swift
+[1491/1676] Compiling NIOTransportServices NIOTSDatagramConnectionBootstrap.swift
+[1492/1676] Compiling NIOTransportServices NIOTSDatagramConnectionChannel.swift
+[1493/1676] Compiling NIOTransportServices NIOTSEventLoopGroup.swift
+[1494/1676] Compiling NIOTransportServices NIOTSListenerBootstrap.swift
+[1495/1676] Compiling NIOTransportServices NIOTSListenerChannel.swift
+[1496/1676] Compiling NIOTransportServices StateManagedChannel.swift
+[1497/1676] Compiling NIOTransportServices StateManagedListenerChannel.swift
+[1498/1676] Compiling NIOTransportServices StateManagedNWConnectionChannel.swift
+[1499/1680] Compiling NIOTransportServices NIOTSBootstraps.swift
+[1500/1680] Compiling NIOTransportServices NIOTSChannelOptions.swift
+[1501/1680] Compiling NIOTransportServices NIOTSConnectionBootstrap.swift
+[1504/1680] Compiling NIOTransportServices SocketAddress+NWEndpoint.swift
+[1505/1680] Compiling NIOTransportServices NIOTSDatagramListenerBootstrap.swift
+[1506/1680] Compiling NIOTransportServices NIOTSDatagramListenerChannel.swift
+[1507/1680] Compiling NIOTransportServices NIOFilterEmptyWritesHandler.swift
+[1508/1680] Compiling NIOSSL SSLCertificateExtensions.swift
+[1509/1680] Compiling NIOSSL SSLCertificateName.swift
+[1510/1680] Compiling NIOSSL SSLConnection.swift
+[1511/1680] Compiling NIOSSL SSLContext.swift
+[1512/1680] Compiling NIOSSL NIOSSLClientHandler.swift
+[1513/1680] Compiling NIOSSL NIOSSLHandler+Configuration.swift
+[1514/1680] Compiling NIOSSL NIOSSLHandler.swift
+[1515/1680] Compiling NIOSSL NIOSSLServerHandler.swift
+[1523/1680] Compiling FluentKit BooleanPropertyFormat.swift
+[1524/1680] Compiling FluentKit Children.swift
+[1525/1680] Compiling FluentKit CompositeChildren.swift
+[1526/1680] Compiling FluentKit CompositeID.swift
+[1527/1680] Compiling FluentKit CompositeOptionalChild.swift
+[1528/1680] Compiling FluentKit CompositeOptionalParent.swift
+[1529/1680] Compiling FluentKit CompositeParent.swift
+[1530/1680] Compiling FluentKit Field.swift
+[1531/1680] Compiling FluentKit FieldKey.swift
+[1532/1680] Compiling FluentKit Group.swift
+[1533/1680] Compiling FluentKit ID.swift
+[1534/1680] Compiling FluentKit OptionalBoolean.swift
+[1535/1680] Compiling FluentKit OptionalEnumProperty.swift
+[1536/1680] Compiling FluentKit Exports.swift
+[1537/1680] Compiling FluentKit FluentError.swift
+[1538/1680] Compiling FluentKit ModelMiddleware.swift
+[1539/1680] Compiling FluentKit ModelResponder.swift
+[1540/1680] Compiling FluentKit Migration.swift
+[1541/1680] Compiling FluentKit MigrationLog.swift
+[1542/1680] Compiling FluentKit Migrations.swift
+[1543/1680] Compiling FluentKit Migrator.swift
+[1544/1680] Compiling FluentKit AnyModel.swift
+[1545/1680] Compiling FluentKit EagerLoad.swift
+[1546/1680] Compiling FluentKit Fields+Codable.swift
+[1547/1680] Compiling FluentKit Siblings+Concurrency.swift
+[1548/1680] Compiling FluentKit Database+Logging.swift
+[1549/1680] Compiling FluentKit Database.swift
+[1550/1680] Compiling FluentKit DatabaseID.swift
+[1551/1680] Compiling FluentKit DatabaseInput.swift
+[1552/1680] Compiling FluentKit DatabaseOutput.swift
+[1553/1680] Compiling FluentKit Databases.swift
+[1554/1680] Compiling FluentKit KeyPrefixingStrategy.swift
+[1555/1680] Compiling FluentKit TransactionControlDatabase.swift
+[1556/1680] Compiling FluentKit DatabaseEnum.swift
+[1557/1680] Compiling FluentKit EnumBuilder.swift
+[1558/1680] Compiling FluentKit EnumMetadata.swift
+[1559/1680] Compiling FluentKit EnumProperty.swift
+[1560/1680] Compiling NIOFileSystem Exports.swift
+[1561/1680] Emitting module NIOFileSystem
+[1562/1680] Compiling SQLiteNIO SQLiteRow.swift
+[1563/1681] Compiling _NIOFileSystemFoundationCompat Data+FileSystem.swift
+[1564/1681] Compiling _NIOFileSystemFoundationCompat Date+FileInfo.swift
+[1565/1681] Emitting module _NIOFileSystemFoundationCompat
+[1566/1681] Compiling SotoSignerV4 exports.swift
+[1567/1681] Compiling SotoSignerV4 credentials.swift
+[1568/1681] Emitting module SotoSignerV4
+[1569/1681] Compiling SotoSignerV4 signer.swift
+[1570/1681] Compiling SQLiteNIO SQLiteError.swift
+[1571/1681] Compiling SQLiteNIO SQLiteDatabase.swift
+[1572/1681] Emitting module SQLiteNIO
+[1573/1698] Compiling NIOWebSocket NIOWebSocketServerUpgrader.swift
+[1574/1698] Compiling NIOWebSocket SHA1.swift
+[1575/1698] Compiling SQLiteNIO SQLiteDataType.swift
+[1576/1698] Compiling SQLiteNIO SQLiteDataConvertible.swift
+[1577/1698] Compiling NIOWebSocket NIOWebSocketClientUpgrader.swift
+[1578/1698] Compiling NIOWebSocket NIOWebSocketFrameAggregator.swift
+[1579/1709] Compiling FluentKit DatabaseQuery+Join.swift
+[1580/1709] Compiling FluentKit DatabaseQuery+Range.swift
+[1581/1709] Compiling FluentKit DatabaseQuery+Sort.swift
+[1582/1709] Compiling FluentKit DatabaseQuery+Value.swift
+[1583/1709] Compiling FluentKit DatabaseQuery.swift
+[1584/1709] Compiling FluentKit QueryHistory.swift
+[1585/1709] Compiling FluentKit DatabaseSchema.swift
+[1586/1709] Compiling FluentKit SchemaBuilder.swift
+[1587/1709] Compiling FluentKit OptionalType.swift
+[1588/1709] Compiling FluentKit RandomGeneratable.swift
+[1589/1709] Compiling FluentKit SomeCodingKey.swift
+[1590/1709] Compiling FluentKit UnsafeMutableTransferBox.swift
+[1591/1709] Compiling NIOHPACK IntegerCoding.swift
+[1592/1710] Compiling NIOWebSocket WebSocketErrorCodes.swift
+[1593/1711] Compiling NIOWebSocket WebSocketFrame.swift
+[1594/1729] Compiling NIOHPACK IndexedHeaderTable.swift
+[1595/1729] Compiling NIOWebSocket WebSocketFrameDecoder.swift
+[1596/1729] Compiling NIOWebSocket WebSocketFrameEncoder.swift
+[1597/1729] Compiling NIOWebSocket WebSocketOpcode.swift
+[1598/1729] Compiling NIOExtras MarkedCircularBuffer+PopFirstCheckMarked.swift
+[1599/1729] Compiling NIOExtras NIOExtrasError.swift
+[1600/1729] Compiling NIOExtras NIOLengthFieldBitLength.swift
+[1601/1729] Compiling NIOExtras NIORequestIdentifiable.swift
+[1602/1729] Compiling NIOHPACK HuffmanCoding.swift
+[1603/1729] Compiling NIOHPACK HuffmanTables.swift
+[1604/1729] Emitting module NIOWebSocket
+[1605/1729] Emitting module NIOHPACK
+[1610/1729] Compiling NIOExtras RequestResponseHandler.swift
+[1611/1729] Compiling NIOExtras RequestResponseHandlers+State.swift
+[1612/1729] Compiling NIOHTTPCompression HTTPDecompression.swift
+[1613/1729] Compiling NIOHTTPCompression HTTPCompression.swift
+[1614/1729] Compiling NIOHTTPCompression HTTPResponseDecompressor.swift
+[1615/1729] Emitting module NIOTransportServices
+[1616/1731] Emitting module NIOHTTPCompression
+[1617/1731] Compiling NIOHTTPCompression HTTPResponseCompressor.swift
+[1618/1731] Compiling NIOHTTPCompression HTTPRequestDecompressor.swift
+[1619/1731] Compiling NIOHTTPCompression HTTPRequestCompressor.swift
+[1620/1731] Compiling SQLiteNIO SQLiteStatement.swift
+[1621/1731] Compiling NIOHPACK StaticHeaderTable.swift
+[1622/1769] Compiling MultipartKit FormDataDecoder.UnkeyedContainer.swift
+[1623/1769] Compiling MultipartKit FormDataDecoder.swift
+[1624/1769] Compiling MultipartKit FormDataEncoder.Encoder.swift
+[1625/1769] Compiling MultipartKit FormDataEncoder.swift
+[1626/1769] Compiling MultipartKit Storage.swift
+[1627/1769] Compiling MultipartKit FormDataEncoder.KeyedContainer.swift
+[1628/1769] Compiling MultipartKit BasicCodingKey.swift
+[1629/1769] Compiling MultipartKit MultipartError.swift
+[1630/1769] Compiling MultipartKit Exports.swift
+[1634/1769] Compiling MultipartKit FormDataDecoder.Decoder.swift
+[1635/1769] Compiling MultipartKit FormDataDecoder.KeyedContainer.swift
+[1636/1769] Compiling MultipartKit FormDataDecoder.SingleValueContainer.swift
+[1637/1769] Compiling MultipartKit FormDataEncoder.SingleValueContainer.swift
+[1638/1769] Compiling MultipartKit FormDataEncoder.UnkeyedContainer.swift
+[1639/1769] Compiling MultipartKit MultipartFormData.swift
+[1640/1769] Compiling MultipartKit MultipartParser.swift
+[1641/1769] Compiling MultipartKit MultipartPart.swift
+[1642/1769] Compiling MultipartKit MultipartPartConvertible.swift
+[1643/1769] Compiling NIOWebSocket WebSocketProtocolErrorHandler.swift
+[1644/1829] Compiling NIOHTTP2 SendingHeadersState.swift
+[1645/1829] Compiling NIOHTTP2 SendingPushPromiseState.swift
+[1646/1829] Compiling NIOHTTP2 SendingRstStreamState.swift
+[1647/1829] Compiling NIOHTTP2 SendingWindowUpdateState.swift
+[1648/1829] Compiling NIOHTTP2 HTTP2SettingsState.swift
+[1649/1829] Compiling NIOHTTP2 LocallyQuiescingState.swift
+[1650/1829] Compiling NIOHTTP2 QuiescingState.swift
+[1651/1829] Compiling NIOHTTP2 RemotelyQuiescingState.swift
+[1652/1829] Compiling NIOHTTP2 SendAndReceiveGoawayState.swift
+[1653/1829] Compiling NIOHTTP2 StateMachineResult.swift
+[1654/1829] Compiling NIOHTTP2 ContentLengthVerifier.swift
+[1655/1829] Compiling NIOHTTP2 MaySendFrames.swift
+[1656/1829] Compiling NIOHTTP2 SendingDataState.swift
+[1657/1829] Compiling NIOHTTP2 SendingGoawayState.swift
+[1658/1833] Compiling NIOHTTP2 Error+Any.swift
+[1659/1833] Compiling NIOHTTP2 ConcurrentStreamBuffer.swift
+[1660/1833] Compiling NIOHTTP2 ControlFrameBuffer.swift
+[1661/1833] Compiling NIOHTTP2 OutboundFlowControlBuffer.swift
+[1662/1833] Compiling NIOHTTP2 OutboundFrameBuffer.swift
+[1663/1833] Compiling NIOHTTP2 ConnectionStateMachine.swift
+[1664/1833] Compiling NIOHTTP2 ConnectionStreamsState.swift
+[1665/1833] Compiling NIOHTTP2 MayReceiveFrames.swift
+[1666/1833] Compiling NIOHTTP2 ReceivingDataState.swift
+[1667/1833] Compiling NIOHTTP2 ReceivingGoAwayState.swift
+[1668/1833] Compiling NIOHTTP2 DOSHeuristics.swift
+[1676/1837] Emitting module NIOSSL
+[1683/1837] Compiling NIOHTTP2 GlitchesMonitor.swift
+[1684/1837] Compiling NIOHTTP2 HPACKHeaders+Validation.swift
+[1685/1837] Compiling NIOHTTP2 HasFlowControlWindows.swift
+[1686/1837] Compiling NIOHTTP2 HasLocalSettings.swift
+[1687/1837] Compiling NIOHTTP2 HasRemoteSettings.swift
+[1694/1837] Compiling NIOHTTP2 ReceivingHeadersState.swift
+[1695/1837] Compiling NIOHTTP2 ReceivingPushPromiseState.swift
+[1696/1837] Compiling NIOHTTP2 ReceivingRstStreamState.swift
+[1697/1837] Compiling NIOHTTP2 ReceivingWindowUpdateState.swift
+[1703/1837] Emitting module APNSCore
+[1721/1839] Emitting module NIOExtras
+[1724/1839] Compiling NIOExtras RequestResponseWithIDHandler.swift
+[1725/1839] Compiling NIOExtras WritePCAPHandler.swift
+[1731/1841] Compiling FluentSQL SQLQueryConverter.swift
+[1735/1842] Emitting module MultipartKit
+[1736/1842] Compiling SQLiteKit SQLiteDataEncoder.swift
+[1737/1842] Compiling SQLiteKit SQLiteDialect.swift
+[1740/1843] Emitting module NIOHTTP2
+[1749/1851] Compiling FluentSQL SQLQualifiedTable+Deprecated.swift
+[1750/1851] Emitting module SQLiteKit
+[1751/1851] Compiling SQLiteKit SQLiteDataDecoder.swift
+[1752/1851] Compiling SQLiteKit Exports.swift
+[1753/1851] Compiling SQLiteKit SQLiteConfiguration.swift
+[1754/1851] Compiling SQLiteKit SQLiteConnection+SQLKit.swift
+[1755/1851] Compiling SQLiteKit SQLiteConnectionSource.swift
+[1756/1851] Emitting module FluentSQL
+[1757/1851] Compiling FluentSQL SQLList+Deprecated.swift
+[1758/1851] Compiling FluentSQL SQLJSONColumnPath+Deprecated.swift
+[1768/1851] Compiling APNSCore Logging.swift
+[1769/1851] Compiling APNSCore P256.Signing.PrivateKey+PrivateFilePath.swift
+[1770/1851] Compiling APNSCore APNSClient+VoIP.swift
+[1771/1851] Compiling APNSCore APNSVoIPNotification.swift
+[1781/1851] Compiling MultipartKit MultipartSerializer.swift
+[1782/1851] Compiling MultipartKit Utilities.swift
+[1791/1851] Compiling SQLiteKit SQLiteRow+SQLRow.swift
+[1792/1851] Compiling NIOSSL TLSConfiguration.swift
+[1793/1851] Compiling NIOSSL UniversalBootstrapSupport.swift
+[1794/1851] Compiling NIOSSL UnsafeKeyAndChainTarget.swift
+[1795/1851] Compiling NIOSSL resource_bundle_accessor.swift
+[1796/1851] Compiling FluentSQL SQLSchemaConverter.swift
+[1809/1851] Compiling NIOHTTP2 HTTP2PingData.swift
+[1810/1851] Compiling NIOHTTP2 HTTP2PipelineHelpers.swift
+[1811/1851] Compiling NIOHTTP2 HTTP2Settings.swift
+[1812/1851] Compiling NIOHTTP2 HTTP2Stream.swift
+[1813/1851] Compiling NIOHTTP2 HTTP2StreamChannel+OutboundStreamMultiplexer.swift
+[1823/1851] Compiling NIOHTTP2 HTTP2StreamChannel.swift
+[1824/1851] Compiling NIOHTTP2 HTTP2StreamDelegate.swift
+[1825/1851] Compiling NIOHTTP2 HTTP2StreamID.swift
+[1826/1851] Compiling NIOHTTP2 HTTP2StreamMultiplexer.swift
+[1827/1851] Compiling NIOHTTP2 HTTP2ToHTTP1Codec.swift
+[1828/1851] Compiling NIOHTTP2 HTTP2UserEvents.swift
+[1829/1851] Compiling NIOHTTP2 InboundEventBuffer.swift
+[1830/1851] Compiling NIOHTTP2 InboundWindowManager.swift
+[1831/1851] Compiling NIOHTTP2 HTTP2ChannelHandler+InboundStreamMultiplexer.swift
+[1832/1851] Compiling NIOHTTP2 HTTP2ChannelHandler+InlineStreamMultiplexer.swift
+[1833/1851] Compiling NIOHTTP2 HTTP2ChannelHandler.swift
+[1834/1851] Compiling NIOHTTP2 HTTP2CommonInboundStreamMultiplexer.swift
+[1835/1851] Compiling NIOHTTP2 HTTP2ConnectionStateChange.swift
+[1836/1851] Compiling NIOHTTP2 HTTP2Error.swift
+[1837/1851] Compiling NIOHTTP2 HTTP2ErrorCode.swift
+[1838/1851] Compiling NIOHTTP2 HTTP2FlowControlWindow.swift
+[1841/1867] Compiling NIOHTTP2 MultiplexerAbstractChannel.swift
+[1842/1867] Compiling NIOHTTP2 NIOHTTP2FrameDelegate.swift
+[1843/1867] Compiling NIOHTTP2 StreamChannelFlowController.swift
+[1844/1867] Compiling NIOHTTP2 StreamChannelList.swift
+[1845/1867] Compiling NIOHTTP2 StreamMap.swift
+[1846/1867] Compiling NIOHTTP2 StreamStateMachine.swift
+[1847/1867] Compiling NIOHTTP2 UnsafeTransfer.swift
+[1848/1867] Compiling NIOHTTP2 WatermarkedFlowController.swift
+[1849/1867] Compiling FluentSQLiteDriver SQLiteError+Database.swift
+[1850/1867] Compiling FluentSQLiteDriver FluentSQLiteDriver.swift
+[1851/1867] Compiling FluentSQLiteDriver SQLiteRow+Database.swift
+[1852/1867] Compiling FluentSQLiteDriver SQLiteConverterDelegate.swift
+[1853/1867] Emitting module FluentSQLiteDriver
+[1854/1867] Compiling FluentSQLiteDriver Exports.swift
+[1855/1867] Compiling FluentSQLiteDriver FluentSQLiteConfiguration.swift
+[1856/1867] Compiling FluentSQLiteDriver FluentSQLiteDatabase.swift
+[1857/1927] Compiling WebSocketKit WebSocketHandler.swift
+[1858/1927] Compiling WebSocketKit WebSocket.swift
+[1859/1927] Compiling WebSocketKit WebSocket+Connect.swift
+[1860/1927] Emitting module WebSocketKit
+[1861/1927] Compiling WebSocketKit WebSocket+Concurrency.swift
+[1862/1927] Compiling WebSocketKit Exports.swift
+[1863/1927] Compiling WebSocketKit HTTPUpgradeRequestHandler.swift
+[1864/1927] Compiling WebSocketKit WebSocketClient.swift
+[1865/1927] Emitting module AsyncHTTPClient
+[1866/1935] Compiling AsyncHTTPClient HTTPConnectionPool+Factory.swift
+[1867/1935] Compiling AsyncHTTPClient HTTPConnectionPool+Manager.swift
+[1868/1935] Compiling AsyncHTTPClient HTTPConnectionPool.swift
+[1869/1935] Compiling AsyncHTTPClient HTTPExecutableRequest.swift
+[1870/1935] Compiling AsyncHTTPClient HTTPRequestStateMachine+Demand.swift
+[1871/1935] Compiling AsyncHTTPClient HTTPRequestStateMachine.swift
+[1872/1935] Compiling AsyncHTTPClient RequestBodyLength.swift
+[1873/1935] Compiling AsyncHTTPClient RequestFramingMetadata.swift
+[1874/1935] Compiling AsyncHTTPClient SOCKSEventsHandler.swift
+[1875/1935] Compiling AsyncHTTPClient TLSEventsHandler.swift
+[1876/1935] Compiling AsyncHTTPClient HTTP1ClientChannelHandler.swift
+[1877/1935] Compiling AsyncHTTPClient HTTP1Connection.swift
+[1878/1935] Compiling AsyncHTTPClient HTTP1ConnectionStateMachine.swift
+[1879/1935] Compiling AsyncHTTPClient HTTP2ClientRequestHandler.swift
+[1880/1935] Compiling AsyncHTTPClient HTTP2Connection.swift
+[1881/1935] Compiling AsyncHTTPClient HTTP2IdleHandler.swift
+[1882/1935] Compiling AsyncHTTPClient HTTPConnectionEvent.swift
+[1883/1935] Compiling AsyncHTTPClient SingleIteratorPrecondition.swift
+[1884/1935] Compiling AsyncHTTPClient Transaction+StateMachine.swift
+[1885/1935] Compiling AsyncHTTPClient Transaction.swift
+[1886/1935] Compiling AsyncHTTPClient Base64.swift
+[1887/1935] Compiling AsyncHTTPClient BasicAuth.swift
+[1888/1935] Compiling AsyncHTTPClient BestEffortHashableTLSConfiguration.swift
+[1889/1935] Compiling AsyncHTTPClient Configuration+BrowserLike.swift
+[1890/1935] Compiling AsyncHTTPClient ConnectionPool.swift
+[1891/1935] Compiling AsyncHTTPClient HTTP1ProxyConnectHandler.swift
+[1892/1935] Compiling AsyncHTTPClient RequestOptions.swift
+[1893/1935] Compiling AsyncHTTPClient HTTPConnectionPool+Backoff.swift
+[1894/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP1Connections.swift
+[1895/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP1StateMachine.swift
+[1896/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP2Connections.swift
+[1897/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP2StateMachine.swift
+[1898/1935] Compiling AsyncHTTPClient HTTPConnectionPool+RequestQueue.swift
+[1899/1935] Compiling AsyncHTTPClient HTTPConnectionPool+StateMachine.swift
+[1900/1935] Compiling AsyncHTTPClient HTTPHandler.swift
+[1901/1935] Compiling AsyncHTTPClient LRUCache.swift
+[1902/1935] Compiling AsyncHTTPClient NIOLoopBound+Execute.swift
+[1903/1935] Compiling AsyncHTTPClient NWErrorHandler.swift
+[1904/1935] Compiling AsyncHTTPClient NWWaitingHandler.swift
+[1905/1935] Compiling AsyncHTTPClient TLSConfiguration.swift
+[1906/1935] Compiling AsyncHTTPClient RedirectState.swift
+[1907/1935] Compiling AsyncHTTPClient RequestBag+StateMachine.swift
+[1908/1935] Compiling AsyncHTTPClient AnyAsyncSequence.swift
+[1909/1935] Compiling AsyncHTTPClient AnyAsyncSequenceProucerDelete.swift
+[1910/1935] Compiling AsyncHTTPClient AsyncLazySequence.swift
+[1911/1935] Compiling AsyncHTTPClient HTTPClient+execute.swift
+[1912/1935] Compiling AsyncHTTPClient HTTPClient+shutdown.swift
+[1913/1935] Compiling AsyncHTTPClient HTTPClientRequest+Prepared.swift
+[1914/1935] Compiling AsyncHTTPClient HTTPClientRequest+auth.swift
+[1915/1935] Compiling AsyncHTTPClient HTTPClientRequest.swift
+[1916/1935] Compiling AsyncHTTPClient HTTPClientResponse.swift
+[1917/1935] Compiling AsyncHTTPClient ConnectionTarget.swift
+[1918/1935] Compiling AsyncHTTPClient DeconstructedURL.swift
+[1919/1935] Compiling AsyncHTTPClient FileDownloadDelegate.swift
+[1920/1935] Compiling AsyncHTTPClient FoundationExtensions.swift
+[1921/1935] Compiling AsyncHTTPClient HTTPClient+HTTPCookie.swift
+[1922/1935] Compiling AsyncHTTPClient HTTPClient+Proxy.swift
+[1923/1935] Compiling AsyncHTTPClient HTTPClient+StructuredConcurrency.swift
+[1924/1935] Compiling AsyncHTTPClient HTTPClient.swift
+[1925/1935] Compiling AsyncHTTPClient RequestBag.swift
+[1926/1935] Compiling AsyncHTTPClient RequestValidation.swift
+[1927/1935] Compiling AsyncHTTPClient SSLContextCache.swift
+[1928/1935] Compiling AsyncHTTPClient Scheme.swift
+[1929/1935] Compiling AsyncHTTPClient Singleton.swift
+[1930/1935] Compiling AsyncHTTPClient StringConvertibleInstances.swift
+[1931/1935] Compiling AsyncHTTPClient StructuredConcurrencyHelpers.swift
+[1932/1935] Compiling AsyncHTTPClient Utils.swift
+[1933/2173] Compiling Vapor HTTPHeaders+Directive.swift
+[1934/2173] Compiling Vapor HTTPHeaders+Forwarded.swift
+[1935/2173] Compiling Vapor HTTPHeaders+Link.swift
+[1936/2173] Compiling Vapor HTTPHeaders+Name.swift
+[1937/2173] Compiling Vapor HTTPHeaders+ResponseCompression.swift
+[1938/2173] Compiling Vapor HTTPHeaders.swift
+[1939/2173] Compiling Vapor HTTPMediaType.swift
+[1940/2173] Compiling Vapor HTTPMediaTypePreference.swift
+[1941/2173] Compiling Vapor Responder.swift
+[1942/2173] Emitting module SotoCore
+[1943/2182] Compiling Vapor HTTPStatus.swift
+[1944/2182] Compiling Vapor HTTPCookies.swift
+[1945/2182] Compiling Vapor HTTPHeaderCacheControl.swift
+[1946/2182] Compiling Vapor HTTPHeaderExpires.swift
+[1947/2182] Compiling Vapor HTTPHeaderLastModified.swift
+[1948/2182] Compiling Vapor HTTPHeaders+Cache.swift
+[1949/2182] Compiling Vapor HTTPHeaders+Connection.swift
+[1950/2182] Compiling Vapor HTTPHeaders+ContentDisposition.swift
+[1951/2182] Compiling Vapor HTTPHeaders+ContentRange.swift
+[1952/2182] Compiling Vapor PlaintextHasher.swift
+[1953/2182] Compiling Vapor Request+Password.swift
+[1954/2182] Compiling Vapor Redirect.swift
+[1955/2182] Compiling Vapor AsyncBasicResponder.swift
+[1956/2182] Compiling Vapor AsyncMiddleware.swift
+[1957/2182] Compiling Vapor AsyncPasswordHasher+Concurrency.swift
+[1958/2182] Compiling Vapor AsyncSessionDriver.swift
+[1959/2182] Compiling Vapor Authentication+Concurrency.swift
+[1960/2182] Compiling Vapor Cache+Concurrency.swift
+[1961/2182] Compiling Vapor Application+HTTP+Server.swift
+[1962/2182] Compiling Vapor HTTPServer.swift
+[1963/2182] Compiling Vapor HTTPServerConfiguration+RequestDecompressionConfiguration.swift
+[1964/2182] Compiling Vapor HTTPServerConfiguration+ResponseCompressionConfiguration.swift
+[1965/2182] Compiling Vapor HTTPServerHandler.swift
+[1966/2182] Compiling Vapor HTTPServerRequestDecoder.swift
+[1967/2182] Compiling Vapor HTTPServerResponseEncoder.swift
+[1968/2182] Compiling Vapor HTTPServerUpgradeHandler.swift
+[1969/2182] Compiling Vapor Logger+Report.swift
+[1970/2182] Compiling Vapor LoggingSystem+Environment.swift
+[1971/2182] Compiling Vapor Application+Middleware.swift
+[1972/2182] Compiling Vapor CORSMiddleware.swift
+[1973/2182] Compiling Vapor ErrorMiddleware.swift
+[1974/2182] Compiling Vapor FileMiddleware.swift
+[1975/2182] Compiling Vapor Middleware.swift
+[1976/2182] Compiling Vapor MiddlewareConfiguration.swift
+[1977/2182] Compiling Vapor ResponseCompressionMiddleware.swift
+[1978/2182] Compiling Vapor RouteLoggingMiddleware.swift
+[1979/2182] Compiling Vapor TracingMiddleware.swift
+[1980/2182] Compiling Vapor File+Multipart.swift
+[1981/2182] Compiling Vapor FormDataDecoder+Content.swift
+[1982/2182] Compiling Vapor FormDataEncoder+Content.swift
+[1983/2182] Compiling Vapor Application+Password.swift
+[1984/2182] Compiling Vapor Application+Passwords.swift
+[1985/2182] Compiling Vapor AsyncPasswordHasher.swift
+[1986/2182] Compiling Vapor BcryptHasher.swift
+[1987/2182] Compiling Vapor PasswordHasher.swift
+[1988/2182] Compiling Vapor Client+Concurrency.swift
+[1989/2182] Compiling Vapor RequestBody+Concurrency.swift
+[1990/2182] Compiling Vapor Responder+Concurrency.swift
+[1991/2182] Compiling Vapor ResponseCodable+Concurrency.swift
+[1992/2182] Compiling Vapor RoutesBuilder+Concurrency.swift
+[1993/2182] Compiling Vapor ViewRenderer+Concurrency.swift
+[1994/2182] Compiling Vapor WebSocket+Concurrency.swift
+[1995/2182] Compiling Vapor ContainerGetPathExecutor.swift
+[1996/2182] Compiling Vapor Content.swift
+[1997/2182] Compiling APNS APNSJSONEncoder.swift
+[1998/2182] Compiling APNS APNSJSONDecoder.swift
+[1999/2182] Compiling APNS APNSConfiguration.swift
+[2000/2182] Emitting module APNS
+[2001/2182] Compiling APNS APNSClient.swift
+[2002/2182] Emitting module Vapor
+[2003/2206] Compiling SotoCore TreeHashMiddleware.swift
+[2004/2206] Compiling SotoCore RetryPolicy.swift
+[2005/2206] Compiling SotoCore Sendable.swift
+[2006/2206] Compiling SotoCore UnsafeTransfer.swift
+[2007/2206] Compiling SotoCore base64.swift
+[2008/2206] Compiling SotoCore crc32.swift
+[2009/2206] Compiling SotoCore AWSClient+Waiter+async.swift
+[2010/2206] Compiling SotoCore AWSClient+Waiter.swift
+[2011/2206] Compiling SotoCore Matcher.swift
+[2060/2234] Compiling Vapor Application.swift
+[2061/2234] Compiling Vapor AuthenticationCache.swift
+[2062/2234] Compiling Vapor Authenticator.swift
+[2063/2234] Compiling Vapor BasicAuthorization.swift
+[2064/2234] Compiling Vapor BearerAuthorization.swift
+[2065/2234] Compiling Vapor GuardMiddleware.swift
+[2066/2234] Compiling Vapor RedirectMiddleware.swift
+[2067/2234] Compiling Vapor SessionAuthenticatable.swift
+[2068/2234] Compiling Vapor Bcrypt.swift
+[2069/2234] Compiling Vapor Application+Cache.swift
+[2070/2234] Compiling Vapor Cache.swift
+[2071/2234] Compiling Vapor CacheExpirationTime.swift
+[2072/2234] Compiling Vapor MemoryCache.swift
+[2073/2234] Compiling Vapor Request+Cache.swift
+[2074/2234] Compiling Vapor Application+Clients.swift
+[2075/2234] Compiling Vapor Client.swift
+[2076/2234] Compiling Vapor ClientRequest.swift
+[2077/2234] Compiling Vapor ClientResponse.swift
+[2078/2234] Compiling Vapor Request+Client.swift
+[2079/2234] Compiling Vapor BootCommand.swift
+[2080/2234] Compiling Vapor CommandContext+Application.swift
+[2081/2234] Compiling Vapor RoutesCommand.swift
+[2082/2234] Compiling Vapor ServeCommand.swift
+[2083/2234] Compiling Vapor AnyResponse+Concurrency.swift
+[2084/2234] Compiling Vapor Core.swift
+[2085/2234] Compiling Vapor Running.swift
+[2086/2234] Compiling Vapor CORSMiddleware+AllowOriginSetting.swift
+[2087/2234] Compiling Vapor CORSMiddleware+Configuration+exposedHeaders.swift
+[2088/2234] Compiling Vapor DotEnvFile+load.swift
+[2089/2234] Compiling Vapor Routes+caseInsenstive.swift
+[2090/2234] Compiling Vapor Validatable+validate.swift
+[2091/2234] Compiling Vapor Environment+Process.swift
+[2092/2234] Compiling Vapor Environment+Secret.swift
+[2093/2234] Compiling Vapor Environment.swift
+[2094/2234] Compiling Vapor Abort.swift
+[2095/2234] Compiling Vapor AbortError.swift
+[2096/2234] Compiling Vapor DebuggableError.swift
+[2097/2234] Compiling Vapor Demangler.swift
+[2098/2234] Compiling Vapor ErrorSource.swift
+[2099/2234] Compiling Vapor StackTrace.swift
+[2100/2234] Compiling Vapor Exports.swift
+[2101/2234] Compiling Vapor Application+HTTP.swift
+[2102/2234] Compiling Vapor BasicResponder.swift
+[2103/2234] Compiling Vapor BodyStream.swift
+[2104/2234] Compiling Vapor Application+HTTP+Client.swift
+[2105/2234] Compiling Vapor EventLoopHTTPClient.swift
+[2106/2234] Compiling Vapor EndpointCache.swift
+[2107/2234] Compiling Vapor HTTPMethod+String.swift
+[2108/2234] Compiling Vapor Request+Body.swift
+[2109/2234] Compiling Vapor Request+BodyStream.swift
+[2110/2234] Compiling Vapor Request.swift
+[2111/2234] Compiling Vapor Application+Responder.swift
+[2112/2234] Compiling Vapor DefaultResponder.swift
+[2113/2234] Compiling Vapor Response+Body.swift
+[2114/2234] Compiling Vapor Response.swift
+[2115/2234] Compiling Vapor ResponseCodable.swift
+[2116/2234] Compiling Vapor Application+Routes.swift
+[2117/2234] Compiling Vapor Parameters+Require.swift
+[2118/2234] Compiling Vapor Request+WebSocket.swift
+[2119/2234] Compiling Vapor Route.swift
+[2120/2234] Compiling Vapor RouteCollection.swift
+[2121/2234] Compiling Vapor Routes.swift
+[2122/2234] Compiling Vapor RoutesBuilder+Group.swift
+[2123/2234] Compiling Vapor RoutesBuilder+Method.swift
+[2124/2234] Compiling Vapor RoutesBuilder+Middleware.swift
+[2125/2234] Compiling Vapor RoutesBuilder+WebSocket.swift
+[2126/2234] Compiling Vapor RoutesBuilder.swift
+[2127/2234] Compiling Vapor OTP.swift
+[2128/2234] Compiling Vapor Application+Servers.swift
+[2129/2234] Compiling Vapor Server.swift
+[2130/2234] Compiling Vapor App+Service.swift
+[2131/2234] Compiling Vapor Req+Service.swift
+[2132/2234] Compiling Vapor Service.swift
+[2133/2234] Compiling Vapor Application+Sessions.swift
+[2134/2234] Compiling Vapor MemorySessions.swift
+[2135/2234] Compiling Vapor Request+Session.swift
+[2136/2234] Compiling Vapor Session.swift
+[2137/2234] Compiling Vapor SessionCache.swift
+[2138/2234] Compiling Vapor SessionData.swift
+[2139/2234] Compiling Vapor SessionDriver.swift
+[2140/2234] Compiling Vapor SessionsConfiguration.swift
+[2141/2234] Compiling Vapor SessionsMiddleware.swift
+[2142/2234] Compiling Vapor URLEncodedFormData.swift
+[2143/2234] Compiling Vapor URLEncodedFormDecoder.swift
+[2144/2234] Compiling Vapor URLEncodedFormEncoder.swift
+[2145/2234] Compiling Vapor URLEncodedFormError.swift
+[2146/2234] Compiling Vapor URLEncodedFormParser.swift
+[2147/2234] Compiling Vapor URLEncodedFormSerializer.swift
+[2148/2234] Compiling Vapor URLQueryFragmentConvertible.swift
+[2149/2234] Compiling Vapor AnyResponse.swift
+[2150/2234] Compiling Vapor Array+Random.swift
+[2151/2234] Compiling Vapor Base32.swift
+[2152/2234] Compiling Vapor Base64.swift
+[2153/2234] Compiling Vapor BaseN.swift
+[2154/2234] Compiling Vapor BasicCodingKey.swift
+[2155/2234] Compiling Vapor ByteCount.swift
+[2180/2234] Compiling SotoSESv2 SESv2_api.swift
+[2181/2234] Compiling Vapor Validator.swift
+[2182/2234] Compiling Vapor ValidatorResult.swift
+[2183/2234] Compiling Vapor And.swift
+[2184/2234] Compiling Vapor Case.swift
+[2185/2234] Compiling Vapor CharacterSet.swift
+[2186/2234] Compiling Vapor Count.swift
+[2187/2234] Compiling Vapor Custom.swift
+[2188/2234] Compiling Vapor Email.swift
+[2189/2234] Compiling Vapor Empty.swift
+[2190/2234] Compiling Vapor In.swift
+[2191/2234] Compiling Vapor Nil.swift
+[2192/2234] Compiling Vapor NilIgnoring.swift
+[2193/2234] Compiling Vapor Not.swift
+[2194/2234] Compiling Vapor Or.swift
+[2195/2234] Compiling Vapor Pattern.swift
+[2196/2234] Compiling Vapor Range.swift
+[2197/2234] Compiling Vapor URL.swift
+[2198/2234] Compiling Vapor Valid.swift
+[2199/2234] Compiling Vapor Application+Views.swift
+[2200/2234] Compiling Vapor PlaintextRenderer.swift
+[2201/2234] Compiling Vapor Request+View.swift
+[2202/2234] Compiling Vapor View.swift
+[2203/2234] Compiling Vapor ViewRenderer.swift
+[2204/2234] Compiling Vapor _Deprecations.swift
+[2205/2234] Compiling Vapor Bytes+Hex.swift
+[2206/2234] Compiling Vapor Bytes+SecureCompare.swift
+[2207/2234] Compiling Vapor Collection+Safe.swift
+[2208/2234] Compiling Vapor DataProtocol+Copy.swift
+[2209/2234] Compiling Vapor DecoderUnwrapper.swift
+[2210/2234] Compiling Vapor DirectoryConfiguration.swift
+[2211/2234] Compiling Vapor DotEnv.swift
+[2212/2234] Compiling Vapor Extendable.swift
+[2213/2234] Compiling Vapor File.swift
+[2214/2234] Compiling Vapor FileIO.swift
+[2215/2234] Compiling Vapor LifecycleHandler.swift
+[2216/2234] Compiling Vapor OptionalType.swift
+[2217/2234] Compiling Vapor RFC1123.swift
+[2218/2234] Compiling Vapor SocketAddress+Hostname.swift
+[2219/2234] Compiling Vapor Storage.swift
+[2220/2234] Compiling Vapor String+IsIPAddress.swift
+[2221/2234] Compiling Vapor Thread.swift
+[2222/2234] Compiling Vapor URI.swift
+[2223/2234] Compiling Vapor RangeResult.swift
+[2224/2234] Compiling Vapor Validatable.swift
+[2225/2234] Compiling Vapor Validation.swift
+[2226/2234] Compiling Vapor ValidationKey.swift
+[2227/2234] Compiling Vapor Validations.swift
+[2228/2234] Compiling Vapor ValidationsError.swift
+[2229/2254] Compiling VaporAPNS Request+APNS.swift
+[2230/2254] Compiling VaporAPNS APNSContainers.swift
+[2231/2254] Compiling VaporAPNS APNSContainerID.swift
+[2232/2254] Compiling VaporAPNS Application+APNS.swift
+[2233/2254] Emitting module VaporAPNS
+[2234/2254] Emitting module Fluent
+[2235/2254] Compiling Fluent Pagination+Concurrency.swift
+[2236/2254] Compiling Fluent Sessions+Concurrency.swift
+[2237/2254] Compiling Fluent Fluent+History.swift
+[2238/2254] Compiling Fluent Fluent+Paginate.swift
+[2239/2254] Compiling Fluent ModelAuthenticatable.swift
+[2240/2254] Compiling Fluent ModelCredentialsAuthenticatable.swift
+[2241/2256] Compiling Fluent FluentProvider.swift
+[2242/2256] Compiling Fluent MigrateCommand.swift
+[2243/2256] Compiling Fluent Fluent+Pagination.swift
+[2244/2256] Compiling Fluent Fluent+Sessions.swift
+[2245/2256] Compiling Fluent FluentProvider+Concurrency.swift
+[2246/2256] Compiling Fluent ModelCredentialsAuthenticatable+Concurrency.swift
+[2247/2256] Compiling Fluent Exports.swift
+[2248/2256] Compiling Fluent Fluent+Cache.swift
+[2249/2256] Emitting module SotoSESv2
+[2250/2256] Compiling SotoSESv2 SESv2_api+async.swift
+[2251/2256] Compiling SotoSESv2 SESv2_shapes.swift
+[2252/2256] Compiling Fluent ModelTokenAuthenticatable.swift
+[2253/2256] Compiling Fluent PageLimit.swift
+[2254/2309] Compiling App AccountRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 | 
+ 83 |         // 5) Background push (best-effort)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[2255/2309] Compiling App AdminRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 | 
+ 83 |         // 5) Background push (best-effort)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[2256/2309] Compiling App AuthRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 | 
+ 83 |         // 5) Background push (best-effort)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[2257/2309] Compiling App DeviceRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 | 
+ 83 |         // 5) Background push (best-effort)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[2258/2309] Compiling App EmailRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 | 
+ 83 |         // 5) Background push (best-effort)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[2259/2309] Compiling App HealthRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 | 
+ 83 |         // 5) Background push (best-effort)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[2260/2309] Compiling App TOTPRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 | 
+ 83 |         // 5) Background push (best-effort)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[2261/2316] Compiling App DeviceRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:10: error: no exact matches in call to instance method 'filter'
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |          `- error: no exact matches in call to instance method 'filter'
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:17: error: cannot infer key path type from context; consider explicitly specifying a root type
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |                 `- error: cannot infer key path type from context; consider explicitly specifying a root type
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+[2262/2316] Compiling App EmailOTPRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:10: error: no exact matches in call to instance method 'filter'
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |          `- error: no exact matches in call to instance method 'filter'
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:17: error: cannot infer key path type from context; consider explicitly specifying a root type
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |                 `- error: cannot infer key path type from context; consider explicitly specifying a root type
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+[2263/2316] Compiling App FluentChallengeRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:10: error: no exact matches in call to instance method 'filter'
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |          `- error: no exact matches in call to instance method 'filter'
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:17: error: cannot infer key path type from context; consider explicitly specifying a root type
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |                 `- error: cannot infer key path type from context; consider explicitly specifying a root type
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+[2264/2316] Compiling App FluentDeviceRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:10: error: no exact matches in call to instance method 'filter'
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |          `- error: no exact matches in call to instance method 'filter'
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:17: error: cannot infer key path type from context; consider explicitly specifying a root type
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |                 `- error: cannot infer key path type from context; consider explicitly specifying a root type
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+[2265/2316] Compiling App Repositories.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:10: error: no exact matches in call to instance method 'filter'
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |          `- error: no exact matches in call to instance method 'filter'
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:17: error: cannot infer key path type from context; consider explicitly specifying a root type
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |                 `- error: cannot infer key path type from context; consider explicitly specifying a root type
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+[2266/2316] Compiling App SessionRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:10: error: no exact matches in call to instance method 'filter'
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |          `- error: no exact matches in call to instance method 'filter'
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:17: error: cannot infer key path type from context; consider explicitly specifying a root type
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |                 `- error: cannot infer key path type from context; consider explicitly specifying a root type
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+[2267/2316] Compiling App Transactions.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:10: error: no exact matches in call to instance method 'filter'
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |          `- error: no exact matches in call to instance method 'filter'
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:38:17: error: cannot infer key path type from context; consider explicitly specifying a root type
+36 |         try await Session.query(on: db)
+37 |         .filter(\.$token == token)
+38 |         .filter(\.$revokedAt == nil)
+   |                 `- error: cannot infer key path type from context; consider explicitly specifying a root type
+39 |         .filter(\.$expiresAt > now)
+40 |         .first()
+[2268/2316] Emitting module App
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+[2269/2316] Compiling App AddChallengeIdempotency.swift
+[2270/2316] Compiling App CreateAccount.swift
+[2271/2316] Compiling App CreateAuditEvent.swift
+[2272/2316] Compiling App CreateChallenge.swift
+[2273/2316] Compiling App CreateDevice.swift
+[2274/2316] Compiling App CreateEmailCode.swift
+[2275/2316] Compiling App CreateEmailOTP.swift
+[2276/2316] Compiling App CreatePushAttempt.swift
+[2277/2316] Compiling App CryptoBox.swift
+[2278/2316] Compiling App KeyDerivation.swift
+[2279/2316] Compiling App APNSSender.swift
+[2280/2316] Compiling App SilentChallengePush.swift
+[2281/2316] Compiling App DeviceCheck.swift
+[2282/2316] Compiling App Application+Email.swift
+[2283/2316] Compiling App EmailSender.swift
+[2284/2316] Compiling App CreateSession.swift
+[2285/2316] Compiling App CreateTOTPSecret.swift
+[2286/2316] Compiling App CreateUser.swift
+[2287/2316] Compiling App IndexesAndFKs.swift
+[2288/2316] Compiling App Account.swift
+[2289/2316] Compiling App AuditEvent.swift
+[2290/2316] Compiling App Challenge.swift
+[2291/2316] Compiling App Device.swift
+[2292/2316] Compiling App EmailOTP.swift
+[2293/2316] Compiling App PushAttempt.swift
+[2294/2316] Compiling App Session.swift
+[2295/2316] Compiling App TOTPSecret.swift
+[2296/2316] Compiling App User.swift
+[2297/2316] Compiling App AccountRepository.swift
+[2298/2316] Compiling App ChallengeRepository.swift
+[2299/2316] Compiling App AppConfig.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2300/2316] Compiling App configure.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2301/2316] Compiling App routes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2302/2316] Compiling App SessionAuthMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2303/2316] Compiling App ErrorPayloadMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2304/2316] Compiling App RateLimitMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2305/2316] Compiling App TokenBucket.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2306/2316] Compiling App RequestIDMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:55:33: error: extra argument 'eventLoopGroup' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+   |                                 `- error: extra argument 'eventLoopGroup' in call
+56 |         )
+57 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:52:13: error: missing argument for parameter 'client' in call
+50 |         // Concrete SES-backed sender (owns its own AWSClient internally)
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+   |             `- error: missing argument for parameter 'client' in call
+53 |             region: awsRegion,
+54 |             logger: app.logger,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:20:5: note: 'init(client:ses:from:logger:)' declared here
+18 | 
+19 |     /// Designated init used by configure.swift (client + service are created there).
+20 |     init(client: AWSClient, ses: SESv2, from: String, logger: Logger) {
+   |     `- note: 'init(client:ses:from:logger:)' declared here
+21 |         self.client = client
+22 |         self.ses = ses
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:53:21: error: cannot convert value of type 'String' to expected argument type 'SESv2'
+51 |         let sender = SESEmailSenderSoto(
+52 |             from: emailFrom,
+53 |             region: awsRegion,
+   |                     `- error: cannot convert value of type 'String' to expected argument type 'SESv2'
+54 |             logger: app.logger,
+55 |             eventLoopGroup: app.eventLoopGroup
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:46: error: value of type 'Logger' has no member 'metadata'
+ 69 | 
+ 70 |         // Log once, structured
+ 71 |         var md: Logger.Metadata = req.logger.metadata
+    |                                              `- error: value of type 'Logger' has no member 'metadata'
+ 72 |         if let rid { md["req-id"] = .string(rid) }
+ 73 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:76:16: error: value of type 'Logger' has no member 'metadata'
+ 74 |         md["status"] = .string(String(status.code))
+ 75 |         var logger = req.logger
+ 76 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 77 |         logger.error("request failed")
+ 78 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:110:53: error: enum case 'string' cannot be used as an instance member
+108 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers.
+109 |     private func currentRequestID(from req: Request) -> String? {
+110 |         if let v = req.logger[metadataKey: "req-id"]?.string {
+    |                                                     `- error: enum case 'string' cannot be used as an instance member
+111 |             return v
+112 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:58:54: warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 56 |         policy: Policy,
+ 57 |         resolveKey: @escaping KeyResolver,
+ 58 |         clock: @escaping @Sendable () -> Date = Date.init
+    |                                                      `- warning: converting non-sendable function value to '@Sendable () -> Date' may introduce data races
+ 59 |     ) {
+ 60 |         self.policy = policy
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:105:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+103 | 
+104 |         if allowed {
+105 |             var res = try await next.respond(to: req)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+106 |             attachHeaders(&res.headers, remaining: remaining, resetAt: resetAt)
+107 |             return res
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:136:17: warning: variable 'res' was never mutated; consider changing to 'let' constant
+134 |             )
+135 | 
+136 |             var res = Response(status: .tooManyRequests)
+    |                 `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+137 |             try res.content.encode(payload, as: .json)
+138 |             res.headers.replaceOrAdd(name: .contentType, value: "application/json; charset=utf-8")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[2307/2316] Compiling App SESEmailSenderSoto.swift
+[2308/2316] Compiling App IdempotencyService.swift
+[2309/2316] Compiling App PasswordHasher.swift
+[2310/2316] Compiling App Base32.swift
+[2311/2316] Compiling App Logger+Context.swift
+[2312/2316] Compiling App Result+Vapor.swift
+[2313/2316] Compiling App resource_bundle_accessor.swift

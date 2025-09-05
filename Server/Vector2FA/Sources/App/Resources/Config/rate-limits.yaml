@@ -1,0 +1,39 @@
+# Rate limiting policies for Vector2FA API
+# Defines global and per-endpoint limits to protect against abuse and brute-force attacks.
+
+global:
+  requests_per_minute: 600     # Default: 600 RPM per IP
+  requests_per_hour: 10000     # Default: 10k RPH per IP
+  burst: 100                   # Allow short spikes
+
+endpoints:
+  /auth/begin:
+    requests_per_minute: 5     # Prevent brute-forcing user lookups
+    requests_per_hour: 100
+    burst: 2
+
+  /auth/verify:
+    requests_per_minute: 10    # OTP / challenge attempts
+    requests_per_hour: 200
+    burst: 3
+
+  /users/register:
+    requests_per_minute: 2     # Protect signup endpoint
+    requests_per_hour: 20
+    burst: 1
+
+  /sessions/refresh:
+    requests_per_minute: 30    # Token refresh allowed more often
+    requests_per_hour: 500
+    burst: 5
+
+trusted:
+  # IPs or CIDRs exempt from rate limiting (internal tools, monitoring, etc.)
+  - "127.0.0.1/32"
+  - "::1/128"
+  - "10.0.0.0/8"
+
+notes:
+  - "All limits are per IP unless otherwise specified."
+  - "Consider coupling with Redis or Postgres-backed counters for distributed deployments."
+  - "Burst allows short spikes above steady-state RPM without banning."

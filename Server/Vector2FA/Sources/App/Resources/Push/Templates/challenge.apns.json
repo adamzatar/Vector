@@ -1,0 +1,23 @@
+{
+  "aps": {
+    "alert": {
+      "title": "New Sign-In Attempt",
+      "body": "Someone is trying to log in as {{ username }}. Approve or deny this request."
+    },
+    "category": "AUTH_CHALLENGE",
+    "mutable-content": 1,
+    "sound": "default"
+  },
+  "challenge": {
+    "id": "{{ challengeID }}",
+    "userID": "{{ userID }}",
+    "deviceID": "{{ deviceID }}",
+    "requestedAt": "{{ requestedAtISO }}",
+    "expiresAt": "{{ expiresAtISO }}"
+  },
+  "meta": {
+    "appVersion": "{{ appVersion }}",
+    "serverRegion": "{{ serverRegion }}",
+    "requestIP": "{{ ipAddress }}"
+  }
+}

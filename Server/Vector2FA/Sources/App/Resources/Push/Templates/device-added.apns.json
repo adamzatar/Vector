@@ -1,0 +1,26 @@
+{
+  "aps": {
+    "alert": {
+      "title": "New Device Added",
+      "body": "A new device ({{ deviceModel }}) was just linked to your Vector2FA account."
+    },
+    "sound": "default",
+    "badge": 1,
+    "category": "DEVICE_ADDED"
+  },
+  "device": {
+    "id": "{{ deviceID }}",
+    "model": "{{ deviceModel }}",
+    "os": "{{ osVersion }}",
+    "addedAt": "{{ addedAtISO }}"
+  },
+  "user": {
+    "id": "{{ userID }}",
+    "username": "{{ username }}"
+  },
+  "meta": {
+    "ip": "{{ ipAddress }}",
+    "location": "{{ geoLocation }}",
+    "serverRegion": "{{ serverRegion }}"
+  }
+}

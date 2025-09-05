@@ -1,0 +1,2177 @@
+warning: 'vector2fa': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Resources/Config/apns-auth-key.p8
+Building for debugging...
+[0/505] Write sources
+[9/505] Copying PrivacyInfo.xcprivacy
+[13/505] Write sources
+[20/505] Copying otp.txt
+[21/505] Write sources
+[22/505] Copying Info.plist
+[23/505] Write sources
+[29/505] Write Run-entitlement.plist
+[30/505] Write sources
+[67/505] Compiling _NumericsShims _NumericsShims.c
+[68/505] Compiling CSystem shims.c
+[69/505] Write swift-version--58304C5D6DBC2206.txt
+[70/505] Compiling CSotoExpat xmltok_ns.c
+[71/505] Compiling CSotoExpat xmltok_impl.c
+[72/511] Compiling CSotoExpat xmlrole.c
+[74/539] Emitting module _NIOBase64
+[75/539] Compiling _NIOBase64 Base64.swift
+[75/539] Compiling _AtomicsShims.c
+[77/552] Compiling ServiceContextModule ServiceContextKey.swift
+[78/552] Emitting module ServiceContextModule
+[79/552] Compiling ServiceContextModule ServiceContext.swift
+[79/562] Compiling CVaporBcrypt blf.c
+[80/567] Compiling CSotoExpat xmltok.c
+[82/567] Compiling RealModule AlgebraicField.swift
+[83/567] Compiling RealModule ApproximateEquality.swift
+[84/568] Compiling RealModule Float+Real.swift
+[85/568] Compiling RealModule Float16+Real.swift
+[86/568] Compiling RealModule Real.swift
+[87/568] Compiling RealModule Float80+Real.swift
+[88/568] Emitting module RealModule
+[89/568] Compiling RealModule ElementaryFunctions.swift
+[90/568] Compiling RealModule AugmentedArithmetic.swift
+[91/568] Compiling RealModule Double+Real.swift
+[92/579] Compiling RealModule RealFunctions.swift
+[92/593] Compiling CVaporBcrypt bcrypt.c
+[94/599] Compiling InternalCollectionsUtilities _UniqueCollection.swift
+[95/599] Compiling InternalCollectionsUtilities Debugging.swift
+[96/600] Compiling InternalCollectionsUtilities UnsafeBufferPointer+Extras.swift
+[97/600] Compiling InternalCollectionsUtilities FixedWidthInteger+roundUpToPowerOfTwo.swift
+[98/600] Compiling InternalCollectionsUtilities Integer rank.swift
+[99/600] Compiling InternalCollectionsUtilities Descriptions.swift
+[100/600] Compiling InternalCollectionsUtilities RandomAccessCollection+Offsets.swift
+[101/600] Compiling InternalCollectionsUtilities _UnsafeBitSet+Index.swift
+[102/600] Compiling InternalCollectionsUtilities _UnsafeBitSet+_Word.swift
+[103/600] Compiling InternalCollectionsUtilities UInt+first and last set bit.swift
+[104/600] Compiling InternalCollectionsUtilities UInt+reversed.swift
+[105/600] Emitting module InternalCollectionsUtilities
+[106/600] Compiling InternalCollectionsUtilities _UnsafeBitSet.swift
+[107/600] Compiling InternalCollectionsUtilities _SortedCollection.swift
+[108/600] Compiling InternalCollectionsUtilities UnsafeMutableBufferPointer+Extras.swift
+[109/602] Emitting module INIParser
+[110/602] Compiling INIParser INIParser.swift
+[111/670] Emitting module _RopeModule
+[112/679] Compiling _RopeModule Rope+_Storage.swift
+[113/679] Compiling _RopeModule Rope+_UnmanagedLeaf.swift
+[114/679] Compiling _RopeModule Rope+_UnsafeHandle.swift
+[115/679] Compiling _RopeModule Rope.swift
+[116/679] Compiling _RopeModule RopeElement.swift
+[117/679] Compiling _RopeModule RopeMetric.swift
+[118/679] Compiling _RopeModule RopeSummary.swift
+[119/679] Compiling _RopeModule _RopeItem.swift
+[120/679] Compiling _RopeModule _RopePath.swift
+[121/679] Compiling _RopeModule BigString+Comparable.swift
+[122/679] Compiling _RopeModule BigString+CustomDebugStringConvertible.swift
+[123/679] Compiling _RopeModule BigString+CustomStringConvertible.swift
+[124/679] Compiling _RopeModule BigString+Equatable.swift
+[125/679] Compiling _RopeModule BigString+ExpressibleByStringLiteral.swift
+[126/679] Compiling _RopeModule BigString+Hashing.swift
+[127/679] Compiling _RopeModule BigString+LosslessStringConvertible.swift
+[128/679] Compiling _RopeModule BigString+RangeReplaceableCollection.swift
+[129/679] Compiling _RopeModule BigString+Sequence.swift
+[130/679] Compiling _RopeModule BigString+TextOutputStream.swift
+[131/679] Compiling _RopeModule _RopeVersion.swift
+[132/679] Compiling _RopeModule Rope+Collection.swift
+[133/679] Compiling _RopeModule Rope+Index.swift
+[134/679] Compiling _RopeModule Rope+Sequence.swift
+[135/679] Compiling _RopeModule Rope+Append.swift
+[136/679] Compiling _RopeModule Rope+Extract.swift
+[137/679] Compiling _RopeModule Rope+Find.swift
+[138/679] Compiling _RopeModule Rope+ForEachWhile.swift
+[139/679] Compiling _RopeModule Rope+Insert.swift
+[140/679] Compiling _RopeModule BigString+Append.swift
+[141/679] Compiling _RopeModule BigString+Initializers.swift
+[142/679] Compiling _RopeModule BigString+Insert.swift
+[143/679] Compiling _RopeModule BigString+Managing Breaks.swift
+[144/679] Compiling _RopeModule BigString+RemoveSubrange.swift
+[145/679] Compiling _RopeModule BigString+ReplaceSubrange.swift
+[146/679] Compiling _RopeModule BigString+Split.swift
+[147/679] Compiling _RopeModule Range+BigString.swift
+[148/679] Compiling _RopeModule BigString+UTF16View.swift
+[149/679] Compiling _RopeModule BigString+UTF8View.swift
+[150/679] Compiling _RopeModule BigString+Chunk+Append and Insert.swift
+[151/679] Compiling _RopeModule BigString+Chunk+Breaks.swift
+[152/679] Compiling _RopeModule BigString+Chunk+Counts.swift
+[153/679] Compiling _RopeModule BigString+Chunk+Description.swift
+[154/679] Compiling _RopeModule BigString+Chunk+Indexing by Characters.swift
+[155/679] Compiling _RopeModule BigString+Chunk+Indexing by UTF16.swift
+[156/679] Compiling _RopeModule BigString+Chunk+RopeElement.swift
+[157/679] Compiling _RopeModule BigString+Chunk+Splitting.swift
+[158/679] Compiling _RopeModule BigString+Chunk.swift
+[159/679] Compiling _RopeModule BigString+BidirectionalCollection.swift
+[160/679] Compiling _RopeModule BigString+Builder.swift
+[161/679] Compiling _RopeModule BigString+Contents.swift
+[162/679] Compiling _RopeModule BigString+Debugging.swift
+[163/679] Compiling _RopeModule BigString+Index.swift
+[164/679] Compiling _RopeModule BigString+Ingester.swift
+[165/679] Compiling _RopeModule BigString+Invariants.swift
+[166/679] Compiling _RopeModule BigString+Iterators.swift
+[167/679] Compiling _RopeModule BigString+Metrics.swift
+[168/679] Compiling _RopeModule BigString+Summary.swift
+[169/679] Compiling _RopeModule BigString.swift
+[170/679] Compiling _RopeModule BigString+UnicodeScalarView.swift
+[171/679] Compiling _RopeModule BigSubstring+UTF16View.swift
+[172/679] Compiling _RopeModule BigSubstring+UTF8View.swift
+[173/679] Compiling _RopeModule BigSubstring+UnicodeScalarView.swift
+[174/679] Compiling _RopeModule BigSubstring.swift
+[175/679] Compiling _RopeModule Rope+Builder.swift
+[176/679] Compiling _RopeModule Rope+Debugging.swift
+[177/679] Compiling _RopeModule Rope+Invariants.swift
+[178/679] Compiling _RopeModule Rope+_Node.swift
+[179/679] Compiling _RopeModule Rope+Join.swift
+[180/679] Compiling _RopeModule Rope+MutatingForEach.swift
+[181/679] Compiling _RopeModule Rope+Remove.swift
+[182/679] Compiling _RopeModule Rope+RemoveSubrange.swift
+[183/679] Compiling _RopeModule Rope+Split.swift
+[184/679] Compiling _RopeModule Optional Utilities.swift
+[185/679] Compiling _RopeModule String Utilities.swift
+[186/679] Compiling _RopeModule String.Index+ABI.swift
+[187/679] Compiling _RopeModule _CharacterRecognizer.swift
+[188/734] Emitting module OrderedCollections
+[189/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra subtract.swift
+[190/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra subtracting.swift
+[191/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra symmetricDifference.swift
+[192/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra union.swift
+[193/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra+Basics.swift
+[194/741] Compiling OrderedCollections OrderedSet+RandomAccessCollection.swift
+[195/741] Compiling OrderedCollections OrderedSet+ReserveCapacity.swift
+[196/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra intersection.swift
+[197/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isDisjoint.swift
+[198/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isEqualSet.swift
+[199/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isStrictSubset.swift
+[200/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isStrictSuperset.swift
+[201/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isSubset.swift
+[202/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra isSuperset.swift
+[203/741] Compiling OrderedCollections OrderedSet+Initializers.swift
+[204/741] Compiling OrderedCollections OrderedSet+Insertions.swift
+[205/741] Compiling OrderedCollections OrderedSet+Invariants.swift
+[206/741] Compiling OrderedCollections OrderedSet+Partial MutableCollection.swift
+[207/741] Compiling OrderedCollections OrderedSet+Partial RangeReplaceableCollection.swift
+[208/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra formIntersection.swift
+[209/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra formSymmetricDifference.swift
+[210/741] Compiling OrderedCollections OrderedSet+Partial SetAlgebra formUnion.swift
+[211/741] Compiling OrderedCollections OrderedDictionary.swift
+[212/741] Compiling OrderedCollections OrderedSet+Codable.swift
+[213/741] Compiling OrderedCollections OrderedSet+CustomReflectable.swift
+[214/741] Compiling OrderedCollections OrderedSet+Descriptions.swift
+[215/741] Compiling OrderedCollections OrderedSet+Diffing.swift
+[216/741] Compiling OrderedCollections OrderedSet+Equatable.swift
+[217/741] Compiling OrderedCollections OrderedSet+ExpressibleByArrayLiteral.swift
+[218/741] Compiling OrderedCollections OrderedSet+Hashable.swift
+[219/741] Compiling OrderedCollections OrderedDictionary+Codable.swift
+[220/741] Compiling OrderedCollections OrderedDictionary+CustomReflectable.swift
+[221/741] Compiling OrderedCollections OrderedDictionary+Deprecations.swift
+[222/741] Compiling OrderedCollections OrderedDictionary+Descriptions.swift
+[223/741] Compiling OrderedCollections OrderedDictionary+Elements.SubSequence.swift
+[224/741] Compiling OrderedCollections OrderedDictionary+Elements.swift
+[225/741] Compiling OrderedCollections OrderedDictionary+Equatable.swift
+[226/741] Compiling OrderedCollections OrderedDictionary+ExpressibleByDictionaryLiteral.swift
+[227/741] Compiling OrderedCollections OrderedDictionary+Hashable.swift
+[228/741] Compiling OrderedCollections OrderedDictionary+Initializers.swift
+[229/741] Compiling OrderedCollections OrderedDictionary+Invariants.swift
+[230/741] Compiling OrderedCollections OrderedDictionary+Partial MutableCollection.swift
+[231/741] Compiling OrderedCollections OrderedDictionary+Partial RangeReplaceableCollection.swift
+[232/741] Compiling OrderedCollections OrderedDictionary+Sendable.swift
+[233/741] Compiling OrderedCollections OrderedDictionary+Sequence.swift
+[234/741] Compiling OrderedCollections OrderedDictionary+Values.swift
+[235/741] Compiling OrderedCollections _HashTable+Bucket.swift
+[236/741] Compiling OrderedCollections _HashTable+BucketIterator.swift
+[237/741] Compiling OrderedCollections _HashTable+Constants.swift
+[238/741] Compiling OrderedCollections _HashTable+CustomStringConvertible.swift
+[239/741] Compiling OrderedCollections _HashTable+Testing.swift
+[240/741] Compiling OrderedCollections _HashTable+UnsafeHandle.swift
+[241/741] Compiling OrderedCollections _HashTable.swift
+[242/741] Compiling OrderedCollections _Hashtable+Header.swift
+[243/741] Compiling OrderedCollections OrderedSet+Sendable.swift
+[244/741] Compiling OrderedCollections OrderedSet+SubSequence.swift
+[245/741] Compiling OrderedCollections OrderedSet+Testing.swift
+[246/741] Compiling OrderedCollections OrderedSet+UnorderedView.swift
+[247/741] Compiling OrderedCollections OrderedSet+UnstableInternals.swift
+[248/741] Compiling OrderedCollections OrderedSet.swift
+[249/741] Compiling OrderedCollections _UnsafeBitset.swift
+[250/748] Compiling HeapModule Heap+UnsafeHandle.swift
+[251/748] Compiling HeapModule Heap+Invariants.swift
+[252/748] Compiling HeapModule _HeapNode.swift
+[253/748] Compiling HeapModule Heap+ExpressibleByArrayLiteral.swift
+[254/748] Emitting module HeapModule
+[255/748] Compiling HeapModule Heap.swift
+[256/748] Compiling HeapModule Heap+Descriptions.swift
+[257/824] Compiling _NIODataStructures _TinyArray.swift
+[258/824] Emitting module SystemPackage
+[259/827] Compiling Instrumentation Instrument.swift
+[260/827] Compiling Instrumentation NoOpInstrument.swift
+[261/827] Compiling Instrumentation MultiplexInstrument.swift
+[262/827] Emitting module Instrumentation
+[263/827] Compiling Instrumentation InstrumentationSystem.swift
+[264/827] Compiling HashTreeCollections _AncestorHashSlots.swift
+[265/827] Compiling HashTreeCollections _Bitmap.swift
+[266/827] Compiling HashTreeCollections _Bucket.swift
+[267/827] Compiling HashTreeCollections _Hash.swift
+[268/827] Compiling _NIODataStructures PriorityQueue.swift
+[269/827] Compiling HashTreeCollections TreeDictionary+ExpressibleByDictionaryLiteral.swift
+[270/827] Compiling HashTreeCollections TreeDictionary+Filter.swift
+[271/827] Compiling HashTreeCollections TreeDictionary+Hashable.swift
+[272/827] Compiling HashTreeCollections TreeDictionary+Initializers.swift
+[273/827] Compiling HashTreeCollections TreeDictionary+CustomReflectable.swift
+[274/827] Compiling HashTreeCollections TreeDictionary+Debugging.swift
+[275/827] Compiling HashTreeCollections TreeDictionary+Descriptions.swift
+[276/827] Compiling HashTreeCollections TreeDictionary+Equatable.swift
+[277/827] Compiling HashTreeCollections _HashLevel.swift
+[278/827] Compiling HashTreeCollections _HashNode+Builder.swift
+[279/827] Compiling HashTreeCollections _HashNode+Debugging.swift
+[280/827] Compiling HashTreeCollections _HashNode+Initializers.swift
+[281/827] Emitting module HashTreeCollections
+[282/837] Compiling SystemPackage Util+StringArray.swift
+[283/837] Compiling SystemPackage Util.swift
+[284/837] Compiling SystemPackage UtilConsumers.swift
+[293/837] Compiling HashTreeCollections TreeDictionary+Sendable.swift
+[294/837] Compiling HashTreeCollections TreeDictionary+Sequence.swift
+[295/837] Compiling HashTreeCollections TreeDictionary+Values.swift
+[296/837] Compiling HashTreeCollections _HashTreeIterator.swift
+[297/837] Compiling HashTreeCollections _HashTreeStatistics.swift
+[298/837] Compiling HashTreeCollections _RawHashNode+UnsafeHandle.swift
+[299/837] Compiling HashTreeCollections _RawHashNode.swift
+[300/837] Compiling HashTreeCollections _UnmanagedHashNode.swift
+[301/837] Compiling HashTreeCollections _UnsafePath.swift
+[302/837] Compiling HashTreeCollections TreeDictionary+Codable.swift
+[303/837] Compiling HashTreeCollections TreeDictionary+Collection.swift
+[307/837] Compiling HashTreeCollections _HashNode+Primitive Removals.swift
+[308/837] Compiling HashTreeCollections _HashNode+Primitive Replacement.swift
+[309/837] Compiling HashTreeCollections _HashNode+Storage.swift
+[310/837] Compiling HashTreeCollections _HashNode+Structural compactMapValues.swift
+[311/837] Compiling HashTreeCollections _HashNode+Structural filter.swift
+[312/837] Compiling HashTreeCollections _HashNode+Structural intersection.swift
+[313/837] Compiling HashTreeCollections _HashNode+Structural isDisjoint.swift
+[314/837] Compiling HashTreeCollections _HashNode+Structural isEqualSet.swift
+[315/837] Compiling HashTreeCollections _HashNode+Structural isSubset.swift
+[316/837] Compiling HashTreeCollections _HashNode+Structural mapValues.swift
+[317/837] Compiling HashTreeCollections _HashNode+Structural merge.swift
+[318/837] Compiling HashTreeCollections TreeSet+Hashable.swift
+[319/837] Compiling HashTreeCollections TreeSet+Sendable.swift
+[320/837] Compiling HashTreeCollections TreeSet+Sequence.swift
+[321/837] Compiling HashTreeCollections TreeSet+SetAlgebra Initializers.swift
+[322/837] Compiling HashTreeCollections TreeSet+SetAlgebra basics.swift
+[323/837] Compiling HashTreeCollections TreeSet+SetAlgebra formIntersection.swift
+[324/837] Compiling HashTreeCollections TreeSet+SetAlgebra formSymmetricDifference.swift
+[325/837] Compiling HashTreeCollections TreeSet+SetAlgebra formUnion.swift
+[326/837] Compiling HashTreeCollections TreeSet+SetAlgebra intersection.swift
+[327/837] Compiling HashTreeCollections TreeSet+SetAlgebra isDisjoint.swift
+[328/837] Compiling HashTreeCollections TreeDictionary.swift
+[329/837] Compiling HashTreeCollections TreeSet+Codable.swift
+[330/837] Compiling HashTreeCollections TreeSet+Collection.swift
+[331/837] Compiling HashTreeCollections TreeSet+CustomReflectable.swift
+[332/837] Compiling HashTreeCollections TreeSet+Debugging.swift
+[333/837] Compiling HashTreeCollections TreeSet+Descriptions.swift
+[334/837] Compiling HashTreeCollections TreeSet+Equatable.swift
+[335/837] Compiling HashTreeCollections TreeSet+ExpressibleByArrayLiteral.swift
+[336/837] Compiling HashTreeCollections TreeSet+Extras.swift
+[337/837] Compiling HashTreeCollections TreeSet+Filter.swift
+[338/837] Compiling HashTreeCollections _HashNode+Structural subtracting.swift
+[339/837] Compiling HashTreeCollections _HashNode+Structural symmetricDifference.swift
+[340/837] Compiling HashTreeCollections _HashNode+Structural union.swift
+[341/837] Compiling HashTreeCollections _HashNode+Subtree Insertions.swift
+[342/837] Compiling HashTreeCollections _HashNode+Subtree Modify.swift
+[343/837] Compiling HashTreeCollections _HashNode+Subtree Removals.swift
+[344/837] Compiling HashTreeCollections _HashNode+UnsafeHandle.swift
+[345/837] Compiling HashTreeCollections _HashNode.swift
+[346/837] Compiling HashTreeCollections _HashNodeHeader.swift
+[347/837] Compiling HashTreeCollections _HashSlot.swift
+[348/837] Compiling HashTreeCollections _HashStack.swift
+[357/837] Compiling HashTreeCollections _HashNode+Invariants.swift
+[358/837] Compiling HashTreeCollections _HashNode+Lookups.swift
+[359/837] Compiling HashTreeCollections _HashNode+Primitive Insertions.swift
+[360/837] Compiling HashTreeCollections TreeSet+SetAlgebra isEqualSet.swift
+[361/837] Compiling HashTreeCollections TreeSet+SetAlgebra isStrictSubset.swift
+[362/837] Compiling HashTreeCollections TreeSet+SetAlgebra isStrictSuperset.swift
+[363/837] Compiling HashTreeCollections TreeSet+SetAlgebra isSubset.swift
+[364/837] Compiling HashTreeCollections TreeSet+SetAlgebra isSuperset.swift
+[365/837] Compiling HashTreeCollections TreeSet+SetAlgebra subtract.swift
+[366/837] Compiling HashTreeCollections TreeSet+SetAlgebra subtracting.swift
+[367/837] Compiling HashTreeCollections TreeSet+SetAlgebra symmetricDifference.swift
+[368/837] Compiling HashTreeCollections TreeSet+SetAlgebra union.swift
+[369/837] Compiling HashTreeCollections TreeSet.swift
+[370/852] Compiling DequeModule Deque+Codable.swift
+[371/852] Compiling DequeModule Deque+Collection.swift
+[372/854] Emitting module DequeModule
+[373/854] Compiling DequeModule Deque+CustomReflectable.swift
+[374/854] Compiling DequeModule Deque+Descriptions.swift
+[375/854] Compiling DequeModule Deque+Extras.swift
+[376/854] Compiling DequeModule Deque+Hashable.swift
+[377/854] Compiling DequeModule Deque._UnsafeHandle.swift
+[378/854] Compiling DequeModule Deque.swift
+[379/854] Compiling DequeModule Deque+Equatable.swift
+[380/854] Compiling DequeModule Deque+ExpressibleByArrayLiteral.swift
+[381/854] Compiling DequeModule Deque+Testing.swift
+[382/854] Compiling DequeModule Deque._Storage.swift
+[383/854] Compiling DequeModule _DequeBuffer.swift
+[384/854] Compiling DequeModule _DequeBufferHeader.swift
+[385/854] Compiling Instrumentation Locks.swift
+[386/854] Compiling DequeModule _DequeSlot.swift
+[387/854] Compiling DequeModule _UnsafeWrappedBuffer.swift
+[388/854] Emitting module _NIODataStructures
+[389/854] Compiling _NIODataStructures Heap.swift
+[390/854] Compiling Logging Logging.swift
+[391/854] Compiling Logging Locks.swift
+[392/854] Emitting module Logging
+[393/854] Compiling Logging MetadataProvider.swift
+[394/854] Compiling Logging LogHandler.swift
+[394/854] Compiling CSotoExpat xmlparse.c
+[407/948] Compiling CoreMetrics Locks.swift
+[408/948] Compiling CoreMetrics Metrics.swift
+[409/948] Emitting module CoreMetrics
+[410/948] Compiling Tracing TracerProtocol.swift
+[411/948] Compiling Tracing TracingTime.swift
+[411/948] Compiling CNIOWindows shim.c
+[413/950] Compiling Tracing SpanProtocol.swift
+[414/950] Compiling Tracing NoOpTracer.swift
+[415/950] Compiling Tracing InstrumentationSystem+Tracing.swift
+[416/950] Compiling Tracing Tracer.swift
+[417/950] Emitting module Tracing
+[418/950] Compiling Tracing TracerProtocol+Legacy.swift
+[418/950] Compiling CNIOWindows WSAStartup.c
+[419/950] Compiling CNIOWASI CNIOWASI.c
+[420/950] Compiling CNIOSHA1 c_nio_sha1.c
+[421/950] Compiling CNIOPosix event_loop_id.c
+[422/950] Compiling CNIOLinux shim.c
+[423/950] Compiling CNIOLinux liburing_shims.c
+[424/950] Compiling CNIOLLHTTP c_nio_llhttp.c
+[425/950] Compiling CNIOLLHTTP c_nio_http.c
+[426/950] Compiling CNIOLLHTTP c_nio_api.c
+[427/950] Compiling CNIOExtrasZlib empty.c
+[428/950] Compiling CSQLite sqlite_nio_sqlite3.c
+[430/950] Compiling JMESPath Sendable.swift
+[431/950] Compiling JMESPath Parser.swift
+[432/950] Compiling JMESPath Token.swift
+[433/951] Emitting module Crypto
+[434/961] Compiling RoutingKit AnyRouter.swift
+[435/961] Compiling RoutingKit Router.swift
+[435/961] Compiling CNIODarwin shim.c
+[436/961] Compiling fiat_p256_adx_sqr.S
+[437/961] Compiling fiat_p256_adx_mul.S
+[438/961] Compiling fiat_curve25519_adx_square.S
+[439/961] Compiling fiat_curve25519_adx_mul.S
+[441/961] Compiling RoutingKit TrieRouter.swift
+[442/961] Compiling RoutingKit Parameters.swift
+[443/961] Emitting module RoutingKit
+[444/961] Compiling RoutingKit PathComponent.swift
+[445/961] Emitting module Metrics
+[446/961] Compiling Metrics Metrics.swift
+[447/961] Compiling SotoCrypto SymmetricKey.swift
+[448/961] Compiling SotoCrypto SHA1.swift
+[449/961] Compiling SotoCrypto SHA2.swift
+[450/962] Compiling SotoXML Expat.swift
+[451/962] Compiling SotoXML XML.swift
+[452/962] Compiling SotoXML XMLDecoder.swift
+[453/962] Compiling SotoXML XMLEncoder.swift
+[454/962] Emitting module SotoXML
+[455/962] Compiling JMESPath Variable.swift
+[456/962] Compiling JMESPath Runtime.swift
+[457/962] Emitting module JMESPath
+[458/962] Compiling Crypto Cipher.swift
+[459/962] Compiling Crypto Nonces.swift
+[460/962] Compiling Crypto AES-GCM.swift
+[461/962] Compiling Crypto AES-GCM_boring.swift
+[462/962] Compiling Crypto ChaChaPoly_boring.swift
+[463/962] Compiling Crypto ChaChaPoly.swift
+[464/962] Compiling SotoCrypto MD5.swift
+[465/962] Compiling SotoCrypto Insecure.swift
+[468/962] Emitting module SotoCrypto
+[471/962] Compiling Crypto SEC1PrivateKey.swift
+[472/962] Compiling Crypto SubjectPublicKeyInfo.swift
+[473/962] Compiling Crypto CryptoError_boring.swift
+[474/962] Compiling Crypto CryptoKitErrors.swift
+[475/962] Compiling Crypto Digest_boring.swift
+[476/962] Compiling Crypto Digest.swift
+[477/962] Compiling Crypto Digests.swift
+[478/962] Compiling Crypto HashFunctions.swift
+[479/962] Compiling Crypto HashFunctions_SHA2.swift
+[480/962] Compiling Crypto HPKE-AEAD.swift
+[481/962] Compiling Crypto HKDF.swift
+[482/962] Compiling Crypto AESWrap.swift
+[483/962] Compiling Crypto AESWrap_boring.swift
+[484/962] Compiling Crypto Ed25519_boring.swift
+[485/962] Compiling Crypto NISTCurvesKeys_boring.swift
+[486/962] Compiling Crypto X25519Keys_boring.swift
+[487/962] Compiling Crypto Curve25519.swift
+[488/962] Compiling Crypto Ed25519Keys.swift
+[489/962] Compiling Crypto NISTCurvesKeys.swift
+[490/962] Compiling Crypto X25519Keys.swift
+[491/962] Compiling Crypto HPKE-Ciphersuite.swift
+[492/962] Compiling Crypto HPKE-KDF.swift
+[493/962] Compiling Crypto HPKE-KexKeyDerivation.swift
+[494/962] Compiling Crypto HPKE-LabeledExtract.swift
+[495/962] Compiling Crypto HPKE-Utils.swift
+[496/962] Compiling Crypto DHKEM.swift
+[497/962] Compiling Crypto HPKE-KEM-Curve25519.swift
+[498/962] Compiling Crypto HPKE-NIST-EC-KEMs.swift
+[499/962] Compiling Crypto HPKE-KEM.swift
+[500/962] Compiling Crypto HPKE-Errors.swift
+[501/962] Compiling Crypto HPKE.swift
+[502/962] Compiling Crypto HPKE-Context.swift
+[503/962] Compiling Crypto HPKE-KeySchedule.swift
+[504/962] Compiling Crypto HPKE-Modes.swift
+[505/962] Compiling Crypto Insecure.swift
+[506/962] Compiling Crypto Insecure_HashFunctions.swift
+[507/962] Compiling Crypto KEM.swift
+[508/962] Compiling Crypto ECDH_boring.swift
+[509/962] Compiling Crypto DH.swift
+[510/962] Compiling Crypto ECDH.swift
+[511/962] Compiling Crypto ASN1Integer.swift
+[512/962] Compiling Crypto ASN1Null.swift
+[513/962] Compiling Crypto ASN1OctetString.swift
+[514/962] Compiling Crypto ASN1Strings.swift
+[515/962] Compiling Crypto ArraySliceBigint.swift
+[516/962] Compiling Crypto GeneralizedTime.swift
+[517/962] Compiling Crypto ObjectIdentifier.swift
+[518/962] Compiling Crypto ECDSASignature.swift
+[519/962] Compiling Crypto PEMDocument.swift
+[520/962] Compiling Crypto PKCS8PrivateKey.swift
+[521/962] Compiling Crypto Signature.swift
+[522/962] Compiling Crypto CryptoKitErrors_boring.swift
+[523/962] Compiling Crypto RNG_boring.swift
+[524/962] Compiling Crypto SafeCompare_boring.swift
+[525/962] Compiling Crypto Zeroization_boring.swift
+[526/962] Compiling Crypto PrettyBytes.swift
+[527/962] Compiling Crypto SafeCompare.swift
+[528/962] Compiling Crypto SecureBytes.swift
+[529/962] Compiling Crypto Zeroization.swift
+[530/962] Compiling Crypto resource_bundle_accessor.swift
+[531/962] Compiling Crypto SymmetricKeys.swift
+[532/962] Compiling Crypto HMAC.swift
+[533/962] Compiling Crypto MACFunctions.swift
+[534/962] Compiling Crypto MessageAuthenticationCode.swift
+[535/962] Compiling Crypto AES.swift
+[536/962] Compiling Crypto ECDSASignature_boring.swift
+[537/962] Compiling Crypto ECDSA_boring.swift
+[538/962] Compiling Crypto EdDSA_boring.swift
+[539/962] Compiling Crypto ECDSA.swift
+[540/962] Compiling Crypto Ed25519.swift
+[547/962] Compiling Crypto ASN1.swift
+[548/962] Compiling Crypto ASN1Any.swift
+[549/962] Compiling Crypto ASN1BitString.swift
+[550/962] Compiling Crypto ASN1Boolean.swift
+[551/962] Compiling Crypto ASN1Identifier.swift
+[552/962] Compiling SotoCrypto exports.swift
+[552/962] Compiling CNIOBoringSSLShims shims.c
+[553/962] Compiling tls_record.cc
+[554/962] Compiling tls_method.cc
+[555/962] Compiling tls13_client.cc
+[556/962] Compiling tls13_server.cc
+[557/962] Compiling tls13_enc.cc
+[558/962] Compiling tls13_both.cc
+[559/962] Compiling t1_enc.cc
+[560/962] Compiling ssl_x509.cc
+[561/962] Compiling ssl_transcript.cc
+[562/962] Compiling ssl_stat.cc
+[563/962] Compiling ssl_versions.cc
+[564/962] Compiling ssl_privkey.cc
+[565/962] Compiling ssl_session.cc
+[566/962] Compiling ssl_file.cc
+[567/962] Compiling ssl_key_share.cc
+[568/962] Compiling ssl_lib.cc
+[569/962] Compiling ssl_buffer.cc
+[570/962] Compiling ssl_cert.cc
+[571/962] Compiling ssl_cipher.cc
+[572/962] Compiling ssl_asn1.cc
+[573/962] Compiling ssl_credential.cc
+[574/962] Compiling ssl_aead_ctx.cc
+[575/962] Compiling s3_lib.cc
+[576/962] Compiling s3_pkt.cc
+[577/962] Compiling s3_both.cc
+[578/962] Compiling handoff.cc
+[579/962] Compiling handshake.cc
+[580/962] Compiling handshake_client.cc
+[581/962] Compiling handshake_server.cc
+[582/962] Compiling dtls_record.cc
+[583/962] Compiling encrypted_client_hello.cc
+[584/962] Compiling extensions.cc
+[585/962] Compiling md5-x86_64-apple.S
+[586/962] Compiling md5-x86_64-linux.S
+[587/962] Compiling md5-586-apple.S
+[588/962] Compiling md5-586-linux.S
+[589/962] Compiling chacha20_poly1305_x86_64-linux.S
+[590/962] Compiling chacha20_poly1305_x86_64-apple.S
+[591/962] Compiling d1_pkt.cc
+[592/962] Compiling d1_srtp.cc
+[593/962] Compiling d1_lib.cc
+[594/962] Compiling dtls_method.cc
+[595/962] Compiling chacha20_poly1305_armv8-win.S
+[596/962] Compiling d1_both.cc
+[597/962] Compiling chacha20_poly1305_armv8-linux.S
+[598/962] Compiling chacha-x86_64-linux.S
+[599/962] Compiling chacha20_poly1305_armv8-apple.S
+[600/962] Compiling chacha-x86-linux.S
+[601/962] Compiling chacha-x86-apple.S
+[602/962] Compiling chacha-x86_64-apple.S
+[603/962] Compiling chacha-armv8-win.S
+[604/962] Compiling chacha-armv8-linux.S
+[605/962] Compiling chacha-armv4-linux.S
+[606/962] Compiling aes128gcmsiv-x86_64-linux.S
+[607/962] Compiling chacha-armv8-apple.S
+[608/962] Compiling aes128gcmsiv-x86_64-apple.S
+[609/962] Compiling x86_64-mont5-linux.S
+[610/962] Compiling x86_64-mont5-apple.S
+[611/962] Compiling x86_64-mont-linux.S
+[612/962] Compiling x86_64-mont-apple.S
+[613/962] Compiling x86-mont-linux.S
+[614/962] Compiling x86-mont-apple.S
+[615/962] Compiling vpaes-x86_64-linux.S
+[616/962] Compiling vpaes-x86_64-apple.S
+[617/962] Compiling vpaes-x86-linux.S
+[618/962] Compiling vpaes-armv8-win.S
+[619/962] Compiling vpaes-x86-apple.S
+[620/962] Compiling vpaes-armv8-linux.S
+[621/962] Compiling vpaes-armv8-apple.S
+[622/962] Compiling vpaes-armv7-linux.S
+[623/962] Compiling sha512-x86_64-linux.S
+[624/962] Compiling sha512-x86_64-apple.S
+[625/962] Compiling sha512-armv8-win.S
+[626/962] Compiling sha512-armv8-linux.S
+[627/962] Compiling sha512-armv8-apple.S
+[628/962] Compiling sha512-586-linux.S
+[629/962] Compiling sha512-armv4-linux.S
+[630/962] Compiling sha512-586-apple.S
+[631/962] Compiling sha256-x86_64-linux.S
+[632/962] Compiling sha256-x86_64-apple.S
+[633/962] Compiling sha256-armv8-win.S
+[634/962] Compiling sha256-armv8-linux.S
+[635/962] Compiling sha256-armv8-apple.S
+[636/962] Compiling sha256-armv4-linux.S
+[637/962] Compiling sha256-586-linux.S
+[638/962] Compiling sha256-586-apple.S
+[639/962] Compiling sha1-armv8-win.S
+[640/962] Compiling sha1-x86_64-apple.S
+[641/962] Compiling sha1-armv8-linux.S
+[642/962] Compiling sha1-armv8-apple.S
+[643/962] Compiling sha1-x86_64-linux.S
+[644/962] Compiling sha1-armv4-large-linux.S
+[645/962] Compiling sha1-586-linux.S
+[646/962] Compiling sha1-586-apple.S
+[647/962] Compiling rsaz-avx2-linux.S
+[648/962] Compiling rsaz-avx2-apple.S
+[649/962] Compiling rdrand-x86_64-linux.S
+[650/962] Compiling rdrand-x86_64-apple.S
+[651/962] Compiling p256_beeu-x86_64-asm-apple.S
+[652/962] Compiling p256_beeu-x86_64-asm-linux.S
+[653/962] Compiling p256_beeu-armv8-asm-win.S
+[654/962] Compiling p256_beeu-armv8-asm-linux.S
+[655/962] Compiling p256_beeu-armv8-asm-apple.S
+[656/962] Compiling p256-x86_64-asm-linux.S
+[657/962] Compiling p256-x86_64-asm-apple.S
+[658/962] Compiling p256-armv8-asm-win.S
+[659/962] Compiling p256-armv8-asm-linux.S
+[660/962] Compiling p256-armv8-asm-apple.S
+[661/962] Compiling ghashv8-armv8-win.S
+[662/962] Compiling ghashv8-armv8-linux.S
+[663/962] Compiling ghashv8-armv8-apple.S
+[664/962] Compiling ghash-x86_64-linux.S
+[665/962] Compiling ghashv8-armv7-linux.S
+[666/962] Compiling ghash-x86-linux.S
+[667/962] Compiling ghash-x86_64-apple.S
+[668/962] Compiling ghash-x86-apple.S
+[669/962] Compiling ghash-ssse3-x86_64-linux.S
+[670/962] Compiling ghash-ssse3-x86_64-apple.S
+[671/962] Compiling ghash-ssse3-x86-linux.S
+[672/962] Compiling ghash-ssse3-x86-apple.S
+[673/962] Compiling ghash-neon-armv8-win.S
+[674/962] Compiling ghash-neon-armv8-linux.S
+[675/962] Compiling err_data.cc
+[676/962] Compiling co-586-linux.S
+[677/962] Compiling bn-armv8-win.S
+[678/962] Compiling ghash-neon-armv8-apple.S
+[679/962] Compiling ghash-armv4-linux.S
+[680/962] Compiling bsaes-armv7-linux.S
+[681/962] Compiling co-586-apple.S
+[682/962] Compiling bn-armv8-linux.S
+[683/962] Compiling bn-armv8-apple.S
+[684/962] Compiling bn-586-linux.S
+[685/962] Compiling bn-586-apple.S
+[686/962] Compiling armv8-mont-win.S
+[687/962] Compiling armv8-mont-linux.S
+[688/962] Compiling armv8-mont-apple.S
+[689/962] Compiling armv4-mont-linux.S
+[690/962] Compiling aesv8-gcm-armv8-win.S
+[691/962] Compiling aesv8-gcm-armv8-linux.S
+[692/962] Compiling aesv8-armv8-win.S
+[693/962] Compiling aesv8-gcm-armv8-apple.S
+[694/962] Compiling aesv8-armv8-linux.S
+[695/962] Compiling aesv8-armv8-apple.S
+[696/962] Compiling aesv8-armv7-linux.S
+[697/962] Compiling aesni-x86_64-linux.S
+[698/962] Compiling aesni-x86_64-apple.S
+[699/962] Compiling aesni-x86-linux.S
+[700/962] Compiling aesni-x86-apple.S
+[701/962] Compiling aesni-gcm-x86_64-linux.S
+[702/962] Compiling aesni-gcm-x86_64-apple.S
+[703/962] Compiling aes-gcm-avx2-x86_64-linux.S
+[704/962] Compiling bio_ssl.cc
+[705/962] Compiling aes-gcm-avx2-x86_64-apple.S
+[706/962] Compiling aes-gcm-avx10-x86_64-linux.S
+[707/962] Compiling aes-gcm-avx10-x86_64-apple.S
+[708/962] Compiling x_sig.cc
+[709/962] Compiling x_pubkey.cc
+[710/962] Compiling x_val.cc
+[711/962] Compiling x_name.cc
+[712/962] Compiling x_req.cc
+[713/962] Compiling x_spki.cc
+[713/962] Compiling x_x509a.cc
+[715/962] Compiling x_x509.cc
+[716/962] Compiling x509spki.cc
+[717/962] Compiling x_attrib.cc
+[718/962] Compiling x_algor.cc
+[719/962] Compiling x_exten.cc
+[720/962] Compiling x_all.cc
+[721/962] Compiling x509name.cc
+[722/962] Compiling x509rset.cc
+[723/962] Compiling x_crl.cc
+[724/962] Compiling x509_req.cc
+[725/962] Compiling x509_set.cc
+[726/962] Compiling x509_vpm.cc
+[727/962] Compiling x509_v3.cc
+[728/962] Compiling x509_txt.cc
+[729/962] Compiling x509cset.cc
+[730/962] Compiling x509_trs.cc
+[731/962] Compiling x509_vfy.cc
+[732/962] Compiling x509_def.cc
+[733/962] Compiling x509_d2.cc
+[734/962] Compiling x509.cc
+[735/962] Compiling x509_ext.cc
+[736/962] Compiling x509_att.cc
+[737/962] Compiling x509_obj.cc
+[738/962] Compiling x509_cmp.cc
+[739/962] Compiling x509_lu.cc
+[740/962] Compiling v3_prn.cc
+[741/962] Compiling v3_skey.cc
+[742/962] Compiling v3_purp.cc
+[743/962] Compiling v3_ncons.cc
+[744/962] Compiling v3_pcons.cc
+[745/962] Compiling v3_ocsp.cc
+[746/962] Compiling v3_pmaps.cc
+[747/962] Compiling v3_utl.cc
+[748/962] Compiling v3_ia5.cc
+[749/962] Compiling v3_enum.cc
+[750/962] Compiling v3_lib.cc
+[751/962] Compiling v3_int.cc
+[752/962] Compiling v3_info.cc
+[753/962] Compiling v3_genn.cc
+[754/962] Compiling v3_extku.cc
+[755/962] Compiling v3_crld.cc
+[756/962] Compiling v3_alt.cc
+[757/962] Compiling t_x509a.cc
+[758/962] Compiling v3_bcons.cc
+[759/962] Compiling v3_bitst.cc
+[759/962] Compiling v3_akey.cc
+[761/962] Compiling v3_akeya.cc
+[762/962] Compiling v3_cpols.cc
+[763/962] Compiling v3_conf.cc
+[764/962] Compiling i2d_pr.cc
+[765/962] Compiling t_crl.cc
+[766/962] Compiling name_print.cc
+[767/962] Compiling by_file.cc
+[768/962] Compiling t_x509.cc
+[769/962] Compiling t_req.cc
+[770/962] Compiling rsa_pss.cc
+[771/962] Compiling policy.cc
+[772/962] Compiling a_verify.cc
+[773/962] Compiling a_digest.cc
+[774/962] Compiling a_sign.cc
+[775/962] Compiling algorithm.cc
+[776/962] Compiling by_dir.cc
+[777/962] Compiling asn1_gen.cc
+[778/962] Compiling trust_token.cc
+[779/962] Compiling voprf.cc
+[780/962] Compiling thread.cc
+[781/962] Compiling thread_none.cc
+[782/962] Compiling thread_pthread.cc
+[783/962] Compiling thread_win.cc
+[784/962] Compiling stack.cc
+[785/962] Compiling slhdsa.cc
+[786/962] Compiling pmbtoken.cc
+[787/962] Compiling spake2plus.cc
+[788/962] Compiling rsa_extra.cc
+[789/962] Compiling sha512.cc
+[790/962] Compiling sha256.cc
+[791/962] Compiling sha1.cc
+[792/962] Compiling siphash.cc
+[793/962] Compiling rsa_print.cc
+[794/962] Compiling rsa_crypt.cc
+[795/962] Compiling rsa_asn1.cc
+[796/962] Compiling rc4.cc
+[797/962] Compiling refcount.cc
+[798/962] Compiling trusty.cc
+[798/962] Compiling rand.cc
+[800/962] Compiling passive.cc
+[801/962] Compiling windows.cc
+[802/962] Compiling urandom.cc
+[803/962] Compiling poly1305_arm_asm.S
+[804/962] Compiling deterministic.cc
+[805/962] Compiling ios.cc
+[806/962] Compiling poly1305_vec.cc
+[807/962] Compiling poly1305_arm.cc
+[808/962] Compiling forkunsafe.cc
+[809/962] Compiling fork_detect.cc
+[810/962] Compiling getentropy.cc
+[811/962] Compiling pool.cc
+[812/962] Compiling poly1305.cc
+[813/962] Compiling pem_xaux.cc
+[814/962] Compiling pkcs7.cc
+[815/962] Compiling pkcs7_x509.cc
+[816/962] Compiling pkcs8_x509.cc
+[817/962] Compiling pkcs8.cc
+[818/962] Compiling p5_pbev2.cc
+[819/962] Compiling obj_xref.cc
+[820/962] Compiling pem_pkey.cc
+[821/962] Compiling pem_x509.cc
+[822/962] Compiling pem_oth.cc
+[823/962] Compiling pem_pk8.cc
+[823/962] Compiling pem_all.cc
+[825/962] Compiling pem_info.cc
+[826/962] Compiling pem_lib.cc
+[827/962] Compiling mlkem.cc
+[828/962] Compiling mldsa.cc
+[829/962] Compiling lhash.cc
+[830/962] Compiling mem.cc
+[831/962] Compiling md4.cc
+[832/962] Compiling md5.cc
+[833/962] Compiling poly_rq_mul.S
+[834/962] Compiling fips_shared_support.cc
+[835/962] Compiling kyber.cc
+[836/962] Compiling obj.cc
+[837/962] Compiling ex_data.cc
+[838/962] Compiling scrypt.cc
+[839/962] Compiling sign.cc
+[840/962] Compiling print.cc
+[841/962] Compiling hrss.cc
+[842/962] Compiling hpke.cc
+[843/962] Compiling pbkdf.cc
+[844/962] Compiling p_x25519.cc
+[845/962] Compiling p_rsa_asn1.cc
+[846/962] Compiling p_x25519_asn1.cc
+[847/962] Compiling p_rsa.cc
+[848/962] Compiling p_hkdf.cc
+[849/962] Compiling p_dh.cc
+[850/962] Compiling p_ed25519.cc
+[851/962] Compiling p_dh_asn1.cc
+[852/962] Compiling p_ec.cc
+[853/962] Compiling p_ed25519_asn1.cc
+[854/962] Compiling p_ec_asn1.cc
+[855/962] Compiling p_dsa_asn1.cc
+[856/962] Compiling engine.cc
+[857/962] Compiling ecdh.cc
+[858/962] Compiling evp_ctx.cc
+[859/962] Compiling evp.cc
+[860/962] Compiling err.cc
+[861/962] Compiling bcm.cc
+[862/962] Compiling ecdsa_asn1.cc
+[863/962] Compiling evp_asn1.cc
+[864/962] Compiling ec_derive.cc
+[865/962] Compiling params.cc
+[866/962] Compiling hash_to_curve.cc
+[867/962] Compiling dsa.cc
+[868/962] Compiling dsa_asn1.cc
+[869/962] Compiling ec_asn1.cc
+[870/962] Compiling dh_asn1.cc
+[871/962] Compiling digest_extra.cc
+[872/962] Compiling x25519-asm-arm.S
+[873/962] Compiling cpu_intel.cc
+[874/962] Compiling cpu_arm_linux.cc
+[875/962] Compiling cpu_arm_freebsd.cc
+[876/962] Compiling curve25519_64_adx.cc
+[877/962] Compiling des.cc
+[878/962] Compiling crypto.cc
+[879/962] Compiling curve25519.cc
+[880/962] Compiling spake25519.cc
+[881/962] Compiling cpu_aarch64_linux.cc
+[882/962] Compiling cpu_aarch64_openbsd.cc
+[883/962] Compiling cpu_aarch64_win.cc
+[884/962] Compiling cpu_aarch64_fuchsia.cc
+[885/962] Compiling cpu_aarch64_sysreg.cc
+[886/962] Compiling tls_cbc.cc
+[887/962] Compiling conf.cc
+[888/962] Compiling cpu_aarch64_apple.cc
+[889/962] Compiling get_cipher.cc
+[890/962] Compiling e_null.cc
+[890/962] Compiling e_aesgcmsiv.cc
+[892/962] Compiling e_rc4.cc
+[893/962] Compiling e_des.cc
+[894/962] Compiling e_tls.cc
+[895/962] Compiling e_rc2.cc
+[896/962] Compiling e_chacha20poly1305.cc
+[897/962] Compiling derive_key.cc
+[898/962] Compiling e_aesctrhmac.cc
+[899/962] Compiling chacha.cc
+[900/962] Compiling unicode.cc
+[901/962] Compiling ber.cc
+[902/962] Compiling asn1_compat.cc
+[903/962] Compiling cbb.cc
+[904/962] Compiling cbs.cc
+[905/962] Compiling printf.cc
+[906/962] Compiling blake2.cc
+[907/962] Compiling buf.cc
+[908/962] Compiling pair.cc
+[909/962] Compiling socket.cc
+[910/962] Compiling socket_helper.cc
+[911/962] Compiling bn_asn1.cc
+[912/962] Compiling convert.cc
+[913/962] Compiling bio_mem.cc
+[914/962] Compiling hexdump.cc
+[915/962] Compiling file.cc
+[916/962] Compiling base64.cc
+[917/962] Compiling bio.cc
+[918/962] Compiling errno.cc
+[919/962] Compiling fd.cc
+[920/962] Compiling connect.cc
+[921/962] Compiling f_string.cc
+[922/962] Compiling posix_time.cc
+[923/962] Compiling tasn_typ.cc
+[924/962] Compiling tasn_fre.cc
+[925/962] Compiling tasn_enc.cc
+[926/962] Compiling tasn_new.cc
+[927/962] Compiling tasn_utl.cc
+[928/962] Compiling tasn_dec.cc
+[929/962] Compiling f_int.cc
+[930/962] Compiling asn1_par.cc
+[931/962] Compiling asn_pack.cc
+[932/962] Compiling a_type.cc
+[933/962] Compiling a_time.cc
+[934/962] Compiling a_utctm.cc
+[935/962] Compiling asn1_lib.cc
+[936/962] Compiling a_strnid.cc
+[937/962] Compiling a_i2d_fp.cc
+[938/962] Compiling a_dup.cc
+[939/962] Compiling a_octet.cc
+[940/962] Compiling a_mbstr.cc
+[941/962] Compiling a_gentm.cc
+[942/962] Compiling a_object.cc
+[943/962] Compiling a_int.cc
+[944/962] Compiling a_strex.cc
+[945/962] Write sources
+[948/1033] Compiling a_d2i_fp.cc
+[949/1033] Write sources
+[953/1033] Compiling CAsyncHTTPClient CAsyncHTTPClient.c
+[954/1033] Compiling a_bitstr.cc
+[955/1033] Write sources
+[956/1093] Compiling a_bool.cc
+[957/1093] Compiling c-nioatomics.c
+[958/1093] Compiling c-atomics.c
+[960/1093] Compiling APNSCore APNSClient+Alert.swift
+[961/1093] Compiling APNSCore APNSBackgroundNotification.swift
+[962/1093] Compiling APNSCore APNSMessage.swift
+[963/1093] Compiling APNSCore APNSNotificationExpiration.swift
+[964/1093] Compiling APNSCore APNSRequest.swift
+[965/1093] Compiling APNSCore APNSAuthenticationTokenManager.swift
+[966/1093] Compiling APNSCore APNSClient.swift
+[967/1093] Compiling APNSCore APNSClient+Location.swift
+[968/1093] Compiling APNSCore APNSLocationNotification.swift
+[969/1093] Compiling APNSCore APNSAlertNotificationSound.swift
+[970/1095] Emitting module Atomics
+[971/1101] Compiling APNSCore APNSEnvironment.swift
+[972/1101] Compiling APNSCore APNSError.swift
+[973/1101] Compiling APNSCore APNSPriority.swift
+[974/1101] Compiling APNSCore APNSPushType.swift
+[975/1101] Compiling APNSCore APNSErrorResponse.swift
+[976/1101] Compiling APNSCore APNSStartLiveActivityNotification.swift
+[977/1101] Compiling APNSCore APNSStartLiveActivityNotificationAPSStorage.swift
+[981/1101] Emitting module BitCollections
+[982/1111] Emitting module Algorithms
+[983/1111] Compiling Atomics IntegerOperations.swift
+[984/1111] Compiling Atomics Unmanaged extensions.swift
+[985/1111] Compiling APNSCore APNSClient+LiveActivity.swift
+[986/1111] Compiling APNSCore APNSLiveActivityDismissalDate.swift
+[987/1111] Compiling APNSCore APNSLiveActivityNotification.swift
+[988/1111] Compiling APNSCore APNSLiveActivityNotificationAPSStorage.swift
+[989/1111] Compiling APNSCore APNSLiveActivityNotificationEvent.swift
+[1013/1111] Compiling Algorithms Trim.swift
+[1014/1111] Compiling Algorithms Unique.swift
+[1015/1111] Compiling Algorithms Windows.swift
+[1016/1111] Compiling APNSCore APNSAlertNotificationContent.swift
+[1017/1111] Compiling APNSCore APNSAlertNotificationInterruptionLevel.swift
+[1018/1111] Compiling APNSCore APNSClient+Complication.swift
+[1024/1111] Compiling APNSCore APNSComplicationNotification.swift
+[1025/1111] Compiling APNSCore EmptyPayload.swift
+[1026/1111] Compiling APNSCore APNSClient+FileProvider.swift
+[1027/1111] Compiling APNSCore APNSFileProviderNotification.swift
+[1028/1111] Compiling BitCollections BitArray._UnsafeHandle.swift
+[1029/1111] Compiling BitCollections BitArray.swift
+[1030/1111] Compiling BitCollections BitSet+BidirectionalCollection.swift
+[1031/1111] Compiling BitCollections BitSet+Codable.swift
+[1032/1111] Compiling BitCollections BitSet+SetAlgebra formUnion.swift
+[1033/1111] Compiling BitCollections BitSet+SetAlgebra intersection.swift
+[1034/1111] Compiling BitCollections BitSet+SetAlgebra isDisjoint.swift
+[1035/1111] Compiling BitCollections BitSet+SetAlgebra isEqualSet.swift
+[1036/1111] Compiling BitCollections BitSet+SetAlgebra isStrictSubset.swift
+[1037/1111] Compiling BitCollections BitSet+SetAlgebra isStrictSuperset.swift
+[1038/1111] Compiling BitCollections BitSet+SetAlgebra isSubset.swift
+[1039/1111] Compiling BitCollections BitSet+SetAlgebra isSuperset.swift
+[1040/1111] Compiling BitCollections BitSet+SetAlgebra subtract.swift
+[1041/1111] Compiling BitCollections BitSet+SetAlgebra subtracting.swift
+[1042/1111] Compiling BitCollections BitSet+SetAlgebra symmetricDifference.swift
+[1043/1111] Compiling BitCollections BitSet+SetAlgebra union.swift
+[1044/1111] Compiling BitCollections BitSet+Sorted Collection APIs.swift
+[1045/1111] Compiling BitCollections BitSet.Counted.swift
+[1061/1111] Compiling BitCollections BitSet.Index.swift
+[1062/1111] Compiling BitCollections BitSet._UnsafeHandle.swift
+[1063/1111] Compiling BitCollections BitSet.swift
+[1064/1111] Compiling BitCollections Range+Utilities.swift
+[1065/1111] Compiling BitCollections Slice+Utilities.swift
+[1066/1111] Compiling BitCollections UInt+Tricks.swift
+[1067/1111] Compiling BitCollections _Word.swift
+[1068/1113] Compiling Collections Collections.swift
+[1069/1113] Emitting module Collections
+[1070/1113] Compiling NIOConcurrencyHelpers NIOLock.swift
+[1071/1113] Compiling NIOConcurrencyHelpers NIOAtomic.swift
+[1072/1113] Compiling NIOConcurrencyHelpers lock.swift
+[1073/1113] Emitting module NIOConcurrencyHelpers
+[1074/1113] Compiling NIOConcurrencyHelpers atomics.swift
+[1075/1113] Compiling NIOConcurrencyHelpers NIOLockedValueBox.swift
+[1076/1200] Emitting module ConsoleKitTerminal
+[1077/1203] Compiling NIOCore NIOAny.swift
+[1078/1203] Compiling NIOCore NIOCloseOnErrorHandler.swift
+[1079/1203] Compiling NIOCore NIOCoreSendableMetatype.swift
+[1080/1203] Compiling NIOCore NIOAsyncSequenceProducer.swift
+[1081/1203] Compiling NIOCore NIOAsyncSequenceProducerStrategies.swift
+[1082/1203] Compiling NIOCore NIOAsyncWriter.swift
+[1083/1203] Compiling NIOCore ChannelHandler.swift
+[1084/1203] Compiling NIOCore ChannelHandlers.swift
+[1085/1203] Compiling NIOCore ChannelInvoker.swift
+[1086/1203] Compiling NIOCore ChannelOption.swift
+[1087/1203] Compiling NIOCore ByteBuffer-multi-int.swift
+[1088/1203] Compiling NIOCore ByteBuffer-quicBinaryEncodingStrategy.swift
+[1089/1203] Compiling NIOCore ByteBuffer-views.swift
+[1090/1203] Compiling NIOCore Channel.swift
+[1091/1203] Compiling NIOCore NIOLoopBound.swift
+[1092/1203] Compiling NIOCore NIOPooledRecvBufferAllocator.swift
+[1093/1203] Compiling NIOCore NIOScheduledCallback.swift
+[1094/1203] Compiling NIOCore NIOSendable.swift
+[1095/1203] Compiling NIOCore AsyncChannelHandler.swift
+[1096/1203] Compiling NIOCore AsyncChannelInboundStream.swift
+[1097/1203] Compiling NIOCore AsyncChannelOutboundWriter.swift
+[1098/1203] Compiling NIOCore ChannelPipeline.swift
+[1099/1203] Compiling NIOCore AddressedEnvelope.swift
+[1100/1203] Compiling NIOCore AsyncAwaitSupport.swift
+[1101/1203] Compiling NIOCore AsyncChannel.swift
+[1102/1203] Compiling ConsoleKitTerminal AnySendableHashable.swift
+[1103/1203] Compiling ConsoleKitTerminal ConsoleLogger.swift
+[1104/1203] Compiling ConsoleKitTerminal LoggerFragment.swift
+[1105/1203] Compiling NIOCore IOData.swift
+[1106/1203] Compiling NIOCore IPProtocol.swift
+[1107/1203] Compiling NIOCore IntegerBitPacking.swift
+[1108/1203] Compiling NIOCore IntegerTypes.swift
+[1109/1203] Compiling NIOCore Interfaces.swift
+[1110/1203] Compiling NIOCore Linux.swift
+[1111/1203] Compiling NIOCore MarkedCircularBuffer.swift
+[1112/1203] Compiling NIOCore MulticastChannel.swift
+[1113/1233] Compiling NIOCore CircularBuffer.swift
+[1114/1233] Compiling NIOCore Codec.swift
+[1115/1233] Compiling NIOCore ConvenienceOptionSupport.swift
+[1116/1233] Compiling NIOCore DeadChannel.swift
+[1117/1233] Compiling NIOCore DispatchQueue+WithFuture.swift
+[1118/1233] Compiling NIOCore EventLoop+Deprecated.swift
+[1119/1233] Compiling NIOCore EventLoop+SerialExecutor.swift
+[1120/1233] Compiling NIOCore EventLoop.swift
+[1121/1233] Compiling NIOCore EventLoopFuture+AssumeIsolated.swift
+[1122/1233] Compiling NIOCore NIOThrowingAsyncSequenceProducer.swift
+[1123/1233] Compiling NIOCore BSDSocketAPI.swift
+[1124/1233] Compiling NIOCore ByteBuffer-aux.swift
+[1125/1233] Compiling NIOCore ByteBuffer-binaryEncodedLengthPrefix.swift
+[1126/1233] Compiling NIOCore ByteBuffer-conversions.swift
+[1127/1233] Compiling NIOCore ByteBuffer-core.swift
+[1128/1233] Compiling NIOCore ByteBuffer-hex.swift
+[1129/1233] Compiling NIOCore ByteBuffer-int.swift
+[1130/1233] Compiling NIOCore ByteBuffer-lengthPrefix.swift
+[1133/1233] Compiling NIOCore EventLoopFuture.swift
+[1134/1233] Compiling NIOCore FileDescriptor.swift
+[1135/1233] Compiling NIOCore FileHandle.swift
+[1136/1233] Compiling NIOCore FileRegion.swift
+[1137/1233] Compiling NIOCore GlobalSingletons.swift
+[1138/1233] Compiling NIOCore IO.swift
+[1139/1233] Compiling ConsoleKitCommands CommandSignature.swift
+[1140/1233] Compiling ConsoleKitCommands Flag.swift
+[1141/1233] Compiling ConsoleKitCommands Option.swift
+[1147/1233] Compiling ConsoleKitCommands AsyncCommands.swift
+[1148/1233] Compiling ConsoleKitCommands GenerateAsyncAutocompleteCommand.swift
+[1149/1233] Compiling ConsoleKitCommands AnyCommand.swift
+[1150/1233] Compiling ConsoleKitCommands GenerateAutocompleteCommand.swift
+[1151/1233] Compiling ConsoleKitCommands MergedAsyncCommandGroup.swift
+[1152/1233] Compiling ConsoleKitCommands Argument.swift
+[1153/1233] Compiling ConsoleKitCommands Console+Run.swift
+[1154/1233] Compiling ConsoleKitCommands ConsoleError.swift
+[1155/1233] Compiling ConsoleKitCommands Completion.swift
+[1156/1233] Emitting module NIOCore
+[1157/1233] Compiling ConsoleKitCommands AnyAsyncCommand.swift
+[1158/1233] Compiling ConsoleKitCommands AsyncCommand.swift
+[1159/1233] Compiling ConsoleKitCommands AsyncCommandGroup.swift
+[1160/1233] Compiling ConsoleKitCommands Command.swift
+[1161/1233] Compiling ConsoleKitCommands CommandContext.swift
+[1162/1233] Compiling ConsoleKitCommands CommandError.swift
+[1163/1233] Compiling ConsoleKitCommands CommandGroup.swift
+[1164/1233] Compiling ConsoleKitCommands CommandInput.swift
+[1165/1233] Compiling ConsoleKitCommands Commands.swift
+[1166/1233] Emitting module ConsoleKitCommands
+[1188/1235] Compiling NIOCore SingleStepByteToMessageDecoder.swift
+[1189/1235] Compiling NIOCore SocketAddresses.swift
+[1190/1235] Compiling NIOCore SocketOptionProvider.swift
+[1191/1235] Compiling NIOCore SystemCallHelpers.swift
+[1192/1235] Compiling NIOCore TimeAmount+Duration.swift
+[1193/1235] Compiling NIOCore TypeAssistedChannelHandler.swift
+[1194/1235] Compiling NIOCore UniversalBootstrapSupport.swift
+[1195/1235] Compiling NIOCore Utilities.swift
+[1196/1380] Compiling SQLKit SQLSerializer.swift
+[1197/1380] Compiling SQLKit SQLStatement.swift
+[1198/1382] Compiling NIOEmbedded AsyncTestingEventLoop.swift
+[1199/1382] Compiling NIOEmbedded AsyncTestingChannel.swift
+[1200/1382] Compiling NIOEmbedded Embedded.swift
+[1201/1382] Emitting module NIOEmbedded
+[1202/1382] Compiling ConsoleKit Exports.swift
+[1203/1382] Emitting module ConsoleKit
+[1204/1382] Compiling SQLKit SQLPredicateGroupBuilder.swift
+[1205/1382] Compiling SQLKit SQLRawBuilder.swift
+[1206/1382] Compiling SQLKit SQLSecondaryPredicateGroupBuilder.swift
+[1207/1382] Compiling SQLKit SQLSelectBuilder.swift
+[1208/1382] Compiling SQLKit SQLSubqueryBuilder.swift
+[1209/1382] Compiling SQLKit SQLUnionBuilder.swift
+[1210/1382] Compiling SQLKit SQLUpdateBuilder.swift
+[1211/1382] Compiling SQLKit SQLAliasedColumnListBuilder.swift
+[1212/1382] Compiling SQLKit SQLColumnUpdateBuilder.swift
+[1213/1382] Compiling SQLKit SQLCommonTableExpressionBuilder.swift
+[1214/1382] Compiling SQLKit SQLCommonUnionBuilder.swift
+[1215/1382] Compiling SQLKit SQLJoinBuilder.swift
+[1216/1382] Compiling SQLKit SQLPartialResultBuilder.swift
+[1217/1394] Compiling SQLKit SQLQueryBuilders+Deprecated.swift
+[1218/1394] Compiling SQLKit Exports.swift
+[1219/1394] Compiling SQLKit SQLAlias.swift
+[1220/1394] Compiling SQLKit SQLBetween.swift
+[1221/1394] Compiling SQLKit SQLColumn.swift
+[1222/1394] Compiling SQLKit SQLConstraint.swift
+[1223/1394] Compiling SQLKit SQLDataType.swift
+[1224/1394] Compiling SQLKit SQLDirection.swift
+[1225/1394] Compiling SQLKit SQLDistinct.swift
+[1226/1394] Compiling SQLKit SQLForeignKeyAction.swift
+[1227/1394] Compiling SQLKit SQLNestedSubpathExpression.swift
+[1228/1394] Compiling SQLKit SQLQualifiedTable.swift
+[1229/1394] Compiling SQLKit SQLQueryString.swift
+[1230/1394] Compiling SQLKit SQLAlterColumnDefinitionType.swift
+[1231/1394] Compiling SQLKit SQLColumnAssignment.swift
+[1232/1394] Compiling SQLKit SQLColumnConstraintAlgorithm.swift
+[1233/1394] Compiling SQLKit SQLColumnDefinition.swift
+[1234/1394] Compiling SQLKit SQLCommonTableExpression.swift
+[1235/1394] Compiling SQLKit SQLConflictAction.swift
+[1236/1394] Compiling SQLKit SQLConflictResolutionStrategy.swift
+[1237/1394] Compiling SQLKit SQLDropBehaviour.swift
+[1238/1394] Compiling SQLKit SQLEnumDataType.swift
+[1239/1394] Compiling SQLKit SQLExcludedColumn.swift
+[1240/1394] Compiling SQLKit SQLForeignKey.swift
+[1241/1394] Compiling SQLKit SQLJoin.swift
+[1242/1394] Compiling SQLKit SQLJoinMethod.swift
+[1243/1394] Compiling SQLKit SQLAlterEnumBuilder.swift
+[1244/1394] Compiling SQLKit SQLAlterTableBuilder.swift
+[1245/1394] Compiling SQLKit SQLConflictUpdateBuilder.swift
+[1246/1394] Compiling SQLKit SQLCreateEnumBuilder.swift
+[1247/1394] Compiling SQLKit SQLCreateIndexBuilder.swift
+[1248/1394] Compiling SQLKit SQLCreateTableBuilder.swift
+[1249/1394] Compiling SQLKit SQLCreateTriggerBuilder.swift
+[1250/1394] Compiling SQLKit SQLDeleteBuilder.swift
+[1251/1394] Compiling SQLKit SQLDropEnumBuilder.swift
+[1252/1394] Compiling SQLKit SQLDropIndexBuilder.swift
+[1253/1394] Compiling SQLKit SQLDropTableBuilder.swift
+[1254/1394] Compiling SQLKit SQLDropTriggerBuilder.swift
+[1255/1394] Compiling SQLKit SQLInsertBuilder.swift
+[1256/1394] Compiling SQLKit SQLLockingClause.swift
+[1257/1394] Compiling SQLKit SQLOrderBy.swift
+[1258/1394] Compiling SQLKit SQLReturning.swift
+[1259/1394] Compiling SQLKit SQLSubquery.swift
+[1260/1394] Compiling SQLKit SQLTableConstraintAlgorithm.swift
+[1261/1394] Compiling SQLKit SQLAlterEnum.swift
+[1262/1394] Compiling SQLKit SQLAlterTable.swift
+[1263/1394] Compiling SQLKit SQLCreateEnum.swift
+[1264/1394] Compiling SQLKit SQLCreateIndex.swift
+[1265/1394] Compiling SQLKit SQLCreateTable.swift
+[1266/1394] Compiling SQLKit SQLCreateTrigger.swift
+[1267/1394] Compiling SQLKit SQLDelete.swift
+[1268/1394] Compiling SQLKit SQLDropEnum.swift
+[1269/1394] Emitting module NIOPosix
+[1270/1400] Compiling SQLKit SQLPredicateBuilder.swift
+[1271/1400] Compiling SQLKit SQLQueryBuilder.swift
+[1272/1400] Compiling SQLKit SQLQueryFetcher.swift
+[1273/1400] Compiling SQLKit SQLReturningBuilder.swift
+[1274/1400] Compiling SQLKit SQLSecondaryPredicateBuilder.swift
+[1275/1400] Compiling SQLKit SQLSubqueryClauseBuilder.swift
+[1276/1400] Compiling SQLKit SQLUnqualifiedColumnListBuilder.swift
+[1277/1400] Compiling SQLKit SQLDatabase.swift
+[1278/1400] Compiling SQLKit SQLDatabaseReportedVersion.swift
+[1279/1400] Compiling SQLKit SQLDialect.swift
+[1280/1400] Compiling SQLKit SQLDatabase+Deprecated.swift
+[1281/1400] Compiling SQLKit SQLError.swift
+[1282/1400] Compiling SQLKit SQLExpressions+Deprecated.swift
+[1283/1400] Compiling SQLKit SQLDropIndex.swift
+[1284/1400] Compiling SQLKit SQLDropTable.swift
+[1285/1400] Compiling SQLKit SQLDropTrigger.swift
+[1286/1400] Compiling SQLKit SQLInsert.swift
+[1287/1400] Compiling SQLKit SQLSelect.swift
+[1288/1400] Compiling SQLKit SQLUnion.swift
+[1289/1400] Compiling SQLKit SQLUpdate.swift
+[1290/1400] Compiling SQLKit SQLExpression.swift
+[1293/1400] Compiling SQLKit SQLBinaryExpression.swift
+[1294/1400] Compiling SQLKit SQLBinaryOperator.swift
+[1295/1400] Compiling SQLKit SQLBind.swift
+[1296/1400] Emitting module SQLKit
+[1345/1400] Compiling NIOPosix ThreadWindows.swift
+[1346/1400] Compiling NIOPosix UnsafeTransfer.swift
+[1347/1400] Compiling NIOPosix Utilities.swift
+[1348/1400] Compiling NIOPosix VsockAddress.swift
+[1349/1400] Compiling NIOPosix VsockChannelEvents.swift
+[1350/1400] Compiling NIOPosix resource_bundle_accessor.swift
+[1351/1400] Compiling SQLKit SQLFunction.swift
+[1352/1400] Compiling SQLKit SQLGroupExpression.swift
+[1353/1400] Compiling SQLKit SQLIdentifier.swift
+[1354/1400] Compiling SQLKit SQLList.swift
+[1355/1400] Compiling SQLKit SQLLiteral.swift
+[1356/1400] Compiling SQLKit SQLRaw.swift
+[1357/1400] Compiling SQLKit SQLCodingUtilities.swift
+[1358/1400] Compiling SQLKit SQLQueryEncoder.swift
+[1359/1400] Compiling SQLKit SQLRow.swift
+[1360/1400] Compiling SQLKit SQLRowDecoder.swift
+[1361/1400] Compiling SQLKit SomeCodingKey.swift
+[1362/1400] Compiling SQLKit StringHandling.swift
+[1363/1461] Compiling NIO Exports.swift
+[1364/1461] Emitting module NIO
+[1365/1461] Compiling _NIOFileSystem BufferedWriter.swift
+[1366/1461] Compiling _NIOFileSystem ByteBuffer+FileSystem.swift
+[1367/1461] Compiling _NIOFileSystem ByteCount.swift
+[1368/1463] Compiling _NIOFileSystem FileSystemError+Syscall.swift
+[1369/1463] Compiling _NIOFileSystem Convenience.swift
+[1370/1463] Compiling _NIOFileSystem DirectoryEntries.swift
+[1371/1463] Compiling _NIOFileSystem DirectoryEntry.swift
+[1372/1463] Compiling _NIOFileSystem Exports.swift
+[1373/1463] Compiling _NIOFileSystem FileChunks.swift
+[1374/1463] Compiling _NIOFileSystem Array+FileSystem.swift
+[1375/1463] Compiling _NIOFileSystem ArraySlice+FileSystem.swift
+[1376/1463] Compiling _NIOFileSystem BufferedReader.swift
+[1377/1463] Emitting module AsyncKit
+[1378/1528] Compiling FluentKit TimestampFormat.swift
+[1379/1528] Compiling FluentKit QueryBuilder+Aggregate.swift
+[1380/1528] Compiling FluentKit QueryBuilder+EagerLoad.swift
+[1381/1528] Compiling FluentKit QueryBuilder+Filter.swift
+[1382/1528] Compiling _NIOFileSystem BufferedOrAnyStream.swift
+[1383/1584] Compiling FluentKit Parent.swift
+[1384/1584] Compiling FluentKit Property.swift
+[1385/1584] Compiling FluentKit Relation.swift
+[1386/1585] Compiling FluentKit Siblings.swift
+[1387/1585] Compiling FluentKit Timestamp.swift
+[1388/1585] Emitting module _NIOFileSystem
+[1389/1594] Compiling FluentKit AsyncMigration.swift
+[1390/1594] Compiling FluentKit AsyncModelMiddleware.swift
+[1391/1594] Compiling FluentKit Children+Concurrency.swift
+[1392/1594] Compiling FluentKit Database+Concurrency.swift
+[1393/1594] Compiling FluentKit EnumBuilder+Concurrency.swift
+[1394/1594] Compiling FluentKit Model+Concurrency.swift
+[1395/1594] Compiling FluentKit ModelResponder+Concurrency.swift
+[1396/1594] Compiling FluentKit OptionalChild+Concurrency.swift
+[1397/1594] Compiling FluentKit OptionalParent+Concurrency.swift
+[1398/1594] Compiling FluentKit Parent+Concurrency.swift
+[1399/1594] Compiling FluentKit QueryBuilder+Concurrency.swift
+[1400/1594] Compiling FluentKit Relation+Concurrency.swift
+[1401/1594] Compiling FluentKit SchemaBuilder+Concurrency.swift
+[1402/1594] Compiling FluentKit OptionalChild.swift
+[1403/1594] Compiling FluentKit OptionalField.swift
+[1404/1594] Compiling FluentKit OptionalParent.swift
+[1405/1594] Compiling FluentKit Databases.swift
+[1406/1594] Compiling FluentKit KeyPrefixingStrategy.swift
+[1407/1594] Compiling FluentKit TransactionControlDatabase.swift
+[1408/1594] Compiling FluentKit DatabaseEnum.swift
+[1409/1594] Compiling FluentKit EnumBuilder.swift
+[1410/1594] Compiling FluentKit Database+Logging.swift
+[1411/1594] Compiling FluentKit Database.swift
+[1412/1594] Compiling FluentKit DatabaseID.swift
+[1413/1594] Compiling FluentKit DatabaseInput.swift
+[1414/1594] Compiling FluentKit DatabaseOutput.swift
+[1424/1594] Compiling NIOTLS ProtocolNegotiationHandlerStateMachine.swift
+[1425/1594] Compiling NIOTLS ApplicationProtocolNegotiationHandler.swift
+[1426/1594] Compiling NIOTLS SNIHandler.swift
+[1427/1594] Compiling NIOTLS TLSEvents.swift
+[1428/1594] Emitting module NIOTLS
+[1429/1594] Compiling NIOTLS NIOTypedApplicationProtocolNegotiationHandler.swift
+[1432/1594] Compiling NIOSOCKS ClientStateMachine.swift
+[1433/1594] Compiling NIOSOCKS SOCKSResponse.swift
+[1440/1595] Emitting module NIOSOCKS
+[1441/1595] Compiling NIOSOCKS SelectedAuthenticationMethod.swift
+[1444/1625] Compiling NIOSSL SSLContext.swift
+[1445/1625] Compiling NIOSSL AndroidCABundle.swift
+[1446/1627] Compiling NIOFoundationCompat WaitSpinningRunLoop.swift
+[1447/1627] Compiling NIOFoundationCompat ByteBuffer-foundation.swift
+[1448/1627] Emitting module NIOFoundationCompat
+[1449/1627] Compiling NIOFoundationCompat JSONSerialization+ByteBuffer.swift
+[1450/1627] Compiling NIOFoundationCompat Codable+ByteBuffer.swift
+[1451/1627] Compiling NIOSSL SSLCertificateName.swift
+[1452/1627] Compiling NIOSSL SSLConnection.swift
+[1453/1627] Compiling NIOSSL SecurityFrameworkCertificateVerification.swift
+[1454/1627] Compiling NIOSSL String+unsafeUninitializedCapacity.swift
+[1455/1627] Compiling NIOSSL SafeCompare.swift
+[1456/1627] Compiling NIOSSL Zeroization.swift
+[1457/1627] Compiling NIOSSL SSLPublicKey.swift
+[1458/1627] Emitting module NIOHTTP1
+[1459/1627] Compiling NIOSSL NIOSSLSecureBytes.swift
+[1460/1627] Compiling NIOSSL RNG.swift
+[1461/1627] Compiling NIOSSL SubjectAlternativeName.swift
+[1462/1627] Compiling NIOSSL SSLCertificateExtensions.swift
+[1463/1627] Compiling NIOSSL ByteBufferBIO.swift
+[1464/1627] Compiling NIOSSL CustomPrivateKey.swift
+[1465/1659] Compiling _NIOFileSystem NIOFilePath.swift
+[1466/1659] Compiling _NIOFileSystem NIOFileSystemSendableMetatype.swift
+[1467/1659] Compiling _NIOFileSystem OpenOptions.swift
+[1468/1659] Compiling _NIOFileSystem String+FileSystem.swift
+[1469/1659] Compiling _NIOFileSystem resource_bundle_accessor.swift
+[1470/1662] Compiling NIOSOCKS ServerStateMachine.swift
+[1471/1662] Emitting module FluentKit
+[1472/1674] Compiling NIOTransportServices NIOTSDatagramListenerBootstrap.swift
+[1473/1674] Compiling NIOTransportServices NIOTSDatagramListenerChannel.swift
+[1477/1674] Compiling FluentKit Model.swift
+[1478/1674] Compiling FluentKit ModelAlias.swift
+[1479/1674] Compiling FluentKit Schema.swift
+[1480/1674] Compiling FluentKit FieldOperators.swift
+[1481/1674] Compiling FluentKit Operators.swift
+[1482/1674] Compiling FluentKit ValueOperators+Array.swift
+[1483/1674] Compiling FluentKit ValueOperators+String.swift
+[1484/1674] Compiling FluentKit ValueOperators.swift
+[1485/1674] Compiling FluentKit Boolean.swift
+[1486/1674] Compiling FluentKit OptionalEnumProperty.swift
+[1487/1674] Compiling FluentKit Exports.swift
+[1488/1674] Compiling FluentKit FluentError.swift
+[1489/1674] Compiling FluentKit ModelMiddleware.swift
+[1490/1674] Compiling FluentKit ModelResponder.swift
+[1491/1674] Compiling FluentKit Migration.swift
+[1492/1674] Compiling FluentKit MigrationLog.swift
+[1493/1674] Compiling FluentKit Migrations.swift
+[1494/1674] Compiling FluentKit Migrator.swift
+[1495/1674] Compiling FluentKit AnyModel.swift
+[1496/1674] Compiling FluentKit EagerLoad.swift
+[1497/1674] Compiling FluentKit Fields+Codable.swift
+[1498/1674] Compiling NIOTransportServices NIOTSEventLoopGroup.swift
+[1499/1674] Compiling NIOTransportServices NIOTSListenerBootstrap.swift
+[1500/1674] Compiling NIOTransportServices NIOTSListenerChannel.swift
+[1501/1674] Compiling NIOTransportServices StateManagedChannel.swift
+[1502/1674] Compiling NIOTransportServices StateManagedListenerChannel.swift
+[1503/1674] Compiling NIOTransportServices StateManagedNWConnectionChannel.swift
+[1504/1674] Compiling NIOTransportServices AcceptHandler.swift
+[1505/1674] Compiling NIOTransportServices NIOTSDatagramConnectionBootstrap.swift
+[1506/1674] Compiling NIOTransportServices NIOTSDatagramConnectionChannel.swift
+[1507/1674] Compiling NIOTransportServices NIOTSBootstraps.swift
+[1508/1674] Compiling NIOTransportServices NIOTSChannelOptions.swift
+[1509/1674] Compiling NIOTransportServices NIOTSConnectionBootstrap.swift
+[1510/1674] Compiling NIOTransportServices NIOTSConnectionChannel.swift
+[1511/1674] Compiling FluentKit QueryBuilder+Group.swift
+[1512/1674] Compiling FluentKit QueryBuilder+Join+DirectRelations.swift
+[1513/1674] Compiling FluentKit QueryBuilder+Join.swift
+[1514/1674] Compiling FluentKit QueryBuilder+Paginate.swift
+[1515/1674] Compiling FluentKit QueryBuilder+Range.swift
+[1516/1674] Compiling FluentKit QueryBuilder+Set.swift
+[1517/1674] Compiling FluentKit QueryBuilder+Sort.swift
+[1518/1674] Compiling FluentKit QueryBuilder.swift
+[1519/1674] Compiling FluentKit DatabaseQuery+Action.swift
+[1520/1674] Compiling FluentKit DatabaseQuery+Aggregate.swift
+[1521/1674] Compiling FluentKit DatabaseQuery+Field.swift
+[1522/1674] Compiling FluentKit DatabaseQuery+Filter.swift
+[1523/1674] Compiling NIOSSL SSLErrors.swift
+[1524/1674] Compiling NIOSSL SSLInit.swift
+[1525/1674] Compiling NIOSSL SSLPKCS12Bundle.swift
+[1526/1674] Compiling NIOSSL SSLPrivateKey.swift
+[1536/1680] Compiling NIOTransportServices NIOTSErrors.swift
+[1537/1680] Compiling NIOTransportServices NIOTSEventLoop.swift
+[1540/1680] Compiling NIOTransportServices NIOFilterEmptyWritesHandler.swift
+[1541/1680] Compiling NIOTransportServices NIOTSNetworkEvents.swift
+[1542/1680] Compiling NIOTransportServices NIOTSSingletons.swift
+[1543/1680] Compiling NIOTransportServices SocketAddress+NWEndpoint.swift
+[1544/1680] Compiling NIOSSL ObjectIdentifier.swift
+[1545/1680] Compiling NIOSSL PosixPort.swift
+[1546/1680] Compiling NIOSSL SSLCallbacks.swift
+[1547/1680] Compiling NIOSSL SSLCertificate.swift
+[1548/1680] Compiling FluentKit BooleanPropertyFormat.swift
+[1549/1680] Compiling FluentKit Children.swift
+[1550/1680] Compiling FluentKit CompositeChildren.swift
+[1551/1680] Compiling FluentKit CompositeID.swift
+[1552/1680] Compiling FluentKit CompositeOptionalChild.swift
+[1553/1680] Compiling FluentKit CompositeOptionalParent.swift
+[1554/1680] Compiling FluentKit CompositeParent.swift
+[1555/1680] Compiling FluentKit Field.swift
+[1556/1680] Compiling FluentKit FieldKey.swift
+[1557/1680] Compiling FluentKit Group.swift
+[1558/1680] Compiling FluentKit ID.swift
+[1559/1680] Compiling FluentKit OptionalBoolean.swift
+[1560/1680] Compiling SQLiteNIO SQLiteError.swift
+[1561/1680] Compiling SQLiteNIO SQLiteDatabase.swift
+[1562/1680] Compiling SQLiteNIO SQLiteDataType.swift
+[1563/1680] Compiling SQLiteNIO SQLiteRow.swift
+[1566/1681] Emitting module SQLiteNIO
+[1567/1681] Compiling SQLiteNIO SQLiteDataConvertible.swift
+[1570/1681] Compiling _NIOFileSystemFoundationCompat Date+FileInfo.swift
+[1571/1681] Emitting module _NIOFileSystemFoundationCompat
+[1572/1681] Compiling _NIOFileSystemFoundationCompat Data+FileSystem.swift
+[1573/1681] Compiling NIOFileSystem Exports.swift
+[1574/1681] Emitting module NIOFileSystem
+[1575/1681] Emitting module SotoSignerV4
+[1576/1698] Compiling SotoSignerV4 signer.swift
+[1577/1698] Compiling SotoSignerV4 credentials.swift
+[1578/1698] Compiling SotoSignerV4 exports.swift
+[1598/1713] Compiling NIOHPACK HeaderTables.swift
+[1603/1713] Compiling NIOHPACK DynamicHeaderTable.swift
+[1604/1713] Compiling NIOHPACK HPACKDecoder.swift
+[1605/1713] Compiling NIOHPACK HPACKEncoder.swift
+[1606/1713] Compiling NIOHPACK HPACKErrors.swift
+[1607/1713] Compiling NIOHPACK HPACKHeader.swift
+[1614/1715] Emitting module NIOTransportServices
+[1639/1719] Emitting module APNSCore
+[1644/1719] Compiling NIOTransportServices TCPOptions+SocketChannelOption.swift
+[1645/1719] Compiling NIOTransportServices UDPOptions+SocketChannelOption.swift
+[1660/1719] Emitting module NIOSSL
+[1666/1719] Compiling NIOHTTPCompression HTTPResponseDecompressor.swift
+[1667/1719] Compiling NIOHPACK IndexedHeaderTable.swift
+[1670/1719] Compiling NIOHPACK IntegerCoding.swift
+[1671/1720] Compiling NIOWebSocket WebSocketOpcode.swift
+[1672/1720] Compiling NIOWebSocket WebSocketFrameEncoder.swift
+[1673/1721] Compiling NIOHPACK HuffmanTables.swift
+[1674/1721] Compiling SQLiteNIO SQLiteStatement.swift
+[1675/1721] Compiling NIOHTTPCompression HTTPCompression.swift
+[1676/1721] Compiling NIOHTTPCompression HTTPRequestDecompressor.swift
+[1677/1721] Compiling NIOHTTPCompression HTTPDecompression.swift
+[1678/1721] Compiling NIOHTTPCompression HTTPRequestCompressor.swift
+[1679/1721] Compiling NIOHTTPCompression HTTPResponseCompressor.swift
+[1680/1721] Compiling NIOWebSocket WebSocketFrame.swift
+[1681/1721] Emitting module NIOWebSocket
+[1682/1721] Compiling NIOWebSocket WebSocketErrorCodes.swift
+[1685/1721] Compiling NIOWebSocket WebSocketFrameDecoder.swift
+[1690/1721] Compiling NIOHPACK HuffmanCoding.swift
+[1691/1721] Emitting module NIOHTTPCompression
+[1692/1721] Emitting module NIOHPACK
+[1697/1766] Compiling FluentKit DatabaseQuery+Join.swift
+[1698/1766] Compiling FluentKit DatabaseQuery+Range.swift
+[1699/1766] Compiling FluentKit DatabaseQuery+Sort.swift
+[1700/1766] Compiling FluentKit DatabaseQuery+Value.swift
+[1701/1766] Compiling FluentKit DatabaseQuery.swift
+[1702/1766] Compiling FluentKit QueryHistory.swift
+[1703/1766] Compiling FluentKit DatabaseSchema.swift
+[1704/1766] Compiling FluentKit SchemaBuilder.swift
+[1705/1766] Compiling FluentKit OptionalType.swift
+[1706/1766] Compiling FluentKit RandomGeneratable.swift
+[1707/1766] Compiling FluentKit SomeCodingKey.swift
+[1708/1766] Compiling FluentKit UnsafeMutableTransferBox.swift
+[1709/1766] Compiling NIOSSL TLSConfiguration.swift
+[1710/1766] Compiling NIOSSL UniversalBootstrapSupport.swift
+[1711/1766] Compiling NIOSSL UnsafeKeyAndChainTarget.swift
+[1712/1766] Compiling NIOSSL resource_bundle_accessor.swift
+[1713/1766] Compiling APNSCore Logging.swift
+[1714/1766] Compiling APNSCore P256.Signing.PrivateKey+PrivateFilePath.swift
+[1715/1766] Compiling APNSCore APNSClient+VoIP.swift
+[1716/1766] Compiling APNSCore APNSVoIPNotification.swift
+[1717/1777] Compiling NIOHPACK StaticHeaderTable.swift
+[1718/1777] Compiling NIOWebSocket WebSocketProtocolErrorHandler.swift
+[1719/1837] Compiling SQLiteKit Exports.swift
+[1720/1838] Emitting module SQLiteKit
+[1721/1838] Compiling SQLiteKit SQLiteDialect.swift
+[1722/1838] Emitting module NIOExtras
+[1723/1838] Compiling NIOHTTP2 ConnectionStateMachine.swift
+[1724/1838] Compiling NIOHTTP2 ConnectionStreamsState.swift
+[1725/1838] Compiling NIOHTTP2 MayReceiveFrames.swift
+[1726/1840] Compiling NIOHTTP2 HTTP2ConnectionStateChange.swift
+[1727/1840] Compiling NIOHTTP2 HTTP2Error.swift
+[1728/1840] Compiling NIOHTTP2 ReceivingWindowUpdateState.swift
+[1729/1840] Compiling NIOHTTP2 HTTP2ChannelHandler+InboundStreamMultiplexer.swift
+[1730/1840] Compiling NIOHTTP2 HTTP2ChannelHandler+InlineStreamMultiplexer.swift
+[1731/1840] Compiling NIOHTTP2 HTTP2ErrorCode.swift
+[1732/1840] Compiling NIOHTTP2 HTTP2FlowControlWindow.swift
+[1733/1840] Compiling NIOHTTP2 ReceivingDataState.swift
+[1734/1840] Compiling NIOHTTP2 ReceivingGoAwayState.swift
+[1735/1840] Compiling NIOHTTP2 ReceivingHeadersState.swift
+[1736/1840] Compiling NIOHTTP2 ReceivingPushPromiseState.swift
+[1737/1840] Compiling NIOHTTP2 ReceivingRstStreamState.swift
+[1738/1840] Compiling NIOHTTP2 HTTP2ChannelHandler.swift
+[1739/1840] Compiling NIOHTTP2 HTTP2CommonInboundStreamMultiplexer.swift
+[1740/1840] Compiling SQLiteKit SQLiteConnection+SQLKit.swift
+[1741/1840] Compiling SQLiteKit SQLiteConnectionSource.swift
+[1742/1840] Compiling SQLiteKit SQLiteConfiguration.swift
+[1743/1840] Compiling SQLiteKit SQLiteDataDecoder.swift
+[1744/1840] Compiling SQLiteKit SQLiteDataEncoder.swift
+[1745/1840] Emitting module MultipartKit
+[1750/1842] Compiling NIOExtras RequestResponseWithIDHandler.swift
+[1768/1842] Compiling FluentSQL SQLList+Deprecated.swift
+[1769/1842] Emitting module FluentSQL
+[1770/1842] Compiling FluentSQL SQLJSONColumnPath+Deprecated.swift
+[1771/1842] Compiling FluentSQL SQLQualifiedTable+Deprecated.swift
+[1772/1842] Compiling FluentSQL SQLQueryConverter.swift
+[1775/1843] Compiling SQLiteKit SQLiteRow+SQLRow.swift
+[1777/1843] Compiling MultipartKit MultipartSerializer.swift
+[1787/1859] Compiling FluentSQL SQLSchemaConverter.swift
+[1788/1859] Compiling NIOHTTP2 MaySendFrames.swift
+[1789/1859] Compiling NIOHTTP2 SendingDataState.swift
+[1790/1859] Compiling NIOHTTP2 SendingGoawayState.swift
+[1791/1859] Compiling NIOHTTP2 SendingHeadersState.swift
+[1792/1859] Compiling NIOHTTP2 SendingPushPromiseState.swift
+[1793/1859] Compiling NIOHTTP2 SendingRstStreamState.swift
+[1794/1859] Compiling NIOHTTP2 SendingWindowUpdateState.swift
+[1795/1859] Compiling NIOHTTP2 HTTP2SettingsState.swift
+[1796/1859] Compiling NIOHTTP2 HasExtendedConnectSettings.swift
+[1797/1859] Compiling NIOHTTP2 HTTP2StreamChannel.swift
+[1798/1859] Compiling NIOHTTP2 HTTP2StreamDelegate.swift
+[1799/1859] Compiling NIOHTTP2 HTTP2StreamID.swift
+[1800/1859] Compiling NIOHTTP2 HTTP2StreamMultiplexer.swift
+[1801/1859] Compiling NIOHTTP2 HTTP2ToHTTP1Codec.swift
+[1802/1859] Compiling NIOHTTP2 HTTP2UserEvents.swift
+[1803/1859] Compiling NIOHTTP2 InboundEventBuffer.swift
+[1804/1859] Compiling NIOHTTP2 InboundWindowManager.swift
+[1805/1859] Compiling NIOHTTP2 HasFlowControlWindows.swift
+[1806/1859] Compiling NIOHTTP2 HasLocalSettings.swift
+[1807/1859] Compiling NIOHTTP2 HasRemoteSettings.swift
+[1808/1859] Compiling NIOHTTP2 LocallyQuiescingState.swift
+[1809/1859] Compiling NIOHTTP2 QuiescingState.swift
+[1810/1859] Compiling NIOHTTP2 RemotelyQuiescingState.swift
+[1811/1859] Compiling NIOHTTP2 SendAndReceiveGoawayState.swift
+[1812/1859] Compiling NIOHTTP2 StateMachineResult.swift
+[1813/1859] Compiling NIOHTTP2 ContentLengthVerifier.swift
+[1814/1859] Compiling NIOHTTP2 DOSHeuristics.swift
+[1815/1859] Compiling NIOHTTP2 Error+Any.swift
+[1816/1859] Compiling NIOHTTP2 ConcurrentStreamBuffer.swift
+[1817/1859] Compiling NIOHTTP2 ControlFrameBuffer.swift
+[1818/1859] Compiling NIOHTTP2 OutboundFlowControlBuffer.swift
+[1819/1859] Compiling NIOHTTP2 OutboundFrameBuffer.swift
+[1820/1859] Compiling NIOHTTP2 GlitchesMonitor.swift
+[1821/1859] Compiling NIOHTTP2 HPACKHeaders+Validation.swift
+[1824/1859] Compiling MultipartKit Utilities.swift
+[1825/1859] Compiling NIOHTTP2 HTTP2PingData.swift
+[1826/1859] Compiling NIOHTTP2 HTTP2PipelineHelpers.swift
+[1827/1859] Compiling NIOHTTP2 HTTP2Settings.swift
+[1828/1859] Compiling NIOHTTP2 HTTP2Stream.swift
+[1829/1859] Compiling NIOHTTP2 HTTP2StreamChannel+OutboundStreamMultiplexer.swift
+[1830/1859] Emitting module NIOHTTP2
+[1841/1867] Compiling FluentSQLiteDriver SQLiteRow+Database.swift
+[1842/1867] Compiling FluentSQLiteDriver SQLiteError+Database.swift
+[1843/1867] Compiling FluentSQLiteDriver SQLiteConverterDelegate.swift
+[1844/1867] Compiling FluentSQLiteDriver FluentSQLiteConfiguration.swift
+[1845/1867] Compiling FluentSQLiteDriver FluentSQLiteDriver.swift
+[1846/1867] Compiling FluentSQLiteDriver FluentSQLiteDatabase.swift
+[1847/1867] Compiling FluentSQLiteDriver Exports.swift
+[1848/1867] Emitting module FluentSQLiteDriver
+[1849/1867] Compiling NIOHTTP2 MultiplexerAbstractChannel.swift
+[1850/1867] Compiling NIOHTTP2 NIOHTTP2FrameDelegate.swift
+[1851/1867] Compiling NIOHTTP2 StreamChannelFlowController.swift
+[1852/1867] Compiling NIOHTTP2 StreamChannelList.swift
+[1853/1867] Compiling NIOHTTP2 StreamMap.swift
+[1854/1867] Compiling NIOHTTP2 StreamStateMachine.swift
+[1855/1867] Compiling NIOHTTP2 UnsafeTransfer.swift
+[1856/1867] Compiling NIOHTTP2 WatermarkedFlowController.swift
+[1857/1867] Compiling WebSocketKit WebSocket+Connect.swift
+[1858/1867] Compiling WebSocketKit WebSocketClient.swift
+[1859/1867] Compiling WebSocketKit WebSocket.swift
+[1860/1867] Compiling WebSocketKit WebSocketHandler.swift
+[1861/1867] Compiling WebSocketKit HTTPUpgradeRequestHandler.swift
+[1862/1867] Compiling WebSocketKit Exports.swift
+[1863/1867] Emitting module WebSocketKit
+[1864/1867] Compiling WebSocketKit WebSocket+Concurrency.swift
+[1865/1927] Emitting module AsyncHTTPClient
+[1866/1935] Compiling AsyncHTTPClient SOCKSEventsHandler.swift
+[1867/1935] Compiling AsyncHTTPClient TLSEventsHandler.swift
+[1868/1935] Compiling AsyncHTTPClient HTTP1ClientChannelHandler.swift
+[1869/1935] Compiling AsyncHTTPClient HTTP1Connection.swift
+[1870/1935] Compiling AsyncHTTPClient HTTP1ConnectionStateMachine.swift
+[1871/1935] Compiling AsyncHTTPClient HTTP2ClientRequestHandler.swift
+[1872/1935] Compiling AsyncHTTPClient HTTP2Connection.swift
+[1873/1935] Compiling AsyncHTTPClient HTTP2IdleHandler.swift
+[1874/1935] Compiling AsyncHTTPClient HTTPConnectionEvent.swift
+[1875/1935] Compiling AsyncHTTPClient SingleIteratorPrecondition.swift
+[1876/1935] Compiling AsyncHTTPClient Transaction+StateMachine.swift
+[1877/1935] Compiling AsyncHTTPClient Transaction.swift
+[1878/1935] Compiling AsyncHTTPClient Base64.swift
+[1879/1935] Compiling AsyncHTTPClient BasicAuth.swift
+[1880/1935] Compiling AsyncHTTPClient BestEffortHashableTLSConfiguration.swift
+[1881/1935] Compiling AsyncHTTPClient Configuration+BrowserLike.swift
+[1882/1935] Compiling AsyncHTTPClient ConnectionPool.swift
+[1883/1935] Compiling AsyncHTTPClient HTTP1ProxyConnectHandler.swift
+[1884/1935] Compiling AsyncHTTPClient RequestOptions.swift
+[1885/1935] Compiling AsyncHTTPClient HTTPConnectionPool+Backoff.swift
+[1886/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP1Connections.swift
+[1887/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP1StateMachine.swift
+[1888/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP2Connections.swift
+[1889/1935] Compiling AsyncHTTPClient HTTPConnectionPool+HTTP2StateMachine.swift
+[1890/1935] Compiling AsyncHTTPClient HTTPConnectionPool+RequestQueue.swift
+[1891/1935] Compiling AsyncHTTPClient HTTPConnectionPool+StateMachine.swift
+[1892/1935] Compiling AsyncHTTPClient HTTPHandler.swift
+[1893/1935] Compiling AsyncHTTPClient LRUCache.swift
+[1894/1935] Compiling AsyncHTTPClient NIOLoopBound+Execute.swift
+[1895/1935] Compiling AsyncHTTPClient NWErrorHandler.swift
+[1896/1935] Compiling AsyncHTTPClient NWWaitingHandler.swift
+[1897/1935] Compiling AsyncHTTPClient TLSConfiguration.swift
+[1898/1935] Compiling AsyncHTTPClient RedirectState.swift
+[1899/1935] Compiling AsyncHTTPClient RequestBag+StateMachine.swift
+[1900/1935] Compiling AsyncHTTPClient AnyAsyncSequence.swift
+[1901/1935] Compiling AsyncHTTPClient AnyAsyncSequenceProucerDelete.swift
+[1902/1935] Compiling AsyncHTTPClient AsyncLazySequence.swift
+[1903/1935] Compiling AsyncHTTPClient HTTPClient+execute.swift
+[1904/1935] Compiling AsyncHTTPClient HTTPClient+shutdown.swift
+[1905/1935] Compiling AsyncHTTPClient HTTPClientRequest+Prepared.swift
+[1906/1935] Compiling AsyncHTTPClient HTTPClientRequest+auth.swift
+[1907/1935] Compiling AsyncHTTPClient HTTPClientRequest.swift
+[1908/1935] Compiling AsyncHTTPClient HTTPClientResponse.swift
+[1909/1935] Compiling AsyncHTTPClient ConnectionTarget.swift
+[1910/1935] Compiling AsyncHTTPClient DeconstructedURL.swift
+[1911/1935] Compiling AsyncHTTPClient FileDownloadDelegate.swift
+[1912/1935] Compiling AsyncHTTPClient FoundationExtensions.swift
+[1913/1935] Compiling AsyncHTTPClient HTTPClient+HTTPCookie.swift
+[1914/1935] Compiling AsyncHTTPClient HTTPClient+Proxy.swift
+[1915/1935] Compiling AsyncHTTPClient HTTPClient+StructuredConcurrency.swift
+[1916/1935] Compiling AsyncHTTPClient HTTPClient.swift
+[1917/1935] Compiling AsyncHTTPClient HTTPConnectionPool+Factory.swift
+[1918/1935] Compiling AsyncHTTPClient HTTPConnectionPool+Manager.swift
+[1919/1935] Compiling AsyncHTTPClient HTTPConnectionPool.swift
+[1920/1935] Compiling AsyncHTTPClient HTTPExecutableRequest.swift
+[1921/1935] Compiling AsyncHTTPClient HTTPRequestStateMachine+Demand.swift
+[1922/1935] Compiling AsyncHTTPClient HTTPRequestStateMachine.swift
+[1923/1935] Compiling AsyncHTTPClient RequestBodyLength.swift
+[1924/1935] Compiling AsyncHTTPClient RequestFramingMetadata.swift
+[1925/1935] Compiling AsyncHTTPClient RequestBag.swift
+[1926/1935] Compiling AsyncHTTPClient RequestValidation.swift
+[1927/1935] Compiling AsyncHTTPClient SSLContextCache.swift
+[1928/1935] Compiling AsyncHTTPClient Scheme.swift
+[1929/1935] Compiling AsyncHTTPClient Singleton.swift
+[1930/1935] Compiling AsyncHTTPClient StringConvertibleInstances.swift
+[1931/1935] Compiling AsyncHTTPClient StructuredConcurrencyHelpers.swift
+[1932/1935] Compiling AsyncHTTPClient Utils.swift
+[1933/2173] Compiling APNS APNSJSONDecoder.swift
+[1934/2173] Compiling APNS APNSJSONEncoder.swift
+[1935/2173] Compiling APNS APNSConfiguration.swift
+[1936/2173] Compiling APNS APNSClient.swift
+[1937/2173] Emitting module APNS
+[1938/2173] Emitting module SotoCore
+[1939/2182] Compiling SotoCore CredentialProvider+async.swift
+[1940/2182] Compiling SotoCore CredentialProvider.swift
+[1941/2182] Compiling SotoCore CredentialProviderError.swift
+[1942/2182] Compiling SotoCore CredentialProviderSelector.swift
+[1943/2182] Compiling SotoCore DeferredCredentialProvider.swift
+[1944/2182] Compiling SotoCore ExpiringCredential.swift
+[1945/2182] Compiling SotoCore MetaDataCredentialProvider.swift
+[1946/2182] Compiling SotoCore NullCredentialProvider.swift
+[1947/2182] Compiling SotoCore RotatingCredentialProvider.swift
+[1948/2182] Compiling SotoCore AWSClient+EndpointDiscovery+async.swift
+[1949/2182] Compiling SotoCore AWSClient+EndpointDiscovery.swift
+[1950/2182] Compiling SotoCore AWSClient+Paginate+async.swift
+[1951/2182] Compiling SotoCore AWSClient+Paginate.swift
+[1952/2182] Compiling SotoCore AWSClient+async.swift
+[1953/2182] Compiling SotoCore AWSClient.swift
+[1954/2182] Compiling SotoCore AWSEndpointDiscovery.swift
+[1955/2182] Compiling SotoCore AWSService+async.swift
+[1956/2182] Compiling SotoCore AWSService.swift
+[1957/2182] Compiling SotoCore RuntimeSelectorCredentialProvider.swift
+[1958/2182] Compiling SotoCore STSAssumeRole.swift
+[1959/2182] Compiling SotoCore StaticCredential+CredentialProvider.swift
+[1960/2182] Compiling SotoCore StaticCredential+Environment.swift
+[1961/2182] Compiling SotoCore AWSMemberEncoding.swift
+[1962/2182] Compiling SotoCore AWSShape+Encoder.swift
+[1963/2182] Compiling SotoCore AWSShape.swift
+[1964/2182] Compiling SotoCore EndpointVariant.swift
+[1965/2182] Compiling SotoCore Environment.swift
+[1966/2182] Compiling SotoCore StreamWriter+write.swift
+[1967/2182] Compiling SotoCore AWSMiddleware.swift
+[1968/2182] Compiling SotoCore AWSRequest.swift
+[1969/2182] Compiling SotoCore AWSResponse+HAL.swift
+[1970/2182] Compiling SotoCore AWSResponse.swift
+[1971/2182] Compiling SotoCore Body.swift
+[1972/2182] Compiling SotoCore EditHeadersMiddleware.swift
+[1973/2182] Compiling SotoCore LoggingMiddleware.swift
+[1974/2182] Compiling SotoCore S3Middleware.swift
+[1975/2182] Compiling SotoCore Mirror.swift
+[1976/2182] Compiling SotoCore Region.swift
+[1977/2182] Compiling SotoCore ServiceProtocol.swift
+[1978/2182] Compiling SotoCore CodableProperties.swift
+[1979/2182] Compiling SotoCore CollectionCoders.swift
+[1980/2182] Compiling SotoCore DateCoders.swift
+[1981/2182] Compiling SotoCore EC2ArrayCoder.swift
+[1982/2182] Compiling SotoCore DictionaryDecoder.swift
+[1983/2182] Compiling SotoCore QueryEncoder.swift
+[1984/2182] Compiling SotoCore ClientErrors.swift
+[1985/2182] Compiling SotoCore Error.swift
+[1986/2182] Compiling SotoCore ServerErrors.swift
+[1987/2182] Compiling SotoCore Exports.swift
+[1988/2182] Compiling SotoCore AWSHTTPTypes.swift
+[1989/2182] Compiling SotoCore AsyncHTTPClient.swift
+[1990/2182] Compiling SotoCore ResponseDelegate.swift
+[1991/2182] Compiling SotoCore S3StreamReader.swift
+[1992/2182] Compiling SotoCore StreamReader.swift
+[1993/2182] Compiling SotoCore AWSServiceConfig.swift
+[1994/2182] Compiling SotoCore Base64Data.swift
+[1995/2182] Compiling SotoCore Payload+async.swift
+[1996/2182] Compiling SotoCore Payload.swift
+[1997/2182] Compiling SotoCore FixedSizeByteBufferAsyncSequence.swift
+[1998/2182] Compiling SotoCore Sequence+concurrentMap.swift
+[1999/2182] Compiling SotoCore ConfigFileCredentialProvider.swift
+[2000/2182] Compiling SotoCore ConfigFileLoader.swift
+[2001/2182] Compiling SotoCore Credential+IsEmpty.swift
+[2002/2182] Emitting module Vapor
+[2003/2206] Compiling SotoCore TreeHashMiddleware.swift
+[2004/2206] Compiling SotoCore RetryPolicy.swift
+[2005/2206] Compiling SotoCore Sendable.swift
+[2006/2206] Compiling SotoCore UnsafeTransfer.swift
+[2007/2206] Compiling SotoCore base64.swift
+[2008/2206] Compiling SotoCore crc32.swift
+[2009/2206] Compiling SotoCore AWSClient+Waiter+async.swift
+[2010/2206] Compiling SotoCore AWSClient+Waiter.swift
+[2011/2206] Compiling SotoCore Matcher.swift
+[2012/2206] Compiling Vapor Core.swift
+[2013/2206] Compiling Vapor Running.swift
+[2014/2206] Compiling Vapor CORSMiddleware+AllowOriginSetting.swift
+[2015/2206] Compiling Vapor CORSMiddleware+Configuration+exposedHeaders.swift
+[2016/2206] Compiling Vapor DotEnvFile+load.swift
+[2017/2206] Compiling Vapor Routes+caseInsenstive.swift
+[2018/2206] Compiling Vapor Validatable+validate.swift
+[2019/2206] Compiling Vapor Environment+Process.swift
+[2020/2206] Compiling Vapor Environment+Secret.swift
+[2021/2206] Compiling Vapor Environment.swift
+[2022/2206] Compiling Vapor Abort.swift
+[2023/2206] Compiling Vapor AbortError.swift
+[2024/2206] Compiling Vapor DebuggableError.swift
+[2025/2206] Compiling Vapor Demangler.swift
+[2026/2206] Compiling Vapor ErrorSource.swift
+[2027/2206] Compiling Vapor StackTrace.swift
+[2028/2206] Compiling Vapor Exports.swift
+[2029/2206] Compiling Vapor Application+HTTP.swift
+[2030/2206] Compiling Vapor BasicResponder.swift
+[2031/2206] Compiling Vapor BodyStream.swift
+[2032/2206] Compiling Vapor Application+HTTP+Client.swift
+[2033/2206] Compiling Vapor EventLoopHTTPClient.swift
+[2034/2206] Compiling Vapor EndpointCache.swift
+[2035/2206] Compiling Vapor HTTPMethod+String.swift
+[2036/2206] Compiling Vapor Request+Body.swift
+[2037/2206] Compiling Vapor Request+BodyStream.swift
+[2038/2206] Compiling Vapor Request.swift
+[2039/2206] Compiling Vapor Application+Responder.swift
+[2040/2206] Compiling Vapor DefaultResponder.swift
+[2041/2206] Compiling Vapor Response+Body.swift
+[2042/2206] Compiling Vapor Response.swift
+[2043/2206] Compiling Vapor ResponseCodable.swift
+[2044/2206] Compiling Vapor Application+Routes.swift
+[2045/2206] Compiling Vapor Parameters+Require.swift
+[2046/2206] Compiling Vapor Request+WebSocket.swift
+[2047/2206] Compiling Vapor Route.swift
+[2048/2206] Compiling Vapor RouteCollection.swift
+[2049/2206] Compiling Vapor Routes.swift
+[2050/2206] Compiling Vapor RoutesBuilder+Group.swift
+[2051/2206] Compiling Vapor RoutesBuilder+Method.swift
+[2052/2206] Compiling Vapor RoutesBuilder+Middleware.swift
+[2053/2206] Compiling Vapor RoutesBuilder+WebSocket.swift
+[2054/2206] Compiling Vapor RoutesBuilder.swift
+[2055/2206] Compiling Vapor OTP.swift
+[2056/2206] Compiling Vapor Application+Servers.swift
+[2057/2206] Compiling Vapor Server.swift
+[2058/2206] Compiling Vapor App+Service.swift
+[2059/2206] Compiling Vapor Req+Service.swift
+[2060/2206] Compiling Vapor HTTPServerResponseEncoder.swift
+[2061/2206] Compiling Vapor HTTPServerUpgradeHandler.swift
+[2062/2206] Compiling Vapor Logger+Report.swift
+[2063/2206] Compiling Vapor LoggingSystem+Environment.swift
+[2064/2206] Compiling Vapor Application+Middleware.swift
+[2065/2206] Compiling Vapor CORSMiddleware.swift
+[2066/2206] Compiling Vapor ErrorMiddleware.swift
+[2067/2206] Compiling Vapor FileMiddleware.swift
+[2068/2206] Compiling Vapor Middleware.swift
+[2069/2206] Compiling Vapor MiddlewareConfiguration.swift
+[2070/2206] Compiling Vapor ResponseCompressionMiddleware.swift
+[2071/2206] Compiling Vapor RouteLoggingMiddleware.swift
+[2072/2206] Compiling Vapor TracingMiddleware.swift
+[2073/2206] Compiling Vapor File+Multipart.swift
+[2074/2206] Compiling Vapor FormDataDecoder+Content.swift
+[2075/2206] Compiling Vapor FormDataEncoder+Content.swift
+[2076/2206] Compiling Vapor Application+Password.swift
+[2077/2206] Compiling Vapor Application+Passwords.swift
+[2078/2206] Compiling Vapor AsyncPasswordHasher.swift
+[2079/2206] Compiling Vapor BcryptHasher.swift
+[2080/2206] Compiling Vapor PasswordHasher.swift
+[2081/2206] Compiling Vapor PlaintextHasher.swift
+[2082/2206] Compiling Vapor Request+Password.swift
+[2083/2206] Compiling Vapor Redirect.swift
+[2084/2206] Compiling Vapor Application.swift
+[2085/2206] Compiling Vapor AuthenticationCache.swift
+[2086/2206] Compiling Vapor Authenticator.swift
+[2087/2206] Compiling Vapor BasicAuthorization.swift
+[2088/2206] Compiling Vapor BearerAuthorization.swift
+[2089/2206] Compiling Vapor GuardMiddleware.swift
+[2090/2206] Compiling Vapor RedirectMiddleware.swift
+[2091/2206] Compiling Vapor SessionAuthenticatable.swift
+[2092/2206] Compiling Vapor Bcrypt.swift
+[2093/2206] Compiling Vapor Application+Cache.swift
+[2094/2206] Compiling Vapor Cache.swift
+[2095/2206] Compiling Vapor CacheExpirationTime.swift
+[2096/2206] Compiling Vapor MemoryCache.swift
+[2097/2206] Compiling Vapor Request+Cache.swift
+[2098/2206] Compiling Vapor Application+Clients.swift
+[2099/2206] Compiling Vapor Client.swift
+[2100/2206] Compiling Vapor ClientRequest.swift
+[2101/2206] Compiling Vapor ClientResponse.swift
+[2102/2206] Compiling Vapor Request+Client.swift
+[2103/2206] Compiling Vapor BootCommand.swift
+[2104/2206] Compiling Vapor CommandContext+Application.swift
+[2105/2206] Compiling Vapor RoutesCommand.swift
+[2106/2206] Compiling Vapor ServeCommand.swift
+[2107/2206] Compiling Vapor AnyResponse+Concurrency.swift
+[2180/2234] Compiling Vapor Bytes+Hex.swift
+[2181/2234] Compiling Vapor Bytes+SecureCompare.swift
+[2182/2234] Compiling Vapor Collection+Safe.swift
+[2183/2234] Compiling Vapor DataProtocol+Copy.swift
+[2184/2234] Compiling Vapor DecoderUnwrapper.swift
+[2185/2234] Compiling Vapor DirectoryConfiguration.swift
+[2186/2234] Compiling Vapor DotEnv.swift
+[2187/2234] Compiling Vapor Extendable.swift
+[2188/2234] Compiling Vapor File.swift
+[2189/2234] Compiling Vapor FileIO.swift
+[2190/2234] Compiling Vapor LifecycleHandler.swift
+[2191/2234] Compiling Vapor OptionalType.swift
+[2192/2234] Compiling Vapor RFC1123.swift
+[2193/2234] Compiling Vapor SocketAddress+Hostname.swift
+[2194/2234] Compiling Vapor Storage.swift
+[2195/2234] Compiling Vapor String+IsIPAddress.swift
+[2196/2234] Compiling Vapor Thread.swift
+[2197/2234] Compiling Vapor URI.swift
+[2198/2234] Compiling Vapor RangeResult.swift
+[2199/2234] Compiling Vapor Validatable.swift
+[2200/2234] Compiling Vapor Validation.swift
+[2201/2234] Compiling Vapor ValidationKey.swift
+[2202/2234] Compiling Vapor Validations.swift
+[2203/2234] Compiling Vapor ValidationsError.swift
+[2204/2234] Compiling Vapor Validator.swift
+[2205/2234] Compiling Vapor ValidatorResult.swift
+[2206/2234] Compiling Vapor And.swift
+[2207/2234] Compiling Vapor Case.swift
+[2208/2234] Compiling Vapor CharacterSet.swift
+[2209/2234] Compiling Vapor Count.swift
+[2210/2234] Compiling Vapor Custom.swift
+[2211/2234] Compiling Vapor Email.swift
+[2212/2234] Compiling Vapor Empty.swift
+[2213/2234] Compiling Vapor In.swift
+[2214/2234] Compiling Vapor Nil.swift
+[2215/2234] Compiling Vapor NilIgnoring.swift
+[2216/2234] Compiling Vapor Not.swift
+[2217/2234] Compiling Vapor Or.swift
+[2218/2234] Compiling Vapor Pattern.swift
+[2219/2234] Compiling Vapor Range.swift
+[2220/2234] Compiling Vapor URL.swift
+[2221/2234] Compiling Vapor Valid.swift
+[2222/2234] Compiling Vapor Application+Views.swift
+[2223/2234] Compiling Vapor PlaintextRenderer.swift
+[2224/2234] Compiling Vapor Request+View.swift
+[2225/2234] Compiling Vapor View.swift
+[2226/2234] Compiling Vapor ViewRenderer.swift
+[2227/2234] Compiling Vapor _Deprecations.swift
+[2228/2254] Compiling SotoSESv2 SESv2_api+async.swift
+[2229/2254] Compiling SotoSESv2 SESv2_api.swift
+[2230/2254] Compiling SotoSESv2 SESv2_shapes.swift
+[2231/2254] Emitting module SotoSESv2
+[2232/2254] Compiling VaporAPNS Request+APNS.swift
+[2233/2254] Compiling VaporAPNS APNSContainerID.swift
+[2234/2254] Compiling VaporAPNS Application+APNS.swift
+[2235/2254] Emitting module VaporAPNS
+[2236/2254] Compiling VaporAPNS APNSContainers.swift
+[2237/2254] Compiling Fluent Fluent+Pagination.swift
+[2238/2254] Compiling Fluent Fluent+Sessions.swift
+[2239/2254] Compiling Fluent FluentProvider.swift
+[2240/2254] Compiling Fluent MigrateCommand.swift
+[2241/2254] Compiling Fluent Exports.swift
+[2242/2254] Compiling Fluent Fluent+Cache.swift
+[2243/2254] Compiling Fluent Pagination+Concurrency.swift
+[2244/2254] Compiling Fluent Sessions+Concurrency.swift
+[2245/2254] Compiling Fluent Fluent+History.swift
+[2246/2254] Compiling Fluent Fluent+Paginate.swift
+[2247/2254] Compiling Fluent FluentProvider+Concurrency.swift
+[2248/2254] Compiling Fluent ModelCredentialsAuthenticatable+Concurrency.swift
+[2249/2254] Emitting module Fluent
+[2250/2254] Compiling Fluent ModelAuthenticatable.swift
+[2251/2254] Compiling Fluent ModelCredentialsAuthenticatable.swift
+[2252/2256] Compiling Fluent ModelTokenAuthenticatable.swift
+[2253/2256] Compiling Fluent PageLimit.swift
+error: emit-module command failed with exit code 1 (use -v to see invocation)
+[2254/2309] Compiling App CreateSession.swift
+[2255/2309] Compiling App CreateTOTPSecret.swift
+[2256/2309] Compiling App CreateUser.swift
+[2257/2309] Compiling App IndexesAndFKs.swift
+[2258/2309] Compiling App Account.swift
+[2259/2309] Compiling App AuditEvent.swift
+[2260/2309] Compiling App Challenge.swift
+[2261/2309] Compiling App Device.swift
+[2262/2309] Compiling App CryptoBox.swift
+[2263/2309] Compiling App KeyDerivation.swift
+[2264/2309] Compiling App APNSSender.swift
+[2265/2309] Compiling App SilentChallengePush.swift
+[2266/2309] Compiling App DeviceCheck.swift
+[2267/2309] Compiling App Application+Email.swift
+[2268/2309] Compiling App EmailSender.swift
+[2269/2309] Compiling App AppConfig.swift
+[2270/2309] Compiling App configure.swift
+[2271/2309] Compiling App routes.swift
+[2272/2309] Compiling App SessionAuthMiddleware.swift
+[2273/2309] Compiling App ErrorPayloadMiddleware.swift
+[2274/2309] Compiling App RateLimitMiddleware.swift
+[2275/2309] Compiling App TokenBucket.swift
+[2276/2309] Compiling App RequestIDMiddleware.swift
+[2277/2309] Emitting module App
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2278/2316] Compiling App DeviceRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |              `- error: no exact matches in call to instance method 'filter'
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+[2279/2316] Compiling App EmailOTPRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |              `- error: no exact matches in call to instance method 'filter'
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+[2280/2316] Compiling App FluentChallengeRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |              `- error: no exact matches in call to instance method 'filter'
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+[2281/2316] Compiling App FluentDeviceRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |              `- error: no exact matches in call to instance method 'filter'
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+[2282/2316] Compiling App Repositories.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |              `- error: no exact matches in call to instance method 'filter'
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+[2283/2316] Compiling App SessionRepository.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |              `- error: no exact matches in call to instance method 'filter'
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+[2284/2316] Compiling App Transactions.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14: error: no exact matches in call to instance method 'filter'
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |              `- error: no exact matches in call to instance method 'filter'
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Session, Session>' for parameter #1 (got 'ModelValueFilter<Model>')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'ModelValueFilter<Model>')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21: error: cannot infer key path type from context; consider explicitly specifying a root type
+38 |             .filter(\Session.$token == token)
+39 |             // Be explicit about the Optional type for Swift 6 key-path inference.
+40 |             .filter(\.$revokedAt == (nil as Date?))
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+41 |             .filter(\.$expiresAt > now)
+42 |             .first()
+[2285/2316] Compiling App AddChallengeIdempotency.swift
+[2286/2316] Compiling App CreateAccount.swift
+[2287/2316] Compiling App CreateAuditEvent.swift
+[2288/2316] Compiling App CreateChallenge.swift
+[2289/2316] Compiling App CreateDevice.swift
+[2290/2316] Compiling App CreateEmailCode.swift
+[2291/2316] Compiling App CreateEmailOTP.swift
+[2292/2316] Compiling App CreatePushAttempt.swift
+[2293/2316] Compiling App EmailOTP.swift
+[2294/2316] Compiling App PushAttempt.swift
+[2295/2316] Compiling App Session.swift
+[2296/2316] Compiling App TOTPSecret.swift
+[2297/2316] Compiling App User.swift
+[2298/2316] Compiling App AccountRepository.swift
+[2299/2316] Compiling App ChallengeRepository.swift
+[2300/2316] Compiling App AccountRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 78 |         // 4) Create a new challenge (60s TTL)
+ 79 |         let nonce = Data(CryptoBox.randomNonce())
+ 80 |         var ch = Challenge(
+    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 81 |             userID: uid,
+ 82 |             deviceID: try device.requireID(),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2301/2316] Compiling App AdminRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 78 |         // 4) Create a new challenge (60s TTL)
+ 79 |         let nonce = Data(CryptoBox.randomNonce())
+ 80 |         var ch = Challenge(
+    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 81 |             userID: uid,
+ 82 |             deviceID: try device.requireID(),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2302/2316] Compiling App AuthRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 78 |         // 4) Create a new challenge (60s TTL)
+ 79 |         let nonce = Data(CryptoBox.randomNonce())
+ 80 |         var ch = Challenge(
+    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 81 |             userID: uid,
+ 82 |             deviceID: try device.requireID(),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2303/2316] Compiling App DeviceRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 78 |         // 4) Create a new challenge (60s TTL)
+ 79 |         let nonce = Data(CryptoBox.randomNonce())
+ 80 |         var ch = Challenge(
+    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 81 |             userID: uid,
+ 82 |             deviceID: try device.requireID(),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2304/2316] Compiling App EmailRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 78 |         // 4) Create a new challenge (60s TTL)
+ 79 |         let nonce = Data(CryptoBox.randomNonce())
+ 80 |         var ch = Challenge(
+    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 81 |             userID: uid,
+ 82 |             deviceID: try device.requireID(),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2305/2316] Compiling App HealthRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 78 |         // 4) Create a new challenge (60s TTL)
+ 79 |         let nonce = Data(CryptoBox.randomNonce())
+ 80 |         var ch = Challenge(
+    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 81 |             userID: uid,
+ 82 |             deviceID: try device.requireID(),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2306/2316] Compiling App TOTPRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 78 |         // 4) Create a new challenge (60s TTL)
+ 79 |         let nonce = Data(CryptoBox.randomNonce())
+ 80 |         var ch = Challenge(
+    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+ 81 |             userID: uid,
+ 82 |             deviceID: try device.requireID(),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10: error: invalid redeclaration of 'base32DecodedData()'
+169 | // RFC4648 Base32 (lenient: ignores spaces, hyphens, padding)
+170 | fileprivate extension String {
+171 |     func base32DecodedData() -> Data? {
+    |          `- error: invalid redeclaration of 'base32DecodedData()'
+172 |         let alphabet: [Character: UInt8] = {
+173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+[2307/2316] Compiling App SESEmailSenderSoto.swift
+[2308/2316] Compiling App IdempotencyService.swift
+[2309/2316] Compiling App PasswordHasher.swift
+[2310/2316] Compiling App Base32.swift
+[2311/2316] Compiling App Logger+Context.swift
+[2312/2316] Compiling App Result+Vapor.swift
+[2313/2316] Compiling App resource_bundle_accessor.swift

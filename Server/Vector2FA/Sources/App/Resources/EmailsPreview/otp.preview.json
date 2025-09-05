@@ -1,0 +1,14 @@
+{
+  "template": "otp.html",
+  "locale": "en",
+  "to": "demo.user@example.com",
+  "from": "no-reply@vector2fa.com",
+  "subject": "🔐 Your One-Time Passcode",
+  "variables": {
+    "username": "demo_user",
+    "code": "123456",
+    "expiresMinutes": 10,
+    "supportUrl": "https://vector2fa.com/support"
+  },
+  "notes": "Preview payload for OTP email. Safe for use in dev/staging. Replace variables dynamically at runtime."
+}

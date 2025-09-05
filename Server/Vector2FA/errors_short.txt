@@ -1,0 +1,125 @@
+error: emit-module command failed with exit code 1 (use -v to see invocation)
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:54:50
+   |                                                  `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:111:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:142:17
+    |                 `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:27:13
+   |             `- error: variable 'res' was never mutated; consider changing to 'let' constant
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:95:29
+    |                             `- error: cannot find 'APNSSender' in scope
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:95:29
+    |                             `- error: cannot find 'APNSSender' in scope
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:95:29
+    |                             `- error: cannot find 'APNSSender' in scope
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:95:29
+    |                             `- error: cannot find 'APNSSender' in scope
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:95:29
+    |                             `- error: cannot find 'APNSSender' in scope
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:95:29
+    |                             `- error: cannot find 'APNSSender' in scope
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:95:29
+    |                             `- error: cannot find 'APNSSender' in scope
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:14
+   |              `- error: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:21
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:14
+   |              `- error: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:21
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:14
+   |              `- error: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:21
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:14
+   |              `- error: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:21
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:14
+   |              `- error: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:21
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:14
+   |              `- error: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:21
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:14
+   |              `- error: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:39:21
+   |                     `- error: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:35:42
+   |                                          `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:35:42
+   |                                          `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:35:42
+   |                                          `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:35:42
+   |                                          `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:35:42
+   |                                          `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:35:42
+   |                                          `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:35:42
+   |                                          `- error: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used

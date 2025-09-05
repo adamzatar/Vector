@@ -1,0 +1,66 @@
+//
+//  APNSSender.swift
+//  Vector2FA
+//
+//  A tiny, robust wrapper around VaporAPNS for sending silent (background)
+//  pushes with retries, jittered backoff, and structured logging.
+//
+//  Usage:
+//    let outcome = await APNSSender().sendSilentChallenge(
+//        req: req,
+//        token: device.apnsToken,
+//        challengeID: ch.id!.uuidString
+//    )
+//
+//  Pair with `SilentChallengePush.swift`.
+//
+
+import Vapor
+#if canImport(VaporAPNS)
+import VaporAPNS
+#endif
+
+public enum APNSSendOutcome: Sendable {
+    case sent(apnsID: String?)
+    case failed(error: Error)
+}
+
+public struct APNSSender {
+    public init() {}
+
+    /// Sends a silent challenge push with retry/backoff.
+    public func sendSilentChallenge(
+        req: Request,
+        token: String,
+        challengeID: String,
+        maxAttempts: Int = 3
+    ) async -> APNSSendOutcome {
+        #if canImport(VaporAPNS)
+        let payload = SilentChallengePush(challengeID: challengeID)
+        var attempt = 0
+        var lastError: Error?
+
+        while attempt < maxAttempts {
+            attempt += 1
+            do {
+                try await req.apns.send(payload, to: token)
+                req.logger.info("APNS: sent silent push (challenge=\(challengeID), attempt=\(attempt))")
+                return .sent(apnsID: nil) // VaporAPNS high-level API doesn’t expose apns-id
+            } catch {
+                lastError = error
+                // simple exponential backoff with jitter
+                let base = UInt64(pow(2.0, Double(attempt))) * 50_000_000 // 50ms,100ms,200ms…
+                let jitter = UInt64(Int.random(in: 0...50_000_000))
+                let backoff = base + jitter
+                req.logger.warning("APNS: attempt \(attempt) failed: \(error.localizedDescription). backoff=\(Double(backoff)/1e9)s")
+                if attempt >= maxAttempts { break }
+                try? await Task.sleep(nanoseconds: backoff)
+            }
+        }
+        return .failed(error: lastError ?? Abort(.internalServerError))
+        #else
+        req.logger.info("APNS unavailable at build time; not sending.")
+        return .failed(error: Abort(.serviceUnavailable))
+        #endif
+    }
+}

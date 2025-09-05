@@ -1,0 +1,77 @@
+//  Tests/AppTests/HealthRoutesTests.swift
+//  Vector2FA
+//
+//  Scope
+//  -----
+//  Sanity checks for the public health surface:
+//    - GET /health       -> "ok" (text/plain)
+//    - GET /health/info  -> JSON payload with uptime + metadata
+//
+//  Approach
+//  --------
+//  - Use in-process XCTVapor app with no DB (health endpoints are DB-agnostic).
+//  - Reuse the same route aggregator as production to catch wiring regressions.
+//  - Keep assertions pragmatic and stable (don’t overfit exact strings beyond contract).
+//
+
+import XCTest
+import XCTVapor
+import Foundation
+
+@testable import App
+
+final class HealthRoutesTests: XCTestCase {
+
+    func test_health_root_ok() async throws {
+        let app = Application(.testing)
+        defer { app.shutdown() }
+
+        // Minimal middleware to mirror production response headers (optional)
+        app.middleware.use(RequestIDMiddleware())
+        app.middleware.use(ErrorPayloadMiddleware())
+
+        // Register only health routes (safe to register full routes as well)
+        try routes(app)
+
+        try app.test(.GET, "/health") { res in
+            XCTAssertEqual(res.status, .ok)
+            XCTAssertEqual(res.headers.contentType, .plainText)
+            // The handler returns "ok"
+            XCTAssertEqual(res.body.string, "ok")
+        }
+    }
+
+    func test_health_info_json() async throws {
+        let app = Application(.testing)
+        defer { app.shutdown() }
+
+        app.middleware.use(RequestIDMiddleware())
+        app.middleware.use(ErrorPayloadMiddleware())
+
+        try routes(app)
+
+        struct InfoPayload: Decodable {
+            let status: String
+            let environment: String
+            let nowISO8601: String
+            let startedAtISO8601: String
+            let uptimeSeconds: Int
+            let version: String?
+            let commit: String?
+            let build: String?
+        }
+
+        try app.test(.GET, "/health/info") { res in
+            XCTAssertEqual(res.status, .ok)
+            XCTAssertEqual(res.headers.contentType, .json)
+
+            let payload = try res.content.decode(InfoPayload.self)
+            XCTAssertEqual(payload.status, "ok")
+            XCTAssertFalse(payload.environment.isEmpty)
+            XCTAssertGreaterThanOrEqual(payload.uptimeSeconds, 0)
+            // ISO8601 strings look like timestamps (very light check)
+            XCTAssertTrue(payload.nowISO8601.contains("T"))
+            XCTAssertTrue(payload.startedAtISO8601.contains("T"))
+        }
+    }
+}

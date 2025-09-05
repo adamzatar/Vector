@@ -1,4 +1,3 @@
-//
 //  RequestIDMiddleware.swift
 //  Vector2FA
 //
@@ -10,19 +9,23 @@
 
 import Vapor
 
-struct RequestIDMiddleware: AsyncMiddleware {
+struct RequestIDMiddleware: AsyncMiddleware, Sendable {
+    private static let headerName = HTTPHeaders.Name("X-Request-ID")
+
     func respond(to req: Request, chainingTo next: AsyncResponder) async throws -> Response {
         // Prefer client-provided header, otherwise generate one.
-        let id = req.headers.first(name: "X-Request-ID") ?? UUID().uuidString
+        let incoming = req.headers.first(name: Self.headerName)
+        let id = (incoming?.isEmpty == false ? incoming : nil) ?? UUID().uuidString
 
-        // Stamp it into the logger metadata.
+        // Stamp into logger metadata so downstream logs correlate.
         req.logger[metadataKey: "req-id"] = .string(id)
 
         // Continue down the chain.
-        var res = try await next.respond(to: req)
+        let base = try await next.respond(to: req)
 
-        // Add/overwrite header so client sees the ID we used.
-        res.headers.replaceOrAdd(name: "X-Request-ID", value: id)
-        return res
+        // Instead of mutating in-place, overlay the header immutably.
+        var headers = base.headers
+        headers.replaceOrAdd(name: Self.headerName, value: id)
+        return Response(status: base.status, headers: headers, body: base.body)
     }
 }

@@ -1,0 +1,73 @@
+1:warning: 'vector2fa': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+2-    /Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Resources/Config/apns-auth-key.p8
+3-Building for debugging...
+--
+2058-[2299/2316] Compiling App ChallengeRepository.swift
+2059-[2300/2316] Compiling App AccountRoutes.swift
+2060:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2061- 78 |         // 4) Create a new challenge (60s TTL)
+2062- 79 |         let nonce = Data(CryptoBox.randomNonce())
+2063- 80 |         var ch = Challenge(
+2064:    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2065- 81 |             userID: uid,
+2066- 82 |             deviceID: try device.requireID(),
+--
+2074-173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+2075-[2301/2316] Compiling App AdminRoutes.swift
+2076:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2077- 78 |         // 4) Create a new challenge (60s TTL)
+2078- 79 |         let nonce = Data(CryptoBox.randomNonce())
+2079- 80 |         var ch = Challenge(
+2080:    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2081- 81 |             userID: uid,
+2082- 82 |             deviceID: try device.requireID(),
+--
+2090-173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+2091-[2302/2316] Compiling App AuthRoutes.swift
+2092:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2093- 78 |         // 4) Create a new challenge (60s TTL)
+2094- 79 |         let nonce = Data(CryptoBox.randomNonce())
+2095- 80 |         var ch = Challenge(
+2096:    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2097- 81 |             userID: uid,
+2098- 82 |             deviceID: try device.requireID(),
+--
+2106-173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+2107-[2303/2316] Compiling App DeviceRoutes.swift
+2108:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2109- 78 |         // 4) Create a new challenge (60s TTL)
+2110- 79 |         let nonce = Data(CryptoBox.randomNonce())
+2111- 80 |         var ch = Challenge(
+2112:    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2113- 81 |             userID: uid,
+2114- 82 |             deviceID: try device.requireID(),
+--
+2122-173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+2123-[2304/2316] Compiling App EmailRoutes.swift
+2124:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2125- 78 |         // 4) Create a new challenge (60s TTL)
+2126- 79 |         let nonce = Data(CryptoBox.randomNonce())
+2127- 80 |         var ch = Challenge(
+2128:    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2129- 81 |             userID: uid,
+2130- 82 |             deviceID: try device.requireID(),
+--
+2138-173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+2139-[2305/2316] Compiling App HealthRoutes.swift
+2140:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2141- 78 |         // 4) Create a new challenge (60s TTL)
+2142- 79 |         let nonce = Data(CryptoBox.randomNonce())
+2143- 80 |         var ch = Challenge(
+2144:    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2145- 81 |             userID: uid,
+2146- 82 |             deviceID: try device.requireID(),
+--
+2154-173 |             let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
+2155-[2306/2316] Compiling App TOTPRoutes.swift
+2156:/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:80:13: warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2157- 78 |         // 4) Create a new challenge (60s TTL)
+2158- 79 |         let nonce = Data(CryptoBox.randomNonce())
+2159- 80 |         var ch = Challenge(
+2160:    |             `- warning: variable 'ch' was never mutated; consider changing to 'let' constant
+2161- 81 |             userID: uid,
+2162- 82 |             deviceID: try device.requireID(),

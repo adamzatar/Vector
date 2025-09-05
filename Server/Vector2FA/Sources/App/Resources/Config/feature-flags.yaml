@@ -1,0 +1,46 @@
+# Feature Flags configuration for Vector2FA
+# Toggle experimental, beta, or region-specific features without redeploying.
+
+features:
+  # Authentication flows
+  magic-links:
+    enabled: true
+    rollout: 100    # percentage rollout (0–100)
+    description: "Allow users to authenticate via email magic links."
+
+  totp:
+    enabled: true
+    rollout: 100
+    description: "Support for Time-based One-Time Passwords (TOTP)."
+
+  webauthn:
+    enabled: false
+    rollout: 0
+    description: "WebAuthn / passkeys support (planned)."
+
+  recovery-codes:
+    enabled: true
+    rollout: 100
+    description: "Provide recovery codes as backup authentication."
+
+  # Security & risk checks
+  device-risk-scoring:
+    enabled: true
+    rollout: 50
+    description: "Experimental device trust scoring to block risky logins."
+
+  suspicious-login-alerts:
+    enabled: true
+    rollout: 100
+    description: "Send push/email alerts for suspicious login attempts."
+
+  # Developer / environment flags
+  verbose-logging:
+    enabled: false
+    rollout: 0
+    description: "Extra logging for debugging (disable in production)."
+
+notes:
+  - "Use rollout percentages for gradual feature rollouts (A/B testing)."
+  - "Feature flags should be cached in memory for performance."
+  - "Flags can be overridden per-environment (dev/staging/prod)."

@@ -1,0 +1,3 @@
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:14 | ERROR: no exact matches in call to instance method 'filter'
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Persistence/Repositories/SessionRepository.swift:40:21 | ERROR: cannot infer key path type from context; consider explicitly specifying a root type
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:171:10 | ERROR: invalid redeclaration of 'base32DecodedData()'

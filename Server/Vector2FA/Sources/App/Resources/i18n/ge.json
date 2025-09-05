@@ -1,0 +1,77 @@
+{
+  "app": {
+    "name": "Vector2FA",
+    "tagline": "Zwei-Faktor-Authentifizierung der nächsten Generation – einfach und zuverlässig."
+  },
+  "emails": {
+    "otp": {
+      "subject": "Einmalcode zur Anmeldung",
+      "body": "Verwenden Sie den folgenden Code, um sich anzumelden: {{ code }}. Er läuft in {{ minutes }} Minuten ab."
+    },
+    "magicLink": {
+      "subject": "Magic Link Anmeldung",
+      "body": "Klicken Sie unten, um sich sofort anzumelden. Dieser Link läuft in {{ minutes }} Minuten ab."
+    },
+    "deviceAdded": {
+      "subject": "Neues Gerät hinzugefügt",
+      "body": "Ein neues Gerät ({{ deviceModel }}) wurde zu Ihrem Konto hinzugefügt."
+    },
+    "deviceRemoved": {
+      "subject": "Gerät entfernt",
+      "body": "Das Gerät {{ deviceModel }} wurde aus Ihrem Konto entfernt."
+    },
+    "recoveryCodes": {
+      "subject": "Ihre Wiederherstellungscodes",
+      "body": "Bewahren Sie diese Codes an einem sicheren Ort auf. Jeder Code kann einmalig verwendet werden, um auf Ihr Konto zuzugreifen."
+    },
+    "suspiciousLogin": {
+      "subject": "Verdächtiger Anmeldeversuch",
+      "body": "Wir haben einen Anmeldeversuch aus {{ geoLocation }} mit {{ deviceModel }} blockiert."
+    }
+  },
+  "push": {
+    "challenge": {
+      "title": "Authentifizierungsanfrage",
+      "body": "Möchten Sie die Anmeldung von {{ deviceModel }} zulassen?"
+    },
+    "suspiciousLogin": {
+      "title": "Verdächtiger Anmeldeversuch",
+      "body": "Ein Anmeldeversuch aus {{ geoLocation }} wurde blockiert."
+    },
+    "deviceAdded": {
+      "title": "Neues Gerät",
+      "body": "Ein neues Gerät wurde registriert: {{ deviceModel }}."
+    }
+  },
+  "errors": {
+    "404": "Die gesuchte Seite konnte nicht gefunden werden.",
+    "500": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es später erneut."
+  },
+  "auth": {
+    "begin": {
+      "title": "Authentifizierung starten",
+      "success": "Herausforderung erfolgreich gestartet."
+    },
+    "verify": {
+      "title": "Herausforderung überprüfen",
+      "success": "Authentifizierung erfolgreich."
+    }
+  },
+  "ui": {
+    "buttons": {
+      "approve": "Genehmigen",
+      "deny": "Ablehnen",
+      "continue": "Weiter",
+      "cancel": "Abbrechen"
+    },
+    "labels": {
+      "email": "E-Mail",
+      "password": "Passwort",
+      "otp": "Einmalcode"
+    }
+  },
+  "_meta": {
+    "direction": "ltr",
+    "locale": "de"
+  }
+}

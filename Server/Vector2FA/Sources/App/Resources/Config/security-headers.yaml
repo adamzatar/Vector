@@ -1,0 +1,43 @@
+# HTTP Security Headers configuration for Vector2FA
+# Applied globally by middleware unless overridden per-route.
+
+headers:
+  Strict-Transport-Security: "max-age=63072000; includeSubDomains; preload"
+  X-Content-Type-Options: "nosniff"
+  X-Frame-Options: "DENY"
+  Referrer-Policy: "strict-origin-when-cross-origin"
+  X-XSS-Protection: "0"   # Modern browsers use CSP instead
+  Cross-Origin-Resource-Policy: "same-origin"
+  Cross-Origin-Embedder-Policy: "require-corp"
+  Cross-Origin-Opener-Policy: "same-origin"
+  Permissions-Policy: >
+    geolocation=(),
+    microphone=(),
+    camera=(),
+    payment=(),
+    usb=(),
+    accelerometer=(),
+    gyroscope=(),
+    magnetometer=(),
+    fullscreen=(),
+    clipboard-read=(),
+    clipboard-write=(),
+    interest-cohort=()
+
+content-security-policy:
+  # Default restrictive CSP with explicit allowlists
+  default-src: "'none'"
+  script-src: "'self'"
+  style-src: "'self' 'unsafe-inline'"
+  img-src: "'self' data:"
+  font-src: "'self'"
+  connect-src: "'self' https://api.vector2fa.com"
+  frame-ancestors: "'none'"
+  base-uri: "'self'"
+  form-action: "'self'"
+  upgrade-insecure-requests: true
+
+notes:
+  - "Enforces HTTPS, clickjacking protection, and disables unsafe features."
+  - "CSP is strict; whitelist only what’s required."
+  - "Use Permissions-Policy to explicitly turn off browser APIs."

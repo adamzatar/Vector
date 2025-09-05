@@ -1,0 +1,71 @@
+
+<!-- Sources/App/Resources/Email/Templates/magic-link.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Sign in to Vector2FA</title>
+  <style>
+    body { margin:0; background:#f5f7fb; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+    .wrapper { max-width:600px; margin:0 auto; padding:32px 20px; }
+    .card { background:#ffffff; border-radius:12px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
+    h1 { font-size:24px; margin:0 0 16px; color:#0f172a; }
+    p { font-size:16px; line-height:1.6; color:#0f172a; margin:0 0 20px; }
+    .btn { display:inline-block; background:#3b82f6; color:#fff !important; padding:14px 22px; border-radius:8px; font-weight:600; text-decoration:none; }
+    .meta { font-size:13px; color:#64748b; }
+    .divider { height:1px; background:#e2e8f0; margin:24px 0; }
+    @media (prefers-color-scheme: dark) {
+      body { background:#0b1220; }
+      .card { background:#0f172a; color:#e2e8f0; box-shadow:none; }
+      h1, p { color:#e2e8f0; }
+      .btn { background:#60a5fa; }
+      .divider { background:#1e293b; }
+      .meta { color:#94a3b8; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- header / logo -->
+    <table role="presentation" width="100%">
+      <tr>
+        <td align="left">
+          <img src="{{ logoURL | default:'https://via.placeholder.com/120x28?text=Vector2FA' }}" width="120" alt="Vector2FA"/>
+        </td>
+        <td align="right" style="font-size:14px; color:#64748b; letter-spacing:.1em; text-transform:uppercase;">
+          Secure Sign-In
+        </td>
+      </tr>
+    </table>
+
+    <!-- content -->
+    <div class="card">
+      <h1>One-click Sign-In</h1>
+      <p>Hello {{ displayName | default:"there" }},<br/>
+         Use the secure link below to sign in to your Vector2FA account. 
+         This link expires in <strong>{{ expiresMinutes }}</strong> minutes.
+      </p>
+
+      <p style="text-align:center; margin:24px 0;">
+        <a href="{{ magicLinkURL }}" class="btn" target="_blank" rel="noopener">
+          Sign in to Vector2FA
+        </a>
+      </p>
+
+      <div class="divider"></div>
+
+      <p class="meta">
+        If you didn’t request this sign-in, you can safely ignore this email.<br/>
+        Request ID: <code>{{ requestID }}</code>
+      </p>
+    </div>
+
+    <!-- footer -->
+    <div class="meta" style="text-align:center; margin-top:18px;">
+      © {{ year }} Vector2FA • {{ orgAddressLine | default:"123 Security Ln, Portland, ME" }}<br/>
+      You received this because someone tried to sign in as {{ email }}.
+    </div>
+  </div>
+</body>
+</html>

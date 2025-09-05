@@ -1,0 +1,2215 @@
+warning: 'vector2fa': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Resources/Config/apns-auth-key.p8
+[0/1] Planning build
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+error: emit-module command failed with exit code 1 (use -v to see invocation)
+[3/41] Emitting module App
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:61:17: warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+ 59 |     private let policy: Policy
+ 60 |     private let resolveKey: KeyResolver
+ 61 |     private let clock: () -> Date
+    |                 |- warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+    |                 `- note: a function type must be marked '@Sendable' to conform to 'Sendable'
+ 62 | 
+ 63 |     // MARK: - Init
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:20:14: error: cannot find type 'SESV2' in scope
+18 | /// Build and inject with a long-lived `SESV2` client (constructed from a shared AWSClient).
+19 | struct SESEmailSender: EmailSender {
+20 |     let ses: SESV2
+   |              `- error: cannot find type 'SESV2' in scope
+21 |     let logger: Logger
+22 |     let from: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:24:15: error: cannot find type 'SESV2' in scope
+22 |     let from: String
+23 | 
+24 |     init(ses: SESV2, logger: Logger, from: String) {
+   |               `- error: cannot find type 'SESV2' in scope
+25 |         self.ses = ses
+26 |         self.logger = logger
+[4/46] Compiling App AdminRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:91:21: error: value of type 'Session' has no member 'revoked'
+ 89 |                 throw Abort(.notFound, reason: "Session not found")
+ 90 |             }
+ 91 |             session.revoked = true
+    |                     `- error: value of type 'Session' has no member 'revoked'
+ 92 |             try await session.update(on: req.db)
+ 93 |             return .ok
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:56: error: missing argument label 'policy:' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                        `- error: missing argument label 'policy:' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:85: error: missing argument for parameter 'resolveKey' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                                                     `- error: missing argument for parameter 'resolveKey' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:65:12: note: 'init(policy:resolveKey:clock:)' declared here
+ 63 |     // MARK: - Init
+ 64 | 
+ 65 |     public init(policy: Policy, resolveKey: @escaping KeyResolver, clock: @escaping () -> Date = Date.init) {
+    |            `- note: 'init(policy:resolveKey:clock:)' declared here
+ 66 |         self.policy = policy
+ 67 |         self.resolveKey = resolveKey
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:57: error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                         `- error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 |         // 5) Background push (best-effort) through APNSSender (retries + logs)
+ 83 |         #if canImport(VaporAPNS)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:71:35: error: value of type 'Application' has no member 'email'
+ 69 | 
+ 70 |         // Send email (logs in dev, real in prod)
+ 71 |         try await req.application.email.send(
+    |                                   `- error: value of type 'Application' has no member 'email'
+ 72 |             to: email,
+ 73 |             subject: "Your Vector login code",
+[5/46] Compiling App AuthRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:91:21: error: value of type 'Session' has no member 'revoked'
+ 89 |                 throw Abort(.notFound, reason: "Session not found")
+ 90 |             }
+ 91 |             session.revoked = true
+    |                     `- error: value of type 'Session' has no member 'revoked'
+ 92 |             try await session.update(on: req.db)
+ 93 |             return .ok
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:56: error: missing argument label 'policy:' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                        `- error: missing argument label 'policy:' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:85: error: missing argument for parameter 'resolveKey' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                                                     `- error: missing argument for parameter 'resolveKey' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:65:12: note: 'init(policy:resolveKey:clock:)' declared here
+ 63 |     // MARK: - Init
+ 64 | 
+ 65 |     public init(policy: Policy, resolveKey: @escaping KeyResolver, clock: @escaping () -> Date = Date.init) {
+    |            `- note: 'init(policy:resolveKey:clock:)' declared here
+ 66 |         self.policy = policy
+ 67 |         self.resolveKey = resolveKey
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:57: error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                         `- error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 |         // 5) Background push (best-effort) through APNSSender (retries + logs)
+ 83 |         #if canImport(VaporAPNS)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:71:35: error: value of type 'Application' has no member 'email'
+ 69 | 
+ 70 |         // Send email (logs in dev, real in prod)
+ 71 |         try await req.application.email.send(
+    |                                   `- error: value of type 'Application' has no member 'email'
+ 72 |             to: email,
+ 73 |             subject: "Your Vector login code",
+[6/46] Compiling App DeviceRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:91:21: error: value of type 'Session' has no member 'revoked'
+ 89 |                 throw Abort(.notFound, reason: "Session not found")
+ 90 |             }
+ 91 |             session.revoked = true
+    |                     `- error: value of type 'Session' has no member 'revoked'
+ 92 |             try await session.update(on: req.db)
+ 93 |             return .ok
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:56: error: missing argument label 'policy:' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                        `- error: missing argument label 'policy:' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:85: error: missing argument for parameter 'resolveKey' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                                                     `- error: missing argument for parameter 'resolveKey' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:65:12: note: 'init(policy:resolveKey:clock:)' declared here
+ 63 |     // MARK: - Init
+ 64 | 
+ 65 |     public init(policy: Policy, resolveKey: @escaping KeyResolver, clock: @escaping () -> Date = Date.init) {
+    |            `- note: 'init(policy:resolveKey:clock:)' declared here
+ 66 |         self.policy = policy
+ 67 |         self.resolveKey = resolveKey
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:57: error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                         `- error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 |         // 5) Background push (best-effort) through APNSSender (retries + logs)
+ 83 |         #if canImport(VaporAPNS)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:71:35: error: value of type 'Application' has no member 'email'
+ 69 | 
+ 70 |         // Send email (logs in dev, real in prod)
+ 71 |         try await req.application.email.send(
+    |                                   `- error: value of type 'Application' has no member 'email'
+ 72 |             to: email,
+ 73 |             subject: "Your Vector login code",
+[7/46] Compiling App EmailRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:91:21: error: value of type 'Session' has no member 'revoked'
+ 89 |                 throw Abort(.notFound, reason: "Session not found")
+ 90 |             }
+ 91 |             session.revoked = true
+    |                     `- error: value of type 'Session' has no member 'revoked'
+ 92 |             try await session.update(on: req.db)
+ 93 |             return .ok
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:56: error: missing argument label 'policy:' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                        `- error: missing argument label 'policy:' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:85: error: missing argument for parameter 'resolveKey' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                                                     `- error: missing argument for parameter 'resolveKey' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:65:12: note: 'init(policy:resolveKey:clock:)' declared here
+ 63 |     // MARK: - Init
+ 64 | 
+ 65 |     public init(policy: Policy, resolveKey: @escaping KeyResolver, clock: @escaping () -> Date = Date.init) {
+    |            `- note: 'init(policy:resolveKey:clock:)' declared here
+ 66 |         self.policy = policy
+ 67 |         self.resolveKey = resolveKey
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:57: error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                         `- error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 |         // 5) Background push (best-effort) through APNSSender (retries + logs)
+ 83 |         #if canImport(VaporAPNS)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:71:35: error: value of type 'Application' has no member 'email'
+ 69 | 
+ 70 |         // Send email (logs in dev, real in prod)
+ 71 |         try await req.application.email.send(
+    |                                   `- error: value of type 'Application' has no member 'email'
+ 72 |             to: email,
+ 73 |             subject: "Your Vector login code",
+[8/46] Compiling App HealthRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:91:21: error: value of type 'Session' has no member 'revoked'
+ 89 |                 throw Abort(.notFound, reason: "Session not found")
+ 90 |             }
+ 91 |             session.revoked = true
+    |                     `- error: value of type 'Session' has no member 'revoked'
+ 92 |             try await session.update(on: req.db)
+ 93 |             return .ok
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AdminRoutes.swift:113:32: error: cannot convert value of type '()' to expected dictionary value type 'Int'
+111 |                 .delete()
+112 | 
+113 |             return ["deleted": deleted]
+    |                                `- error: cannot convert value of type '()' to expected dictionary value type 'Int'
+114 |         }
+115 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:56: error: missing argument label 'policy:' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                        `- error: missing argument label 'policy:' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:85: error: missing argument for parameter 'resolveKey' in call
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                                                     `- error: missing argument for parameter 'resolveKey' in call
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:65:12: note: 'init(policy:resolveKey:clock:)' declared here
+ 63 |     // MARK: - Init
+ 64 | 
+ 65 |     public init(policy: Policy, resolveKey: @escaping KeyResolver, clock: @escaping () -> Date = Date.init) {
+    |            `- note: 'init(policy:resolveKey:clock:)' declared here
+ 66 |         self.policy = policy
+ 67 |         self.resolveKey = resolveKey
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:34:57: error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 32 | 
+ 33 |         // Rate-limit only the "begin" endpoint (sends push, creates rows).
+ 34 |         let beginGroup = g.grouped(RateLimitMiddleware(.authBeginPerAccountPerWindow))
+    |                                                         `- error: type 'RateLimitMiddleware.Policy' has no member 'authBeginPerAccountPerWindow'
+ 35 | 
+ 36 |         beginGroup.post("begin", use: begin)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/AuthRoutes.swift:84:29: error: cannot find 'APNSSender' in scope
+ 82 |         // 5) Background push (best-effort) through APNSSender (retries + logs)
+ 83 |         #if canImport(VaporAPNS)
+ 84 |         let outcome = await APNSSender().sendSilentChallenge(
+    |                             `- error: cannot find 'APNSSender' in scope
+ 85 |             req: req,
+ 86 |             token: device.apnsToken,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:38:23: warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 36 |     static let schema = "email_codes"
+ 37 | 
+ 38 |     @ID(key: .id) var id: UUID?
+    |                       `- warning: stored property '_id' of 'Sendable'-conforming class 'EmailCode' is mutable; this is an error in the Swift 6 language mode
+ 39 |     @Field(key: "email") var email: String
+ 40 |     @Field(key: "code") var code: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/EmailRoutes.swift:71:35: error: value of type 'Application' has no member 'email'
+ 69 | 
+ 70 |         // Send email (logs in dev, real in prod)
+ 71 |         try await req.application.email.send(
+    |                                   `- error: value of type 'Application' has no member 'email'
+ 72 |             to: email,
+ 73 |             subject: "Your Vector login code",
+[9/46] Compiling App CreateUser.swift
+[10/46] Compiling App IndexesAndFKs.swift
+[11/46] Compiling App Account.swift
+[12/46] Compiling App AuditEvent.swift
+[13/46] Compiling App Challenge.swift
+[14/46] Compiling App TOTPRoutes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[15/46] Compiling App CryptoBox.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[16/46] Compiling App KeyDerivation.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[17/46] Compiling App APNSSender.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[18/46] Compiling App SilentChallengePush.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Routes/TOTPRoutes.swift:59:47: error: value of type 'String' has no member 'base32DecodedData'
+ 57 | 
+ 58 |             // Decode Base32 (lenient)
+ 59 |             guard let secret = r.secretBase32.base32DecodedData(), !secret.isEmpty else {
+    |                                               `- error: value of type 'String' has no member 'base32DecodedData'
+ 60 |                 throw Abort(.badRequest, reason: "Invalid Base32 TOTP secret")
+ 61 |             }
+[19/49] Compiling App Device.swift
+[20/49] Compiling App ChallengeRepository.swift
+[21/49] Compiling App DeviceRepository.swift
+[22/49] Compiling App EmailOTPRepository.swift
+[23/49] Compiling App FluentChallengeRepository.swift
+[24/49] Compiling App FluentDeviceRepository.swift
+[25/49] Compiling App Repositories.swift
+[26/49] Compiling App SessionRepository.swift
+[27/49] Compiling App Transactions.swift
+[28/49] Compiling App AccountRoutes.swift
+[29/51] Compiling App AppConfig.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:66:50: warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+64 | 
+65 |         // Soto Region: use rawValue initializer (fix)
+66 |         let region = Region(rawValue: awsRegion) ?? .useast1
+   |                                                  `- warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+67 | 
+68 |         // SES v2 service
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:46: error: extra argument 'ses' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                              `- error: extra argument 'ses' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:40: error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                        `- error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:21:5: note: 'init(from:region:logger:eventLoopGroup:)' declared here
+19 | 
+20 |     /// Keep the signature stable; we don’t actually need the ELG here.
+21 |     init(from: String, region: String, logger: Logger, eventLoopGroup: EventLoopGroup) {
+   |     `- note: 'init(from:region:logger:eventLoopGroup:)' declared here
+22 |         _ = eventLoopGroup // avoid “unused” warning
+23 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:74:13: error: value of type 'Application' has no member 'emailSender'
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+73 | 
+74 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:77:53: error: extra argument 'logger' in call
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+   |                                                     `- error: extra argument 'logger' in call
+78 |         app.emailSender = sender
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:78:13: error: value of type 'Application' has no member 'emailSender'
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+78 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+80 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:29:20: error: value of type 'Session' has no member 'revoked'
+27 | 
+28 |         // Check expiry/revoked
+29 |         if session.revoked {
+   |                    `- error: value of type 'Session' has no member 'revoked'
+30 |             throw Abort(.unauthorized, reason: "Session revoked")
+31 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:37:15: error: initializer for conditional binding must have Optional type, not 'Account'
+35 | 
+36 |         // Fetch account
+37 |         guard let account = try await session.$account.get(on: req.db) else {
+   |               `- error: initializer for conditional binding must have Optional type, not 'Account'
+38 |             throw Abort(.unauthorized, reason: "Account not found")
+39 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:42:18: error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+40 | 
+41 |         // Attach account to request storage
+42 |         req.auth.login(account)
+   |                  `- error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+43 | 
+44 |         return try await next.respond(to: req)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:21:17: note: where 'A' = 'Account'
+ 19 | extension Request.Authentication {
+ 20 |     /// Authenticates the supplied instance for this request.
+ 21 |     public func login<A>(_ instance: A)
+    |                 `- note: where 'A' = 'Account'
+ 22 |         where A: Authenticatable
+ 23 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:52:14: error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+50 | extension Request {
+51 |     var account: Account? {
+52 |         auth.get(Account.self)
+   |              `- error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+53 |     }
+54 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:48:17: note: where 'A' = 'Account'
+ 46 |     /// Returns the authenticated instance of the supplied type.
+ 47 |     /// - note: `nil` if no type has been authed.
+ 48 |     public func get<A>(_ type: A.Type = A.self) -> A?
+    |                 `- note: where 'A' = 'Account'
+ 49 |         where A: Authenticatable
+ 50 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:66:32: warning: 'string' is deprecated: renamed to 'rawValue'
+ 64 |             requestID: rid,
+ 65 |             path: req.url.string,
+ 66 |             method: req.method.string
+    |                                |- warning: 'string' is deprecated: renamed to 'rawValue'
+    |                                `- note: use 'rawValue' instead
+ 67 |         )
+ 68 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:70:29: error: value of type 'Logger' has no member 'metadata'
+ 68 | 
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+    |                             `- error: value of type 'Logger' has no member 'metadata'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:38: error: cannot infer contextual base in reference to member 'string'
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+    |                                      `- error: cannot infer contextual base in reference to member 'string'
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:72:23: error: cannot infer contextual base in reference to member 'string'
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+    |                       `- error: cannot infer contextual base in reference to member 'string'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:73:25: error: cannot infer contextual base in reference to member 'string'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+    |                         `- error: cannot infer contextual base in reference to member 'string'
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:75:16: error: value of type 'Logger' has no member 'metadata'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 76 |         logger.error("request failed")
+ 77 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:109:31: error: value of type 'Logger' has no member 'metadata'
+107 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers, or synthesize one.
+108 |     private func currentRequestID(from req: Request) -> String? {
+109 |         if let m = req.logger.metadata?["req-id"]?.string {
+    |                               `- error: value of type 'Logger' has no member 'metadata'
+110 |             return m
+111 |         }
+[30/51] Compiling App configure.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:66:50: warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+64 | 
+65 |         // Soto Region: use rawValue initializer (fix)
+66 |         let region = Region(rawValue: awsRegion) ?? .useast1
+   |                                                  `- warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+67 | 
+68 |         // SES v2 service
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:46: error: extra argument 'ses' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                              `- error: extra argument 'ses' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:40: error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                        `- error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:21:5: note: 'init(from:region:logger:eventLoopGroup:)' declared here
+19 | 
+20 |     /// Keep the signature stable; we don’t actually need the ELG here.
+21 |     init(from: String, region: String, logger: Logger, eventLoopGroup: EventLoopGroup) {
+   |     `- note: 'init(from:region:logger:eventLoopGroup:)' declared here
+22 |         _ = eventLoopGroup // avoid “unused” warning
+23 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:74:13: error: value of type 'Application' has no member 'emailSender'
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+73 | 
+74 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:77:53: error: extra argument 'logger' in call
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+   |                                                     `- error: extra argument 'logger' in call
+78 |         app.emailSender = sender
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:78:13: error: value of type 'Application' has no member 'emailSender'
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+78 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+80 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:29:20: error: value of type 'Session' has no member 'revoked'
+27 | 
+28 |         // Check expiry/revoked
+29 |         if session.revoked {
+   |                    `- error: value of type 'Session' has no member 'revoked'
+30 |             throw Abort(.unauthorized, reason: "Session revoked")
+31 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:37:15: error: initializer for conditional binding must have Optional type, not 'Account'
+35 | 
+36 |         // Fetch account
+37 |         guard let account = try await session.$account.get(on: req.db) else {
+   |               `- error: initializer for conditional binding must have Optional type, not 'Account'
+38 |             throw Abort(.unauthorized, reason: "Account not found")
+39 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:42:18: error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+40 | 
+41 |         // Attach account to request storage
+42 |         req.auth.login(account)
+   |                  `- error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+43 | 
+44 |         return try await next.respond(to: req)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:21:17: note: where 'A' = 'Account'
+ 19 | extension Request.Authentication {
+ 20 |     /// Authenticates the supplied instance for this request.
+ 21 |     public func login<A>(_ instance: A)
+    |                 `- note: where 'A' = 'Account'
+ 22 |         where A: Authenticatable
+ 23 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:52:14: error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+50 | extension Request {
+51 |     var account: Account? {
+52 |         auth.get(Account.self)
+   |              `- error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+53 |     }
+54 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:48:17: note: where 'A' = 'Account'
+ 46 |     /// Returns the authenticated instance of the supplied type.
+ 47 |     /// - note: `nil` if no type has been authed.
+ 48 |     public func get<A>(_ type: A.Type = A.self) -> A?
+    |                 `- note: where 'A' = 'Account'
+ 49 |         where A: Authenticatable
+ 50 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:66:32: warning: 'string' is deprecated: renamed to 'rawValue'
+ 64 |             requestID: rid,
+ 65 |             path: req.url.string,
+ 66 |             method: req.method.string
+    |                                |- warning: 'string' is deprecated: renamed to 'rawValue'
+    |                                `- note: use 'rawValue' instead
+ 67 |         )
+ 68 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:70:29: error: value of type 'Logger' has no member 'metadata'
+ 68 | 
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+    |                             `- error: value of type 'Logger' has no member 'metadata'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:38: error: cannot infer contextual base in reference to member 'string'
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+    |                                      `- error: cannot infer contextual base in reference to member 'string'
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:72:23: error: cannot infer contextual base in reference to member 'string'
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+    |                       `- error: cannot infer contextual base in reference to member 'string'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:73:25: error: cannot infer contextual base in reference to member 'string'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+    |                         `- error: cannot infer contextual base in reference to member 'string'
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:75:16: error: value of type 'Logger' has no member 'metadata'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 76 |         logger.error("request failed")
+ 77 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:109:31: error: value of type 'Logger' has no member 'metadata'
+107 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers, or synthesize one.
+108 |     private func currentRequestID(from req: Request) -> String? {
+109 |         if let m = req.logger.metadata?["req-id"]?.string {
+    |                               `- error: value of type 'Logger' has no member 'metadata'
+110 |             return m
+111 |         }
+[31/51] Compiling App routes.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:66:50: warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+64 | 
+65 |         // Soto Region: use rawValue initializer (fix)
+66 |         let region = Region(rawValue: awsRegion) ?? .useast1
+   |                                                  `- warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+67 | 
+68 |         // SES v2 service
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:46: error: extra argument 'ses' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                              `- error: extra argument 'ses' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:40: error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                        `- error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:21:5: note: 'init(from:region:logger:eventLoopGroup:)' declared here
+19 | 
+20 |     /// Keep the signature stable; we don’t actually need the ELG here.
+21 |     init(from: String, region: String, logger: Logger, eventLoopGroup: EventLoopGroup) {
+   |     `- note: 'init(from:region:logger:eventLoopGroup:)' declared here
+22 |         _ = eventLoopGroup // avoid “unused” warning
+23 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:74:13: error: value of type 'Application' has no member 'emailSender'
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+73 | 
+74 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:77:53: error: extra argument 'logger' in call
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+   |                                                     `- error: extra argument 'logger' in call
+78 |         app.emailSender = sender
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:78:13: error: value of type 'Application' has no member 'emailSender'
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+78 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+80 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:29:20: error: value of type 'Session' has no member 'revoked'
+27 | 
+28 |         // Check expiry/revoked
+29 |         if session.revoked {
+   |                    `- error: value of type 'Session' has no member 'revoked'
+30 |             throw Abort(.unauthorized, reason: "Session revoked")
+31 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:37:15: error: initializer for conditional binding must have Optional type, not 'Account'
+35 | 
+36 |         // Fetch account
+37 |         guard let account = try await session.$account.get(on: req.db) else {
+   |               `- error: initializer for conditional binding must have Optional type, not 'Account'
+38 |             throw Abort(.unauthorized, reason: "Account not found")
+39 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:42:18: error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+40 | 
+41 |         // Attach account to request storage
+42 |         req.auth.login(account)
+   |                  `- error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+43 | 
+44 |         return try await next.respond(to: req)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:21:17: note: where 'A' = 'Account'
+ 19 | extension Request.Authentication {
+ 20 |     /// Authenticates the supplied instance for this request.
+ 21 |     public func login<A>(_ instance: A)
+    |                 `- note: where 'A' = 'Account'
+ 22 |         where A: Authenticatable
+ 23 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:52:14: error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+50 | extension Request {
+51 |     var account: Account? {
+52 |         auth.get(Account.self)
+   |              `- error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+53 |     }
+54 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:48:17: note: where 'A' = 'Account'
+ 46 |     /// Returns the authenticated instance of the supplied type.
+ 47 |     /// - note: `nil` if no type has been authed.
+ 48 |     public func get<A>(_ type: A.Type = A.self) -> A?
+    |                 `- note: where 'A' = 'Account'
+ 49 |         where A: Authenticatable
+ 50 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:66:32: warning: 'string' is deprecated: renamed to 'rawValue'
+ 64 |             requestID: rid,
+ 65 |             path: req.url.string,
+ 66 |             method: req.method.string
+    |                                |- warning: 'string' is deprecated: renamed to 'rawValue'
+    |                                `- note: use 'rawValue' instead
+ 67 |         )
+ 68 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:70:29: error: value of type 'Logger' has no member 'metadata'
+ 68 | 
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+    |                             `- error: value of type 'Logger' has no member 'metadata'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:38: error: cannot infer contextual base in reference to member 'string'
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+    |                                      `- error: cannot infer contextual base in reference to member 'string'
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:72:23: error: cannot infer contextual base in reference to member 'string'
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+    |                       `- error: cannot infer contextual base in reference to member 'string'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:73:25: error: cannot infer contextual base in reference to member 'string'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+    |                         `- error: cannot infer contextual base in reference to member 'string'
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:75:16: error: value of type 'Logger' has no member 'metadata'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 76 |         logger.error("request failed")
+ 77 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:109:31: error: value of type 'Logger' has no member 'metadata'
+107 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers, or synthesize one.
+108 |     private func currentRequestID(from req: Request) -> String? {
+109 |         if let m = req.logger.metadata?["req-id"]?.string {
+    |                               `- error: value of type 'Logger' has no member 'metadata'
+110 |             return m
+111 |         }
+[32/51] Compiling App SessionAuthMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:66:50: warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+64 | 
+65 |         // Soto Region: use rawValue initializer (fix)
+66 |         let region = Region(rawValue: awsRegion) ?? .useast1
+   |                                                  `- warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+67 | 
+68 |         // SES v2 service
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:46: error: extra argument 'ses' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                              `- error: extra argument 'ses' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:40: error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                        `- error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:21:5: note: 'init(from:region:logger:eventLoopGroup:)' declared here
+19 | 
+20 |     /// Keep the signature stable; we don’t actually need the ELG here.
+21 |     init(from: String, region: String, logger: Logger, eventLoopGroup: EventLoopGroup) {
+   |     `- note: 'init(from:region:logger:eventLoopGroup:)' declared here
+22 |         _ = eventLoopGroup // avoid “unused” warning
+23 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:74:13: error: value of type 'Application' has no member 'emailSender'
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+73 | 
+74 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:77:53: error: extra argument 'logger' in call
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+   |                                                     `- error: extra argument 'logger' in call
+78 |         app.emailSender = sender
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:78:13: error: value of type 'Application' has no member 'emailSender'
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+78 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+80 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:29:20: error: value of type 'Session' has no member 'revoked'
+27 | 
+28 |         // Check expiry/revoked
+29 |         if session.revoked {
+   |                    `- error: value of type 'Session' has no member 'revoked'
+30 |             throw Abort(.unauthorized, reason: "Session revoked")
+31 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:37:15: error: initializer for conditional binding must have Optional type, not 'Account'
+35 | 
+36 |         // Fetch account
+37 |         guard let account = try await session.$account.get(on: req.db) else {
+   |               `- error: initializer for conditional binding must have Optional type, not 'Account'
+38 |             throw Abort(.unauthorized, reason: "Account not found")
+39 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:42:18: error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+40 | 
+41 |         // Attach account to request storage
+42 |         req.auth.login(account)
+   |                  `- error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+43 | 
+44 |         return try await next.respond(to: req)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:21:17: note: where 'A' = 'Account'
+ 19 | extension Request.Authentication {
+ 20 |     /// Authenticates the supplied instance for this request.
+ 21 |     public func login<A>(_ instance: A)
+    |                 `- note: where 'A' = 'Account'
+ 22 |         where A: Authenticatable
+ 23 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:52:14: error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+50 | extension Request {
+51 |     var account: Account? {
+52 |         auth.get(Account.self)
+   |              `- error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+53 |     }
+54 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:48:17: note: where 'A' = 'Account'
+ 46 |     /// Returns the authenticated instance of the supplied type.
+ 47 |     /// - note: `nil` if no type has been authed.
+ 48 |     public func get<A>(_ type: A.Type = A.self) -> A?
+    |                 `- note: where 'A' = 'Account'
+ 49 |         where A: Authenticatable
+ 50 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:66:32: warning: 'string' is deprecated: renamed to 'rawValue'
+ 64 |             requestID: rid,
+ 65 |             path: req.url.string,
+ 66 |             method: req.method.string
+    |                                |- warning: 'string' is deprecated: renamed to 'rawValue'
+    |                                `- note: use 'rawValue' instead
+ 67 |         )
+ 68 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:70:29: error: value of type 'Logger' has no member 'metadata'
+ 68 | 
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+    |                             `- error: value of type 'Logger' has no member 'metadata'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:38: error: cannot infer contextual base in reference to member 'string'
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+    |                                      `- error: cannot infer contextual base in reference to member 'string'
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:72:23: error: cannot infer contextual base in reference to member 'string'
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+    |                       `- error: cannot infer contextual base in reference to member 'string'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:73:25: error: cannot infer contextual base in reference to member 'string'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+    |                         `- error: cannot infer contextual base in reference to member 'string'
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:75:16: error: value of type 'Logger' has no member 'metadata'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 76 |         logger.error("request failed")
+ 77 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:109:31: error: value of type 'Logger' has no member 'metadata'
+107 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers, or synthesize one.
+108 |     private func currentRequestID(from req: Request) -> String? {
+109 |         if let m = req.logger.metadata?["req-id"]?.string {
+    |                               `- error: value of type 'Logger' has no member 'metadata'
+110 |             return m
+111 |         }
+[33/51] Compiling App ErrorPayloadMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/AppConfig.swift:121:28: warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+119 |             app.databases.use(.sqlite(.file(path)), as: .sqlite)
+120 | 
+121 |         case .postgres(let conn):
+    |                            `- warning: immutable value 'conn' was never used; consider replacing with '_' or removing it
+122 |             // When you wire PostgresNIO, plumb it here based on `conn`.
+123 |             // For now, keep sqlite only to avoid adding the driver.
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:66:50: warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+64 | 
+65 |         // Soto Region: use rawValue initializer (fix)
+66 |         let region = Region(rawValue: awsRegion) ?? .useast1
+   |                                                  `- warning: left side of nil coalescing operator '??' has non-optional type 'Region', so the right side is never used
+67 | 
+68 |         // SES v2 service
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:46: error: extra argument 'ses' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                              `- error: extra argument 'ses' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:72:40: error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+70 | 
+71 |         // Our concrete sender using the convenience init(ses:logger:from:)
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+   |                                        `- error: missing arguments for parameters 'region', 'eventLoopGroup' in call
+73 | 
+74 |         app.emailSender = sender
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:21:5: note: 'init(from:region:logger:eventLoopGroup:)' declared here
+19 | 
+20 |     /// Keep the signature stable; we don’t actually need the ELG here.
+21 |     init(from: String, region: String, logger: Logger, eventLoopGroup: EventLoopGroup) {
+   |     `- note: 'init(from:region:logger:eventLoopGroup:)' declared here
+22 |         _ = eventLoopGroup // avoid “unused” warning
+23 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:74:13: error: value of type 'Application' has no member 'emailSender'
+72 |         let sender = SESEmailSenderSoto(ses: ses, logger: app.logger, from: emailFrom)
+73 | 
+74 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:77:53: error: extra argument 'logger' in call
+75 |         app.logger.info("EmailSender: using Amazon SES (region=\(awsRegion), from=\(emailFrom))")
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+   |                                                     `- error: extra argument 'logger' in call
+78 |         app.emailSender = sender
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/configure.swift:78:13: error: value of type 'Application' has no member 'emailSender'
+76 |     } else {
+77 |         let sender = LoggingEmailSender(logger: app.logger, from: emailFrom)
+78 |         app.emailSender = sender
+   |             `- error: value of type 'Application' has no member 'emailSender'
+79 |         app.logger.warning("EmailSender: using LoggingEmailSender (no AWS creds/region). From=\(emailFrom)")
+80 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Application/routes.swift:21:34: error: cannot find 'AccountRoutes' in scope
+19 |     try app.register(collection: AuthRoutes())
+20 |     try app.register(collection: TOTPRoutes())
+21 |     try app.register(collection: AccountRoutes())
+   |                                  `- error: cannot find 'AccountRoutes' in scope
+22 | 
+23 |     // Optional / future admin endpoints (safe if the file exists in your tree)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:29:20: error: value of type 'Session' has no member 'revoked'
+27 | 
+28 |         // Check expiry/revoked
+29 |         if session.revoked {
+   |                    `- error: value of type 'Session' has no member 'revoked'
+30 |             throw Abort(.unauthorized, reason: "Session revoked")
+31 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:37:15: error: initializer for conditional binding must have Optional type, not 'Account'
+35 | 
+36 |         // Fetch account
+37 |         guard let account = try await session.$account.get(on: req.db) else {
+   |               `- error: initializer for conditional binding must have Optional type, not 'Account'
+38 |             throw Abort(.unauthorized, reason: "Account not found")
+39 |         }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:42:18: error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+40 | 
+41 |         // Attach account to request storage
+42 |         req.auth.login(account)
+   |                  `- error: instance method 'login' requires that 'Account' conform to 'Authenticatable'
+43 | 
+44 |         return try await next.respond(to: req)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:21:17: note: where 'A' = 'Account'
+ 19 | extension Request.Authentication {
+ 20 |     /// Authenticates the supplied instance for this request.
+ 21 |     public func login<A>(_ instance: A)
+    |                 `- note: where 'A' = 'Account'
+ 22 |         where A: Authenticatable
+ 23 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/Auth/SessionAuthMiddleware.swift:52:14: error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+50 | extension Request {
+51 |     var account: Account? {
+52 |         auth.get(Account.self)
+   |              `- error: instance method 'get' requires that 'Account' conform to 'Authenticatable'
+53 |     }
+54 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/vapor/Sources/Vapor/Authentication/AuthenticationCache.swift:48:17: note: where 'A' = 'Account'
+ 46 |     /// Returns the authenticated instance of the supplied type.
+ 47 |     /// - note: `nil` if no type has been authed.
+ 48 |     public func get<A>(_ type: A.Type = A.self) -> A?
+    |                 `- note: where 'A' = 'Account'
+ 49 |         where A: Authenticatable
+ 50 |     {
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:66:32: warning: 'string' is deprecated: renamed to 'rawValue'
+ 64 |             requestID: rid,
+ 65 |             path: req.url.string,
+ 66 |             method: req.method.string
+    |                                |- warning: 'string' is deprecated: renamed to 'rawValue'
+    |                                `- note: use 'rawValue' instead
+ 67 |         )
+ 68 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:70:29: error: value of type 'Logger' has no member 'metadata'
+ 68 | 
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+    |                             `- error: value of type 'Logger' has no member 'metadata'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:71:38: error: cannot infer contextual base in reference to member 'string'
+ 69 |         // Log once, structured
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+    |                                      `- error: cannot infer contextual base in reference to member 'string'
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:72:23: error: cannot infer contextual base in reference to member 'string'
+ 70 |         var md = req.logger.metadata
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+    |                       `- error: cannot infer contextual base in reference to member 'string'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:73:25: error: cannot infer contextual base in reference to member 'string'
+ 71 |         if let rid { md["req-id"] = .string(rid) }
+ 72 |         md["path"] = .string(req.url.string)
+ 73 |         md["status"] = .string(String(status.code))
+    |                         `- error: cannot infer contextual base in reference to member 'string'
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:75:16: error: value of type 'Logger' has no member 'metadata'
+ 73 |         md["status"] = .string(String(status.code))
+ 74 |         var logger = req.logger
+ 75 |         logger.metadata = md
+    |                `- error: value of type 'Logger' has no member 'metadata'
+ 76 |         logger.error("request failed")
+ 77 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/ErrorPayloadMiddleware.swift:109:31: error: value of type 'Logger' has no member 'metadata'
+107 |     /// Pull the request ID from logger metadata (set by RequestIDMiddleware) or headers, or synthesize one.
+108 |     private func currentRequestID(from req: Request) -> String? {
+109 |         if let m = req.logger.metadata?["req-id"]?.string {
+    |                               `- error: value of type 'Logger' has no member 'metadata'
+110 |             return m
+111 |         }
+[34/51] Compiling App RateLimitMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:61:17: warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+ 59 |     private let policy: Policy
+ 60 |     private let resolveKey: KeyResolver
+ 61 |     private let clock: () -> Date
+    |                 |- warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+    |                 `- note: a function type must be marked '@Sendable' to conform to 'Sendable'
+ 62 | 
+ 63 |     // MARK: - Init
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:118:32: error: cannot find type 'AnyEncodable' in scope
+116 | 
+117 |             // Inline JSON error response
+118 |             let body: [String: AnyEncodable] = [
+    |                                `- error: cannot find type 'AnyEncodable' in scope
+119 |                 "error": AnyEncodable("too_many_requests"),
+120 |                 "message": AnyEncodable("Too many requests"),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:132:41: error: type 'String' has no member 'contentType'
+130 |             var res = Response(
+131 |                 status: .tooManyRequests,
+132 |                 headers: HTTPHeaders([(.contentType, "application/json; charset=utf-8")]),
+    |                                         `- error: type 'String' has no member 'contentType'
+133 |                 body: .init(data: json)
+134 |             )
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[35/51] Compiling App TokenBucket.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:61:17: warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+ 59 |     private let policy: Policy
+ 60 |     private let resolveKey: KeyResolver
+ 61 |     private let clock: () -> Date
+    |                 |- warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+    |                 `- note: a function type must be marked '@Sendable' to conform to 'Sendable'
+ 62 | 
+ 63 |     // MARK: - Init
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:118:32: error: cannot find type 'AnyEncodable' in scope
+116 | 
+117 |             // Inline JSON error response
+118 |             let body: [String: AnyEncodable] = [
+    |                                `- error: cannot find type 'AnyEncodable' in scope
+119 |                 "error": AnyEncodable("too_many_requests"),
+120 |                 "message": AnyEncodable("Too many requests"),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:132:41: error: type 'String' has no member 'contentType'
+130 |             var res = Response(
+131 |                 status: .tooManyRequests,
+132 |                 headers: HTTPHeaders([(.contentType, "application/json; charset=utf-8")]),
+    |                                         `- error: type 'String' has no member 'contentType'
+133 |                 body: .init(data: json)
+134 |             )
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[36/51] Compiling App RequestIDMiddleware.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:61:17: warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+ 59 |     private let policy: Policy
+ 60 |     private let resolveKey: KeyResolver
+ 61 |     private let clock: () -> Date
+    |                 |- warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+    |                 `- note: a function type must be marked '@Sendable' to conform to 'Sendable'
+ 62 | 
+ 63 |     // MARK: - Init
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:118:32: error: cannot find type 'AnyEncodable' in scope
+116 | 
+117 |             // Inline JSON error response
+118 |             let body: [String: AnyEncodable] = [
+    |                                `- error: cannot find type 'AnyEncodable' in scope
+119 |                 "error": AnyEncodable("too_many_requests"),
+120 |                 "message": AnyEncodable("Too many requests"),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:132:41: error: type 'String' has no member 'contentType'
+130 |             var res = Response(
+131 |                 status: .tooManyRequests,
+132 |                 headers: HTTPHeaders([(.contentType, "application/json; charset=utf-8")]),
+    |                                         `- error: type 'String' has no member 'contentType'
+133 |                 body: .init(data: json)
+134 |             )
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[37/51] Compiling App CreateSession.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:61:17: warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+ 59 |     private let policy: Policy
+ 60 |     private let resolveKey: KeyResolver
+ 61 |     private let clock: () -> Date
+    |                 |- warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+    |                 `- note: a function type must be marked '@Sendable' to conform to 'Sendable'
+ 62 | 
+ 63 |     // MARK: - Init
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:118:32: error: cannot find type 'AnyEncodable' in scope
+116 | 
+117 |             // Inline JSON error response
+118 |             let body: [String: AnyEncodable] = [
+    |                                `- error: cannot find type 'AnyEncodable' in scope
+119 |                 "error": AnyEncodable("too_many_requests"),
+120 |                 "message": AnyEncodable("Too many requests"),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:132:41: error: type 'String' has no member 'contentType'
+130 |             var res = Response(
+131 |                 status: .tooManyRequests,
+132 |                 headers: HTTPHeaders([(.contentType, "application/json; charset=utf-8")]),
+    |                                         `- error: type 'String' has no member 'contentType'
+133 |                 body: .init(data: json)
+134 |             )
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[38/51] Compiling App CreateTOTPSecret.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:61:17: warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+ 59 |     private let policy: Policy
+ 60 |     private let resolveKey: KeyResolver
+ 61 |     private let clock: () -> Date
+    |                 |- warning: stored property 'clock' of 'Sendable'-conforming class 'RateLimitMiddleware' has non-sendable type '() -> Date'; this is an error in the Swift 6 language mode
+    |                 `- note: a function type must be marked '@Sendable' to conform to 'Sendable'
+ 62 | 
+ 63 |     // MARK: - Init
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:118:32: error: cannot find type 'AnyEncodable' in scope
+116 | 
+117 |             // Inline JSON error response
+118 |             let body: [String: AnyEncodable] = [
+    |                                `- error: cannot find type 'AnyEncodable' in scope
+119 |                 "error": AnyEncodable("too_many_requests"),
+120 |                 "message": AnyEncodable("Too many requests"),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RateLimit/RateLimitMiddleware.swift:132:41: error: type 'String' has no member 'contentType'
+130 |             var res = Response(
+131 |                 status: .tooManyRequests,
+132 |                 headers: HTTPHeaders([(.contentType, "application/json; charset=utf-8")]),
+    |                                         `- error: type 'String' has no member 'contentType'
+133 |                 body: .init(data: json)
+134 |             )
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Middleware/RequestIDMiddleware.swift:22:13: warning: variable 'res' was never mutated; consider changing to 'let' constant
+20 | 
+21 |         // Continue down the chain.
+22 |         var res = try await next.respond(to: req)
+   |             `- warning: variable 'res' was never mutated; consider changing to 'let' constant
+23 | 
+24 |         // Add/overwrite header so client sees the ID we used.
+[39/53] Compiling App Result+Vapor.swift
+[40/54] Compiling App User.swift
+[41/54] Compiling App AccountRepository.swift
+[42/56] Compiling App Logger+Context.swift
+[43/57] Compiling App PushAttempt.swift
+[44/57] Compiling App EmailOTP.swift
+[45/57] Compiling App Session.swift
+[46/60] Compiling App DeviceCheck.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:20:14: error: cannot find type 'SESV2' in scope
+18 | /// Build and inject with a long-lived `SESV2` client (constructed from a shared AWSClient).
+19 | struct SESEmailSender: EmailSender {
+20 |     let ses: SESV2
+   |              `- error: cannot find type 'SESV2' in scope
+21 |     let logger: Logger
+22 |     let from: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:24:15: error: cannot find type 'SESV2' in scope
+22 |     let from: String
+23 | 
+24 |     init(ses: SESV2, logger: Logger, from: String) {
+   |               `- error: cannot find type 'SESV2' in scope
+25 |         self.ses = ses
+26 |         self.logger = logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:33:23: error: cannot find 'SESV2' in scope
+31 |     func sendOTP(to email: String, code: String, on req: Request) async throws {
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+   |                       `- error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:34:24: error: cannot find 'SESV2' in scope
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+   |                        `- error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:35:20: error: cannot find 'SESV2' in scope
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+   |                    `- error: cannot find 'SESV2' in scope
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:36:23: error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+   |                       `- error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:37:23: error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+   |                       `- error: cannot find 'SESV2' in scope
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:39:27: error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+   |                           `- error: cannot find 'SESV2' in scope
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:41:20: error: cannot find 'SESV2' in scope
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+   |                    `- error: cannot find 'SESV2' in scope
+42 |             content: content,
+43 |             destination: destination,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:61:17: error: 'async' call in a function that does not support concurrency
+57 | 
+58 |     /// Call on app shutdown to clean up the AWS client.
+59 |     func shutdown() {
+   |          `- note: add 'async' to function 'shutdown()' to make it asynchronous
+60 |         do {
+61 |             try client.shutdown()
+   |                 `- error: 'async' call in a function that does not support concurrency
+62 |         } catch {
+63 |             logger.warning("Failed to shut down AWSClient cleanly: \(error)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:37: error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                                     `- error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:14: error: no exact matches in call to instance method 'filter'
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |              `- error: no exact matches in call to instance method 'filter'
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/ValueOperators.swift:3:17: note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelValueFilter<Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(Model.self, filter)
+  5 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:21: error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                     `- error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:45:19: error: cannot infer key path type from context; consider explicitly specifying a root type
+43 |             .filter(\.$expiresAt > now)
+44 |             .filter(\.$used == false)
+45 |             .sort(\.$createdAt, .descending)
+   |                   `- error: cannot infer key path type from context; consider explicitly specifying a root type
+46 |             .first()
+47 |     }
+[47/60] Compiling App EmailSender.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:20:14: error: cannot find type 'SESV2' in scope
+18 | /// Build and inject with a long-lived `SESV2` client (constructed from a shared AWSClient).
+19 | struct SESEmailSender: EmailSender {
+20 |     let ses: SESV2
+   |              `- error: cannot find type 'SESV2' in scope
+21 |     let logger: Logger
+22 |     let from: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:24:15: error: cannot find type 'SESV2' in scope
+22 |     let from: String
+23 | 
+24 |     init(ses: SESV2, logger: Logger, from: String) {
+   |               `- error: cannot find type 'SESV2' in scope
+25 |         self.ses = ses
+26 |         self.logger = logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:33:23: error: cannot find 'SESV2' in scope
+31 |     func sendOTP(to email: String, code: String, on req: Request) async throws {
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+   |                       `- error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:34:24: error: cannot find 'SESV2' in scope
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+   |                        `- error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:35:20: error: cannot find 'SESV2' in scope
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+   |                    `- error: cannot find 'SESV2' in scope
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:36:23: error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+   |                       `- error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:37:23: error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+   |                       `- error: cannot find 'SESV2' in scope
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:39:27: error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+   |                           `- error: cannot find 'SESV2' in scope
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:41:20: error: cannot find 'SESV2' in scope
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+   |                    `- error: cannot find 'SESV2' in scope
+42 |             content: content,
+43 |             destination: destination,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:61:17: error: 'async' call in a function that does not support concurrency
+57 | 
+58 |     /// Call on app shutdown to clean up the AWS client.
+59 |     func shutdown() {
+   |          `- note: add 'async' to function 'shutdown()' to make it asynchronous
+60 |         do {
+61 |             try client.shutdown()
+   |                 `- error: 'async' call in a function that does not support concurrency
+62 |         } catch {
+63 |             logger.warning("Failed to shut down AWSClient cleanly: \(error)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:37: error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                                     `- error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:14: error: no exact matches in call to instance method 'filter'
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |              `- error: no exact matches in call to instance method 'filter'
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/ValueOperators.swift:3:17: note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelValueFilter<Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(Model.self, filter)
+  5 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:21: error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                     `- error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:45:19: error: cannot infer key path type from context; consider explicitly specifying a root type
+43 |             .filter(\.$expiresAt > now)
+44 |             .filter(\.$used == false)
+45 |             .sort(\.$createdAt, .descending)
+   |                   `- error: cannot infer key path type from context; consider explicitly specifying a root type
+46 |             .first()
+47 |     }
+[48/60] Compiling App SESEmailSender.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:20:14: error: cannot find type 'SESV2' in scope
+18 | /// Build and inject with a long-lived `SESV2` client (constructed from a shared AWSClient).
+19 | struct SESEmailSender: EmailSender {
+20 |     let ses: SESV2
+   |              `- error: cannot find type 'SESV2' in scope
+21 |     let logger: Logger
+22 |     let from: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:24:15: error: cannot find type 'SESV2' in scope
+22 |     let from: String
+23 | 
+24 |     init(ses: SESV2, logger: Logger, from: String) {
+   |               `- error: cannot find type 'SESV2' in scope
+25 |         self.ses = ses
+26 |         self.logger = logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:33:23: error: cannot find 'SESV2' in scope
+31 |     func sendOTP(to email: String, code: String, on req: Request) async throws {
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+   |                       `- error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:34:24: error: cannot find 'SESV2' in scope
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+   |                        `- error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:35:20: error: cannot find 'SESV2' in scope
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+   |                    `- error: cannot find 'SESV2' in scope
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:36:23: error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+   |                       `- error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:37:23: error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+   |                       `- error: cannot find 'SESV2' in scope
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:39:27: error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+   |                           `- error: cannot find 'SESV2' in scope
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:41:20: error: cannot find 'SESV2' in scope
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+   |                    `- error: cannot find 'SESV2' in scope
+42 |             content: content,
+43 |             destination: destination,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:61:17: error: 'async' call in a function that does not support concurrency
+57 | 
+58 |     /// Call on app shutdown to clean up the AWS client.
+59 |     func shutdown() {
+   |          `- note: add 'async' to function 'shutdown()' to make it asynchronous
+60 |         do {
+61 |             try client.shutdown()
+   |                 `- error: 'async' call in a function that does not support concurrency
+62 |         } catch {
+63 |             logger.warning("Failed to shut down AWSClient cleanly: \(error)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:37: error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                                     `- error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:14: error: no exact matches in call to instance method 'filter'
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |              `- error: no exact matches in call to instance method 'filter'
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/ValueOperators.swift:3:17: note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelValueFilter<Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(Model.self, filter)
+  5 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:21: error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                     `- error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:45:19: error: cannot infer key path type from context; consider explicitly specifying a root type
+43 |             .filter(\.$expiresAt > now)
+44 |             .filter(\.$used == false)
+45 |             .sort(\.$createdAt, .descending)
+   |                   `- error: cannot infer key path type from context; consider explicitly specifying a root type
+46 |             .first()
+47 |     }
+[49/60] Compiling App SESEmailSenderSoto.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:20:14: error: cannot find type 'SESV2' in scope
+18 | /// Build and inject with a long-lived `SESV2` client (constructed from a shared AWSClient).
+19 | struct SESEmailSender: EmailSender {
+20 |     let ses: SESV2
+   |              `- error: cannot find type 'SESV2' in scope
+21 |     let logger: Logger
+22 |     let from: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:24:15: error: cannot find type 'SESV2' in scope
+22 |     let from: String
+23 | 
+24 |     init(ses: SESV2, logger: Logger, from: String) {
+   |               `- error: cannot find type 'SESV2' in scope
+25 |         self.ses = ses
+26 |         self.logger = logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:33:23: error: cannot find 'SESV2' in scope
+31 |     func sendOTP(to email: String, code: String, on req: Request) async throws {
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+   |                       `- error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:34:24: error: cannot find 'SESV2' in scope
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+   |                        `- error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:35:20: error: cannot find 'SESV2' in scope
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+   |                    `- error: cannot find 'SESV2' in scope
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:36:23: error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+   |                       `- error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:37:23: error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+   |                       `- error: cannot find 'SESV2' in scope
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:39:27: error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+   |                           `- error: cannot find 'SESV2' in scope
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:41:20: error: cannot find 'SESV2' in scope
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+   |                    `- error: cannot find 'SESV2' in scope
+42 |             content: content,
+43 |             destination: destination,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:61:17: error: 'async' call in a function that does not support concurrency
+57 | 
+58 |     /// Call on app shutdown to clean up the AWS client.
+59 |     func shutdown() {
+   |          `- note: add 'async' to function 'shutdown()' to make it asynchronous
+60 |         do {
+61 |             try client.shutdown()
+   |                 `- error: 'async' call in a function that does not support concurrency
+62 |         } catch {
+63 |             logger.warning("Failed to shut down AWSClient cleanly: \(error)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:37: error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                                     `- error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:14: error: no exact matches in call to instance method 'filter'
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |              `- error: no exact matches in call to instance method 'filter'
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/ValueOperators.swift:3:17: note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelValueFilter<Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(Model.self, filter)
+  5 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:21: error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                     `- error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:45:19: error: cannot infer key path type from context; consider explicitly specifying a root type
+43 |             .filter(\.$expiresAt > now)
+44 |             .filter(\.$used == false)
+45 |             .sort(\.$createdAt, .descending)
+   |                   `- error: cannot infer key path type from context; consider explicitly specifying a root type
+46 |             .first()
+47 |     }
+[50/60] Compiling App IdempotencyService.swift
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:20:14: error: cannot find type 'SESV2' in scope
+18 | /// Build and inject with a long-lived `SESV2` client (constructed from a shared AWSClient).
+19 | struct SESEmailSender: EmailSender {
+20 |     let ses: SESV2
+   |              `- error: cannot find type 'SESV2' in scope
+21 |     let logger: Logger
+22 |     let from: String
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:24:15: error: cannot find type 'SESV2' in scope
+22 |     let from: String
+23 | 
+24 |     init(ses: SESV2, logger: Logger, from: String) {
+   |               `- error: cannot find type 'SESV2' in scope
+25 |         self.ses = ses
+26 |         self.logger = logger
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:33:23: error: cannot find 'SESV2' in scope
+31 |     func sendOTP(to email: String, code: String, on req: Request) async throws {
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+   |                       `- error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:34:24: error: cannot find 'SESV2' in scope
+32 |         // Build simple message (text only; you can add HTML if you want)
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+   |                        `- error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:35:20: error: cannot find 'SESV2' in scope
+33 |         let subject = SESV2.Content(data: "Your Vector2FA Code")
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+   |                    `- error: cannot find 'SESV2' in scope
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:36:23: error: cannot find 'SESV2' in scope
+34 |         let textBody = SESV2.Content(data: "Your verification code is: \(code)")
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+   |                       `- error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:37:23: error: cannot find 'SESV2' in scope
+35 |         let body = SESV2.Body(text: textBody)
+36 |         let message = SESV2.Message(body: body, subject: subject)
+37 |         let content = SESV2.EmailContent(simple: message)
+   |                       `- error: cannot find 'SESV2' in scope
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:39:27: error: cannot find 'SESV2' in scope
+37 |         let content = SESV2.EmailContent(simple: message)
+38 | 
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+   |                           `- error: cannot find 'SESV2' in scope
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSender.swift:41:20: error: cannot find 'SESV2' in scope
+39 |         let destination = SESV2.Destination(toAddresses: [email])
+40 | 
+41 |         let send = SESV2.SendEmailRequest(
+   |                    `- error: cannot find 'SESV2' in scope
+42 |             content: content,
+43 |             destination: destination,
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/Email/SESEmailSenderSoto.swift:61:17: error: 'async' call in a function that does not support concurrency
+57 | 
+58 |     /// Call on app shutdown to clean up the AWS client.
+59 |     func shutdown() {
+   |          `- note: add 'async' to function 'shutdown()' to make it asynchronous
+60 |         do {
+61 |             try client.shutdown()
+   |                 `- error: 'async' call in a function that does not support concurrency
+62 |         } catch {
+63 |             logger.warning("Failed to shut down AWSClient cleanly: \(error)")
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:37: error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                                     `- error: cannot convert value '$id' of type 'FieldProperty<Challenge, UUID>' to expected type 'UUID', use wrapped value instead
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:14: error: no exact matches in call to instance method 'filter'
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |              `- error: no exact matches in call to instance method 'filter'
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/FieldOperators.swift:3:17: note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelFieldFilter<Model, Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelFieldFilter<Challenge, Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(
+  5 |             .extendedPath(filter.lhsPath, schema: Model.schemaOrAlias, space: Model.spaceIfNotAliased),
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Operators/ValueOperators.swift:3:17: note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  1 | extension QueryBuilder {
+  2 |     @discardableResult
+  3 |     public func filter(_ filter: ModelValueFilter<Model>) -> Self {
+    |                 `- note: candidate expects value of type 'ModelValueFilter<Challenge>' for parameter #1 (got 'Bool')
+  4 |         self.filter(Model.self, filter)
+  5 |     }
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/.build/checkouts/fluent-kit/Sources/FluentKit/Query/Builder/QueryBuilder+Filter.swift:135:17: note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+133 | 
+134 |     @discardableResult
+135 |     public func filter(_ filter: DatabaseQuery.Filter) -> Self {
+    |                 `- note: candidate expects value of type 'DatabaseQuery.Filter' for parameter #1 (got 'Bool')
+136 |         self.query.filters.append(filter)
+137 |         return self
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:41:21: error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+39 |         guard let key else { return nil }
+40 |             return try await Challenge.query(on: req.db)
+41 |             .filter(Challenge.$user.$id == userID)
+   |                     `- error: instance member '$user' cannot be used on type 'Challenge'; did you mean to use a value of this type instead?
+42 |             .filter(\.$idempotencyKey == key)
+43 |             .filter(\.$expiresAt > now)
+
+/Users/azaatar/Library/CloudStorage/OneDrive-BowdoinCollege/Desktop/Developer/Vector/Server/Vector2FA/Sources/App/Services/IdempotencyService.swift:45:19: error: cannot infer key path type from context; consider explicitly specifying a root type
+43 |             .filter(\.$expiresAt > now)
+44 |             .filter(\.$used == false)
+45 |             .sort(\.$createdAt, .descending)
+   |                   `- error: cannot infer key path type from context; consider explicitly specifying a root type
+46 |             .first()
+47 |     }
+[51/61] Compiling App AddChallengeIdempotency.swift
+[52/61] Compiling App CreateChallenge.swift
+[53/61] Compiling App CreateEmailOTP.swift
+[54/61] Compiling App CreateEmailCode.swift
+[55/61] Compiling App CreateDevice.swift
+[56/61] Compiling App CreatePushAttempt.swift
+[57/61] Compiling App CreateAccount.swift
+[58/61] Compiling App CreateAuditEvent.swift

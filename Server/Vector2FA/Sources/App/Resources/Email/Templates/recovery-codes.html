@@ -1,0 +1,76 @@
+
+<!-- Sources/App/Resources/Email/Templates/recovery-codes.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Your new recovery codes</title>
+  <style>
+    body { margin:0; background:#f8fafc; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+    .wrap { max-width:640px; margin:0 auto; padding:32px 20px; }
+    .card { background:#fff; border-radius:12px; padding:28px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
+    h1 { margin:0 0 12px; font-size:22px; color:#0f172a; }
+    p  { margin:0 0 16px; font-size:15px; line-height:1.6; color:#0f172a; }
+    .codes { background:#0f172a; color:#f1f5f9; padding:18px; border-radius:10px; font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,"Liberation Mono","Courier New", monospace; font-size:15px; line-height:1.6; }
+    .cta-row { text-align:center; margin:22px 0 6px; }
+    .btn { display:inline-block; background:#3b82f6; color:#fff !important; text-decoration:none; padding:12px 18px; border-radius:8px; font-weight:700; }
+    .meta { font-size:13px; color:#64748b; }
+    .divider { height:1px; background:#e2e8f0; margin:18px 0; }
+    @media (prefers-color-scheme: dark) {
+      body { background:#0b1220; }
+      .card { background:#0f172a; color:#e2e8f0; box-shadow:none; }
+      h1, p { color:#e2e8f0; }
+      .codes { background:#1e293b; color:#f8fafc; }
+      .divider { background:#1e293b; }
+      .meta { color:#94a3b8; }
+      .btn { background:#60a5fa; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- header -->
+    <table role="presentation" width="100%">
+      <tr>
+        <td align="left">
+          <img src="{{ logoURL | default:'https://via.placeholder.com/120x28?text=Vector2FA' }}" width="120" alt="Vector2FA"/>
+        </td>
+        <td align="right" style="font-size:13px; color:#64748b;">
+          {{ nowISO | default:"just now" }}
+        </td>
+      </tr>
+    </table>
+
+    <!-- content -->
+    <div class="card">
+      <h1>Your new recovery codes</h1>
+      <p>Hello {{ displayName | default:"there" }}, you generated new recovery codes for your Vector2FA account <strong>{{ email }}</strong>.</p>
+      <p>Please store these codes securely. Each can be used once if you lose access to your 2FA device.</p>
+
+      <div class="codes">
+        {{ recoveryCodes | join:"<br/>" }}
+      </div>
+
+      <div class="cta-row">
+        <a class="btn" href="{{ accountSecurityURL }}" target="_blank" rel="noopener">Manage account security</a>
+      </div>
+
+      <div class="divider"></div>
+
+      <p class="meta">
+        Tips:  
+        • Store codes offline (password manager, printed copy).<br/>
+        • Treat codes like your password.<br/>
+        • If you didn’t request new codes, secure your account immediately.
+      </p>
+    </div>
+
+    <!-- footer -->
+    <div class="meta" style="text-align:center; margin-top:16px;">
+      © {{ year }} Vector2FA • {{ orgAddressLine | default:"123 Security Ln, Portland, ME" }}<br/>
+      This message was sent because recovery codes were generated for {{ email }}.
+    </div>
+  </div>
+</body>
+</html>

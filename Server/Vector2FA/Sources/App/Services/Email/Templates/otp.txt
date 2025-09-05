@@ -1,0 +1,7 @@
+Your Vector2FA login code is: {{code}}
+
+This code will expire in {{ttlMinutes}} minutes.
+If you did not request this code, you can safely ignore this email.
+
+Thanks,
+The Vector Team

@@ -1,0 +1,208 @@
+//
+//  EmailAuthTests.swift
+//  Vector2FA
+//
+
+import XCTest
+import XCTVapor
+@testable import App
+
+final class EmailAuthTests: XCTestCase {
+
+    // MARK: - Harness
+
+    func withApp(_ body: (Application) throws -> Void) rethrows {
+        let app = Application(.testing)
+        defer { app.shutdown() }
+
+        // In-memory SQLite DB
+        app.databases.use(.sqlite(.memory), as: .sqlite, isDefault: true)
+
+        // Migrations for account/email/session flows (plus existing models some routes touch)
+        app.migrations.add(CreateUser())
+        app.migrations.add(CreateAccount())
+        app.migrations.add(CreateSession())
+        app.migrations.add(CreateEmailOTP())
+        app.migrations.add(CreateDevice())
+        app.migrations.add(CreateChallenge())
+        app.migrations.add(CreateTOTPSecret())
+        app.migrations.add(AddChallengeIdempotency())
+
+        // Global middlewares used in app
+        app.middleware.use(ErrorPayloadMiddleware())
+        app.middleware.use(RequestIDMiddleware())
+
+        // Use a logging email sender (doesn't hit a real provider)
+        app.email.sender.use { _ in LoggingEmailSender() }
+
+        // Wire routes
+        try routes(app)
+
+        // Prepare schema
+        try app.autoMigrate().wait()
+
+        try body(app)
+    }
+
+    // MARK: - Helpers
+
+    @discardableResult
+    func ensureAccount(_ email: String, on app: Application) throws -> Account {
+        if let existing = try Account.query(on: app.db).filter(\.$email == email).first().wait() {
+            return existing
+        }
+        let acc = Account(email: email, passwordHash: nil, status: .active)
+        try acc.save(on: app.db).wait()
+        return acc
+    }
+
+    func latestOTP(for email: String, on app: Application) throws -> EmailOTP? {
+        try EmailOTP.query(on: app.db)
+            .filter(\.$email == email)
+            .sort(\.$expiresAt, .descending)
+            .first()
+            .wait()
+    }
+
+    func sessions(for accountID: UUID, on app: Application) throws -> [Session] {
+        try Session.query(on: app.db)
+            .filter(\.$account.$id == accountID)
+            .all()
+            .wait()
+    }
+
+    // MARK: - Tests
+
+    func testEmailStartAndVerifyHappyPath() throws {
+        try withApp { app in
+            let email = "happy@example.com"
+            let account = try ensureAccount(email, on: app)
+
+            // 1) Start email OTP
+            try app.test(.POST, "/auth/email/start", beforeRequest: { req in
+                try req.content.encode(["email": email])
+            }, afterResponse: { res in
+                // allow either 200 OK or 202 Accepted depending on implementation detail
+                XCTAssert([.ok, .accepted].contains(res.status), "Unexpected status: \(res.status)")
+            })
+
+            // 2) Pull the OTP code from DB (since we use LoggingEmailSender)
+            guard let otp = try latestOTP(for: email, on: app) else {
+                XCTFail("Expected an EmailOTP row for \(email)")
+                return
+            }
+            XCTAssertGreaterThan(otp.code.count, 3)
+
+            // 3) Verify with the correct code -> expect session creation
+            try app.test(.POST, "/auth/email/verify", beforeRequest: { req in
+                try req.content.encode(["email": email, "code": otp.code])
+            }, afterResponse: { res in
+                XCTAssertEqual(res.status, .ok)
+                // Optionally parse a token if the route returns one; otherwise just status is fine.
+            })
+
+            // 4) Validate that OTP is consumed (if implementation marks consumed)
+            let refreshed = try EmailOTP.find(otp.id!, on: app.db).wait()
+            if let consumed = refreshed?.consumed {
+                XCTAssertTrue(consumed, "OTP should be marked consumed after successful verification")
+            }
+
+            // 5) Validate a session row exists for the account
+            let sid = try account.requireID()
+            let sess = try sessions(for: sid, on: app)
+            XCTAssertFalse(sess.isEmpty, "Expected a session to be created after verification")
+        }
+    }
+
+    func testEmailVerifyRejectsWrongCode() throws {
+        try withApp { app in
+            let email = "wrong@example.com"
+            _ = try ensureAccount(email, on: app)
+
+            // Start flow to create an OTP
+            try app.test(.POST, "/auth/email/start", beforeRequest: { req in
+                try req.content.encode(["email": email])
+            })
+
+            // Submit a bogus code
+            try app.test(.POST, "/auth/email/verify", beforeRequest: { req in
+                try req.content.encode(["email": email, "code": "000000"])
+            }, afterResponse: { res in
+                XCTAssertEqual(res.status, .unauthorized)
+            })
+        }
+    }
+
+    func testEmailStartRateLimit() throws {
+        try withApp { app in
+            // By default we allow 3 per window in AppConfig example; this test expects the 4th to 429.
+            let email = "rate@example.com"
+            _ = try ensureAccount(email, on: app)
+
+            let attempt: (Int) throws -> HTTPResponseStatus = { i in
+                var status: HTTPResponseStatus = .ok
+                try app.test(.POST, "/auth/email/start", beforeRequest: { req in
+                    try req.content.encode(["email": email])
+                    // Give each request a different X-Request-ID so logs are distinguishable
+                    req.headers.replaceOrAdd(name: "X-Request-ID", value: "req-\(i)")
+                }, afterResponse: { res in
+                    status = res.status
+                })
+                return status
+            }
+
+            // First 3 should be allowed (200/202)
+            XCTAssert([.ok, .accepted].contains(try attempt(1)))
+            XCTAssert([.ok, .accepted].contains(try attempt(2)))
+            XCTAssert([.ok, .accepted].contains(try attempt(3)))
+
+            // 4th should be rate limited
+            let s4 = try attempt(4)
+            XCTAssertEqual(s4, .tooManyRequests, "Expected 429 on the 4th OTP request within the window")
+        }
+    }
+
+    func testLogoutRevokesSession() throws {
+        try withApp { app in
+            let email = "logout@example.com"
+            let acc = try ensureAccount(email, on: app)
+
+            // Start + capture code
+            try app.test(.POST, "/auth/email/start", beforeRequest: { req in
+                try req.content.encode(["email": email])
+            })
+            let otp = try XCTUnwrap(latestOTP(for: email, on: app))
+
+            // Verify -> session created and token returned (if your route returns it in body)
+            var token: String?
+            try app.test(.POST, "/auth/email/verify", beforeRequest: { req in
+                try req.content.encode(["email": email, "code": otp.code])
+            }, afterResponse: { res in
+                XCTAssertEqual(res.status, .ok)
+                // If your verify route returns a JSON like { token: "...", expiresAt: ... }
+                // try? token = try res.content.decode([String:String].self)["token"]
+                // We make the request again below with bearer header if token available.
+            })
+
+            // Fetch the session row and synthesize a header (fallback if token wasn’t returned in body)
+            let sid = try acc.requireID()
+            let sessions = try self.sessions(for: sid, on: app)
+            guard let session = sessions.first else {
+                XCTFail("Missing session after verification")
+                return
+            }
+            let bearer = token ?? session.token
+
+            // Logout call should revoke that session
+            try app.test(.POST, "/auth/logout", beforeRequest: { req in
+                req.headers.bearerAuthorization = .init(token: bearer)
+            }, afterResponse: { res in
+                XCTAssertEqual(res.status, .ok)
+            })
+
+            // Ensure session is marked revoked
+            let revoked = try Session.find(session.id!, on: app.db).wait()
+            XCTAssertEqual(revoked?.revoked, true)
+        }
+    }
+}

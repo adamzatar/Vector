@@ -1,0 +1,9 @@
+---
+This email was sent by {{brand_name}}.
+
+If you have any questions, contact us at {{support_email}}.
+
+© {{year}} {{brand_name}}. All rights reserved.
+{{#unsubscribe_url}}
+To unsubscribe, click here: {{unsubscribe_url}}
+{{/unsubscribe_url}}

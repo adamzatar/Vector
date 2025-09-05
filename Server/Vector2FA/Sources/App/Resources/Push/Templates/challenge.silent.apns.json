@@ -1,0 +1,20 @@
+{
+  "aps": {
+    "content-available": 1,
+    "category": "AUTH_CHALLENGE_SILENT",
+    "mutable-content": 1
+  },
+  "challenge": {
+    "id": "{{ challengeID }}",
+    "userID": "{{ userID }}",
+    "deviceID": "{{ deviceID }}",
+    "status": "{{ status }}",
+    "updatedAt": "{{ updatedAtISO }}",
+    "expiresAt": "{{ expiresAtISO }}"
+  },
+  "meta": {
+    "reason": "background-refresh",
+    "serverRegion": "{{ serverRegion }}",
+    "appVersion": "{{ appVersion }}"
+  }
+}

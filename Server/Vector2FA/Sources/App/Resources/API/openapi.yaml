@@ -1,0 +1,126 @@
+openapi: 3.1.0
+info:
+  title: Vector2FA API
+  description: >
+    Vector2FA is a next-generation two-factor authentication platform.  
+    Provides endpoints for health checks, initiating authentication, and verifying challenges.
+  version: "1.0.0"
+  contact:
+    name: Vector Security Team
+    email: security@vector.example.com
+    url: https://vector.example.com
+
+servers:
+  - url: http://127.0.0.1:8080
+    description: Local development
+  - url: https://api.vector.example.com
+    description: Production API
+
+paths:
+  /health:
+    get:
+      summary: Health check
+      operationId: getHealth
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            text/plain:
+              schema:
+                type: string
+                example: ok
+
+  /health/info:
+    get:
+      summary: Service info
+      operationId: getHealthInfo
+      responses:
+        '200':
+          description: Service metadata and uptime
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                  environment:
+                    type: string
+                    example: development
+                  startedAtISO8601:
+                    type: string
+                    format: date-time
+                  uptimeSeconds:
+                    type: integer
+
+  /auth/begin:
+    post:
+      summary: Begin authentication challenge
+      operationId: beginAuth
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [userID]
+              properties:
+                userID:
+                  type: string
+                  format: uuid
+                deviceID:
+                  type: string
+                  format: uuid
+      responses:
+        '200':
+          description: Challenge issued
+          content:
+            application/json:
+              example:
+                challengeID: "uuid-here"
+                expiresAt: "2025-08-30T07:45:00Z"
+        '404':
+          description: User not found
+        '500':
+          description: Internal error
+
+  /auth/verify:
+    post:
+      summary: Verify a challenge
+      operationId: verifyChallenge
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [challengeID, response]
+              properties:
+                challengeID:
+                  type: string
+                  format: uuid
+                response:
+                  type: string
+                  description: Signed response or OTP
+      responses:
+        '200':
+          description: Challenge verified successfully
+          content:
+            application/json:
+              example:
+                status: "success"
+        '400':
+          description: Invalid response or expired challenge
+        '404':
+          description: Challenge not found
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+security:
+  - bearerAuth: []

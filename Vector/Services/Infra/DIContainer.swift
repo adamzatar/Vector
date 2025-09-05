@@ -14,10 +14,10 @@ import SwiftUI
 /// Keep this lightweight and free of heavy state. Long-lived state should live
 /// inside each service (actors/singletons) rather than in this struct.
 public struct DIContainer: @unchecked Sendable {
+    let api = APIClient.makeDev()
     // Core services
     public let logger: any Logging
     public let featureFlags: FeatureFlags
-
     // Domain services
     public let vault: any VaultStore
     public let cloudSync: any CloudSync

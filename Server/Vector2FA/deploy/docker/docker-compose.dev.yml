@@ -1,0 +1,25 @@
+
+# Dev-only Postgres for Vector2FA. The app runs on host; DB runs here.
+services:
+  postgres:
+    image: postgres:16
+    container_name: vector2fa-postgres-dev
+    environment:
+      POSTGRES_DB: vector2fa
+      POSTGRES_USER: vector
+      POSTGRES_PASSWORD: vector
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vector -d vector2fa"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_dev:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  pgdata_dev:
+    name: pgdata_dev

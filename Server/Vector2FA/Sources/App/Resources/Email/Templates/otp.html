@@ -1,0 +1,169 @@
+
+<!-- Sources/App/Resources/Email/Templates/otp.html -->
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <title>Verify your sign-in</title>
+
+    <!-- Preheader (hidden preview text) -->
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <style>
+      /* Reset / base */
+      html,body { margin:0 !important; padding:0 !important; height:100% !important; width:100% !important; }
+      * { -ms-text-size-adjust:100%; -webkit-text-size-adjust:100%; }
+      table, td { mso-table-lspace:0pt !important; mso-table-rspace:0pt !important; }
+      img { -ms-interpolation-mode:bicubic; border:0; outline:none; text-decoration:none; }
+      a { text-decoration:none; }
+      /* iOS link reset */
+      a[x-apple-data-detectors] { color:inherit !important; text-decoration:none !important; }
+      /* Gmail dark mode */
+      u + #body a { color:inherit; text-decoration:none; }
+      /* Container */
+      .container { width:100%; background:#f5f7fb; }
+      .wrapper { max-width:600px; margin:0 auto; }
+      /* Card */
+      .card { background:#ffffff; border-radius:12px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
+      /* Brand */
+      .brand-name { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:14px; letter-spacing:.12em; text-transform:uppercase; color:#64748b; }
+      .h1 { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:24px; line-height:1.3; color:#0f172a; margin:0; }
+      .muted { color:#475569; }
+      .content { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:1.6; color:#0f172a; }
+      .otp {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size:34px; line-height:1; letter-spacing:.35em;
+        background:#f1f5f9; color:#0f172a; padding:18px 16px; border-radius:8px; text-align:center;
+        border:1px solid #e2e8f0;
+      }
+      .meta { font-size:13px; color:#64748b; }
+      .btn {
+        display:inline-block; background:#3b82f6; color:#fff !important; padding:12px 18px; border-radius:8px; font-weight:600;
+      }
+      .divider { height:1px; background:#e2e8f0; }
+      .footer { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:12px; color:#94a3b8; }
+      .code-live { speak:normal; }
+
+      /* Mobile */
+      @media screen and (max-width: 600px) {
+        .px { padding-left:20px !important; padding-right:20px !important; }
+        .otp { font-size:30px; letter-spacing:.30em; }
+      }
+
+      /* Dark mode */
+      @media (prefers-color-scheme: dark) {
+        .container { background:#0b1220 !important; }
+        .card { background:#0f172a !important; box-shadow:none !important; }
+        .brand-name { color:#94a3b8 !important; }
+        .h1, .content { color:#e2e8f0 !important; }
+        .muted { color:#cbd5e1 !important; }
+        .otp { background:#0b1220 !important; color:#e2e8f0 !important; border-color:#1e293b !important; }
+        .meta { color:#94a3b8 !important; }
+        .divider { background:#1e293b !important; }
+        .footer { color:#64748b !important; }
+        .btn { background:#60a5fa !important; }
+      }
+
+      /* Outlook quirks */
+      /* stylelint-disable-next-line */
+      .mso-hide { mso-hide: all; display:none; }
+    </style>
+  </head>
+
+  <body id="body" class="container" style="background:#f5f7fb;">
+    <!-- Hidden preheader text : update length ~85 chars -->
+    <div style="display:none; max-height:0; overflow:hidden; opacity:0;">
+      Your Vector2FA code is {{ code }}. It expires in {{ expiresMinutes }} minutes. If this wasn’t you, ignore this email.
+      &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;<!-- padding to prevent cropping -->
+    </div>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+      <tr>
+        <td align="center" class="px" style="padding:32px 24px;">
+          <table role="presentation" width="600" class="wrapper" cellspacing="0" cellpadding="0" border="0">
+            <!-- Header -->
+            <tr>
+              <td align="left" style="padding:0 0 16px 0;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td valign="middle" align="left">
+                      <!-- Optional brand logo -->
+                      <!-- Swap src with a CID or hosted asset. Keep explicit width for Outlook. -->
+                      <img src="{{ logoURL | default:'https://via.placeholder.com/120x28?text=Vector2FA' }}" width="120" alt="Vector2FA" style="display:block; border:0; outline:none; text-decoration:none;" />
+                    </td>
+                    <td align="right" class="brand-name" style="text-align:right;">
+                      Secure Sign-In
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Card -->
+            <tr>
+              <td class="card" style="border-radius:12px; background:#ffffff; padding:28px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td class="content">
+                      <h1 class="h1">Your One-Time Passcode</h1>
+                      <p class="muted" style="margin:8px 0 20px 0;">
+                        Hi {{ displayName | default: 'there' }}, use this code to finish signing in to your Vector2FA account.
+                      </p>
+
+                      <!-- Live region makes the code announced to screen readers -->
+                      <div aria-live="polite" class="code-live" style="margin:6px 0 0 0;">
+                        <div class="otp">{{ code }}</div>
+                      </div>
+
+                      <p style="margin:18px 0 0 0;">
+                        It expires in <strong>{{ expiresMinutes }}</strong> minutes.
+                        For your security, never share this code with anyone.
+                      </p>
+
+                      <!-- Optional call-to-action if your flow supports magic links too -->
+                      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:22px 0 10px 0;">
+                        <tr>
+                          <td class="mso-btn" align="left">
+                            <a class="btn" href="{{ fallbackSignInURL }}?utm_source=email&utm_medium=otp&utm_campaign=auth"
+                               target="_blank" rel="noopener">
+                              Open Vector2FA
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <p class="meta" style="margin:12px 0 0 0;">
+                        Request ID: <code style="font-size:12px; color:#64748b">{{ requestID }}</code><br/>
+                        If you didn’t request this, you can safely ignore this email.
+                      </p>
+
+                      <div class="divider" style="margin:24px 0;"></div>
+
+                      <p class="meta" style="margin:0;">
+                        Having trouble? Copy and paste the code above into the app.  
+                        Need help: <a href="{{ supportURL }}" style="color:#3b82f6;">Support</a>
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td class="footer" align="center" style="padding:18px 8px 0 8px;">
+                © {{ year }} Vector2FA • {{ orgAddressLine | default:'123 Security Ln, Portland, ME' }}<br/>
+                You’re receiving this email because a sign-in was attempted for {{ email }}.
+                <br/><span style="color:#94a3b8;">Device: {{ deviceModel | default:'Unknown' }} • IP: {{ ipAddress | default:'—' }}</span>
+              </td>
+            </tr>
+            <tr><td style="height:24px;"></td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

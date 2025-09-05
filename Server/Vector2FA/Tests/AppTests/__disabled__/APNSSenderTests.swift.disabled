@@ -1,0 +1,85 @@
+//
+//  APNSSenderTests.swift
+//  Vector2FA
+//
+
+import XCTest
+import XCTVapor
+@testable import App
+
+final class APNSSenderTests: XCTestCase {
+
+    // MARK: - Harness
+
+    private func withApp(_ body: (Application) throws -> Void) rethrows {
+        let app = Application(.testing)
+        defer { app.shutdown() }
+
+        // Minimal DB so route collections can boot if needed (not used here).
+        app.databases.use(.sqlite(.memory), as: .sqlite, isDefault: true)
+
+        // We don’t need migrations or routes for this test; we add a single ad‑hoc route per test.
+
+        try body(app)
+    }
+
+    // MARK: - Tests
+
+    /// When VaporAPNS is present but **not configured**, the high-level `req.apns.send(...)`
+    /// should throw quickly. Our sender should catch/retry (briefly) and return `.failed`.
+    func testSenderFailsWithoutAPNSConfiguration() throws {
+        #if canImport(VaporAPNS)
+        try withApp { app in
+            app.post("__apns_test") { req async throws -> String in
+                let outcome = await APNSSender().sendSilentChallenge(
+                    req: req,
+                    token: "deadbeefdeadbeefdeadbeefdeadbeef", // dummy token
+                    challengeID: UUID().uuidString,
+                    maxAttempts: 2
+                )
+                switch outcome {
+                case .sent:
+                    return "sent"
+                case .failed:
+                    return "failed"
+                }
+            }
+
+            var body: String = ""
+            try app.test(.POST, "/__apns_test") { res in
+                body = res.body.string
+            }
+            XCTAssertEqual(body, "failed", "Sender should fail when APNS is not configured")
+        }
+        #else
+        // If VaporAPNS isn’t compiled in, exercise the fallback path (serviceUnavailable).
+        try withApp { app in
+            app.post("__apns_test_noapns") { req async throws -> String in
+                let outcome = await APNSSender().sendSilentChallenge(
+                    req: req,
+                    token: "deadbeef",
+                    challengeID: UUID().uuidString,
+                    maxAttempts: 1
+                )
+                switch outcome {
+                case .sent:
+                    return "sent"
+                case .failed(let error):
+                    // Expect Abort(.serviceUnavailable) from the #else path in APNSSender.
+                    if let abort = error as? AbortError {
+                        return abort.status == .serviceUnavailable ? "failed-503" : "failed-\(abort.status.code)"
+                    } else {
+                        return "failed-nonabort"
+                    }
+                }
+            }
+
+            var body: String = ""
+            try app.test(.POST, "/__apns_test_noapns") { res in
+                body = res.body.string
+            }
+            XCTAssertEqual(body, "failed-503", "Fallback path should surface 503 when APNS is unavailable at build time")
+        }
+        #endif
+    }
+}

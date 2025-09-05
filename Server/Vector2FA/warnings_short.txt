@@ -1,0 +1,1 @@
+warning: 'vector2fa': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target

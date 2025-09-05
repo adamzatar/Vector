@@ -1,0 +1,36 @@
+{
+  "aps": {
+    "alert": {
+      "title": "Suspicious Login Attempt",
+      "body": "We blocked a login attempt on your Vector2FA account from {{ deviceModel }} in {{ geoLocation }}."
+    },
+    "sound": "default",
+    "badge": 1,
+    "category": "SUSPICIOUS_LOGIN"
+  },
+  "loginAttempt": {
+    "deviceModel": "{{ deviceModel }}",
+    "os": "{{ osVersion }}",
+    "ip": "{{ ipAddress }}",
+    "geoLocation": "{{ geoLocation }}",
+    "attemptedAt": "{{ attemptedAtISO }}"
+  },
+  "user": {
+    "id": "{{ userID }}",
+    "username": "{{ username }}"
+  },
+  "meta": {
+    "serverRegion": "{{ serverRegion }}",
+    "requestID": "{{ requestID }}"
+  },
+  "actions": [
+    {
+      "title": "Secure My Account",
+      "action": "OPEN_SECURITY_CENTER"
+    },
+    {
+      "title": "This Was Me",
+      "action": "MARK_AS_SAFE"
+    }
+  ]
+}

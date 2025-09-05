@@ -1,54 +1,108 @@
-// Sources/App/Support/Base32.swift
 //
-// RFC 4648 Base32 decoder (lenient):
-// - Accepts upper/lowercase
-// - Ignores spaces, hyphens, and padding '='
-// - Returns nil on any invalid character
+//  Base32.swift
+//  Vector2FA
+//
+//  RFC 4648 Base32 encode/decode used for TOTP secrets.
+//  - Encoding uses uppercase alphabet without padding by default.
+//  - Decoder is lenient: ignores whitespace, hyphens, and '=' padding,
+//    accepts lowercase, and validates trailing partial groups.
+//
 
 import Foundation
 
-private let _b32Alphabet: [Character: UInt8] = {
-    let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
-    var map: [Character: UInt8] = [:]
-    for (i, ch) in letters.enumerated() {
-        map[ch] = UInt8(i)
-        map[Character(ch.lowercased())] = UInt8(i)
-    }
-    return map
-}()
+enum Base32 {
+    // RFC 4648 alphabet
+    private static let alphabet: [Character] = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ234567")
 
-extension String {
-    /// Decode Base32 (RFC 4648). Accepts with/without padding and ignores whitespace/hyphens.
-    func base32DecodedData() -> Data? {
-        // Strip whitespace, hyphens, and padding
-        let cleaned = self.filter { ch in
-            ch != "=" && ch != " " && ch != "\t" && ch != "\n" && ch != "\r" && ch != "-" && ch != "_" // allow underscores too
-        }
-        if cleaned.isEmpty { return Data() }
+    // Map each character (upper & lower case) to its 5-bit value.
+    private static let alphabetMap: [Character: UInt8] = {
+        var map: [Character: UInt8] = [:]
+        for (i, ch) in alphabet.enumerated() { map[ch] = UInt8(i) }
+        // Accept lowercase too.
+        for (i, ch) in alphabet.enumerated() { map[Character(ch.lowercased())] = UInt8(i) }
+        return map
+    }()
+
+    /// Encode bytes to Base32 (uppercase, no padding).
+    static func encode(_ data: Data) -> String {
+        guard !data.isEmpty else { return "" }
+
+        var output = String()
+        output.reserveCapacity((data.count * 8 + 4) / 5)
 
         var buffer: UInt32 = 0
         var bitsInBuffer: Int = 0
-        var out = Data()
-        out.reserveCapacity((cleaned.count * 5) / 8 + 2)
 
-        for ch in cleaned {
-            guard let val = _b32Alphabet[ch] else { return nil }
-            buffer = (buffer << 5) | UInt32(val)
-            bitsInBuffer += 5
+        for byte in data {
+            buffer = (buffer << 8) | UInt32(byte)
+            bitsInBuffer += 8
 
-            while bitsInBuffer >= 8 {
-                bitsInBuffer -= 8
-                let byte = UInt8((buffer >> UInt32(bitsInBuffer)) & 0xFF)
-                out.append(byte)
+            while bitsInBuffer >= 5 {
+                let idx = Int((buffer >> UInt32(bitsInBuffer - 5)) & 0b11111)
+                output.append(alphabet[idx])
+                bitsInBuffer -= 5
             }
         }
 
-        // If there are leftover bits that don't make a full byte, they must be zero (padding equivalent).
         if bitsInBuffer > 0 {
-            let remaining = UInt8((buffer << (8 - bitsInBuffer)) & 0xFF)
-            if remaining != 0 { return nil }
+            let idx = Int((buffer << UInt32(5 - bitsInBuffer)) & 0b11111)
+            output.append(alphabet[idx])
         }
 
-        return out
+        return output
+    }
+
+    /// Decode a Base32 string. Returns `nil` if invalid.
+    /// Accepts inputs with/without padding, mixed case, spaces, and hyphens.
+    static func decode(_ string: String) -> Data? {
+        // Strip whitespace, hyphens, and padding
+        let filtered = string.filter { ch in
+            if ch == "=" || ch == " " || ch == "\n" || ch == "\r" || ch == "\t" || ch == "-" { return false }
+            return true
+        }
+        guard !filtered.isEmpty else { return Data() }
+
+        var buffer: UInt32 = 0
+        var bitsInBuffer = 0
+        var bytes = [UInt8]()
+        bytes.reserveCapacity(filtered.count * 5 / 8)
+
+        for ch in filtered {
+            guard let val = alphabetMap[ch] else { return nil }
+            buffer = (buffer << 5) | UInt32(val)
+            bitsInBuffer += 5
+
+            if bitsInBuffer >= 8 {
+                bitsInBuffer -= 8
+                let byte = UInt8((buffer >> UInt32(bitsInBuffer)) & 0xFF)
+                bytes.append(byte)
+            }
+        }
+
+        // If we end with leftover bits that aren't zeroed padding, it's invalid.
+        if bitsInBuffer > 0 {
+            let mask: UInt32 = (1 << bitsInBuffer) - 1
+            if (buffer & mask) != 0 {
+                return nil
+            }
+        }
+
+        return Data(bytes)
+    }
+}
+
+// MARK: - Convenience for routes
+
+public extension String {
+    /// Lenient Base32 decode helper used by routes.
+    /// - Ignores spaces, hyphens, underscores; padding optional.
+    /// - Accepts lower/upper case.
+    func base32DecodedData() -> Data? {
+        let cleaned = self
+            .replacingOccurrences(of: " ", with: "")
+            .replacingOccurrences(of: "-", with: "")
+            .replacingOccurrences(of: "_", with: "")
+            .uppercased()
+        return Base32.decode(cleaned)
     }
 }
